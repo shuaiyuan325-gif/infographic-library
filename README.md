@@ -112,7 +112,8 @@ node scripts/export.mjs out/case-A.svg --out out/export   # → .text.svg + .png
 ├── test/                     30 条黄金用例 + 各层验收脚本
 ├── references/dsl-syntax.md  DSL 语法速查
 ├── logs/                     否决日志（本地生成，不随仓库附带真实记录）
-└── out/                      示例与报告（文本产物随仓库提供；PNG/PDF/PPTX 由命令生成）
+├── out/gallery/              7 家族样例图 + 13 套配色色卡（随仓库提供，README 内嵌可见）
+└── out/                      其余示例与报告（文本产物随仓库；PNG/PDF/PPTX 由命令生成）
 ```
 
 ## 文档索引
