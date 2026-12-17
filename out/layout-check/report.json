@@ -1,0 +1,289 @@
+{
+  "ok": true,
+  "selfTest": {
+    "passed": 12,
+    "failed": 0
+  },
+  "cases": [
+    {
+      "id": "case-A",
+      "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\layout-check\\case-A.pdf",
+      "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\case-A.svg",
+      "ok": true,
+      "issues": [],
+      "page": {
+        "width": 395.04,
+        "height": 499.92
+      },
+      "viewBox": [
+        -20.0,
+        -20.0,
+        526.0,
+        667.03
+      ],
+      "words": 33,
+      "margins": {
+        "left": 15.0,
+        "top": 16.1,
+        "right": 26.72,
+        "bottom": 11.81
+      },
+      "foot": {
+        "has": true,
+        "rule_pt": 441.44,
+        "body_max_bottom": 389.61,
+        "gap_pt": 51.83,
+        "svg_lines": 3,
+        "pdf_lines": 3,
+        "missing": []
+      },
+      "overlaps": []
+    },
+    {
+      "id": "case-C",
+      "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\layout-check\\case-C.pdf",
+      "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\case-C.svg",
+      "ok": true,
+      "issues": [],
+      "page": {
+        "width": 481.92,
+        "height": 426.0
+      },
+      "viewBox": [
+        -20.0,
+        -20.0,
+        642.0,
+        568.35
+      ],
+      "words": 23,
+      "margins": {
+        "left": 15.0,
+        "top": 16.1,
+        "right": 23.41,
+        "bottom": 11.89
+      },
+      "foot": {
+        "has": true,
+        "rule_pt": 380.02,
+        "body_max_bottom": 310.38,
+        "gap_pt": 69.64,
+        "svg_lines": 2,
+        "pdf_lines": 2,
+        "missing": []
+      },
+      "overlaps": []
+    },
+    {
+      "id": "case-E",
+      "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\layout-check\\case-E.pdf",
+      "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\case-E.svg",
+      "ok": true,
+      "issues": [],
+      "page": {
+        "width": 863.04,
+        "height": 364.08
+      },
+      "viewBox": [
+        -20.0,
+        -20.0,
+        1150.0,
+        485.35
+      ],
+      "words": 48,
+      "margins": {
+        "left": 15.01,
+        "top": 54.18,
+        "right": 21.55,
+        "bottom": 12.22
+      },
+      "foot": {
+        "has": true,
+        "rule_pt": 318.06,
+        "body_max_bottom": 285.76,
+        "gap_pt": 32.3,
+        "svg_lines": 2,
+        "pdf_lines": 2,
+        "missing": []
+      },
+      "overlaps": []
+    },
+    {
+      "id": "case-F",
+      "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\layout-check\\case-F.pdf",
+      "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\case-F.svg",
+      "ok": true,
+      "issues": [],
+      "page": {
+        "width": 228.0,
+        "height": 612.0
+      },
+      "viewBox": [
+        -20.0,
+        -20.0,
+        304.0,
+        816.38
+      ],
+      "words": 23,
+      "margins": {
+        "left": 15.0,
+        "top": 16.1,
+        "right": 15.05,
+        "bottom": 11.87
+      },
+      "foot": {
+        "has": true,
+        "rule_pt": 528.5,
+        "body_max_bottom": 479.28,
+        "gap_pt": 49.22,
+        "svg_lines": 5,
+        "pdf_lines": 5,
+        "missing": []
+      },
+      "overlaps": []
+    },
+    {
+      "id": "case-G",
+      "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\layout-check\\case-G.pdf",
+      "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\case-G.svg",
+      "ok": true,
+      "issues": [],
+      "page": {
+        "width": 342.0,
+        "height": 421.92
+      },
+      "viewBox": [
+        -20.0,
+        -20.0,
+        456.0,
+        563.03
+      ],
+      "words": 29,
+      "margins": {
+        "left": 15.0,
+        "top": 16.1,
+        "right": 18.11,
+        "bottom": 11.81
+      },
+      "foot": {
+        "has": true,
+        "rule_pt": 363.45,
+        "body_max_bottom": 293.0,
+        "gap_pt": 70.45,
+        "svg_lines": 3,
+        "pdf_lines": 3,
+        "missing": []
+      },
+      "overlaps": []
+    },
+    {
+      "id": "case-J",
+      "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\layout-check\\case-J.pdf",
+      "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\case-J.svg",
+      "ok": true,
+      "issues": [],
+      "page": {
+        "width": 675.12,
+        "height": 305.04
+      },
+      "viewBox": [
+        -20.0,
+        -20.0,
+        900.0,
+        406.35
+      ],
+      "words": 31,
+      "margins": {
+        "left": 15.0,
+        "top": 16.1,
+        "right": 39.1,
+        "bottom": 12.43
+      },
+      "foot": {
+        "has": true,
+        "rule_pt": 258.99,
+        "body_max_bottom": 217.17,
+        "gap_pt": 41.82,
+        "svg_lines": 2,
+        "pdf_lines": 2,
+        "missing": []
+      },
+      "overlaps": []
+    },
+    {
+      "id": "case-O",
+      "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\layout-check\\case-O.pdf",
+      "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\case-O.svg",
+      "ok": true,
+      "issues": [],
+      "page": {
+        "width": 810.0,
+        "height": 250.08
+      },
+      "viewBox": [
+        -20.0,
+        -20.0,
+        1080.0,
+        333.68
+      ],
+      "words": 23,
+      "margins": {
+        "left": 15.01,
+        "top": 16.1,
+        "right": 42.8,
+        "bottom": 11.98
+      },
+      "foot": {
+        "has": true,
+        "rule_pt": 216.59,
+        "body_max_bottom": 172.38,
+        "gap_pt": 44.22,
+        "svg_lines": 1,
+        "pdf_lines": 1,
+        "missing": []
+      },
+      "overlaps": []
+    }
+  ],
+  "negative": {
+    "id": "case-OVERFLOW",
+    "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\layout-check\\case-OVERFLOW.pdf",
+    "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\layout-check\\case-OVERFLOW.svg",
+    "ok": false,
+    "issues": [
+      {
+        "code": "text-overflow",
+        "msg": "文字超出画布：『推广合作中的全部合作条件与收益机制对照以及基础』bbox=(-16.6, 16.1, 397.2, 34.1) 页面=395.0x499.9pt（左越界 16.6 / 右越界 2.1）",
+        "word": "推广合作中的全部合作条件与收益机制对照以及基础"
+      }
+    ],
+    "page": {
+      "width": 395.04,
+      "height": 499.92
+    },
+    "viewBox": [
+      -20.0,
+      -20.0,
+      526.0,
+      667.03
+    ],
+    "words": 33,
+    "margins": {
+      "left": -16.65,
+      "top": 16.1,
+      "right": -2.14,
+      "bottom": 11.81
+    },
+    "foot": {
+      "has": true,
+      "rule_pt": 441.44,
+      "body_max_bottom": 389.61,
+      "gap_pt": 51.83,
+      "svg_lines": 3,
+      "pdf_lines": 3,
+      "missing": []
+    },
+    "overlaps": [],
+    "expected": "text-overflow",
+    "pass": true
+  }
+}

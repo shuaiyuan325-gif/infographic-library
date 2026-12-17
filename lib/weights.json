@@ -1,0 +1,11 @@
+{
+  "_meta": {
+    "note": "由 scripts/veto-log.mjs apply 从 logs/veto-log.jsonl 聚合生成；空 = 不干预选型",
+    "source": "logs/veto-log.jsonl",
+    "window": "all",
+    "entries": 0,
+    "generatedAt": null
+  },
+  "penalties": {},
+  "boosts": {}
+}

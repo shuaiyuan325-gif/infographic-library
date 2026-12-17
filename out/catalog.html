@@ -1,0 +1,3271 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>信息图库 · 模板目录（276 条）</title>
+<style>
+  :root{--ink:#1F3A5F;--line:#E3E7EC;--muted:#6B7683;--bg:#F6F7F9}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:#1c2530;font:14px/1.55 "Microsoft YaHei","PingFang SC",sans-serif;padding:30px 34px 56px}
+  h1{font-size:24px;margin:0 0 4px;color:var(--ink)}
+  .sub{color:var(--muted);margin:0 0 14px;font-size:13px}
+  nav{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;margin:0 0 16px}
+  nav a{color:#2C5F8A;text-decoration:none;border-bottom:1px dashed #B8C7D6}
+  nav a:hover{border-bottom-style:solid}
+  .stats{display:flex;gap:24px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:0 0 14px}
+  .stats div{display:flex;align-items:baseline;gap:6px}
+  .stats b{font-size:18px;color:var(--ink);line-height:1.2}
+  .stats span{font-size:12px;color:var(--muted)}
+  .fcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:14px}
+  .fcard{position:relative;text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 14px 10px;cursor:pointer;font:inherit;color:inherit;display:grid;grid-template-columns:12px 1fr auto;grid-template-rows:auto auto;gap:2px 8px;align-items:center}
+  .fcard:hover,.fcard.on{border-color:var(--ink);box-shadow:0 2px 8px rgba(31,58,95,.12)}
+  .fcard.on{background:#F4F8FC}
+  .fcard .dot{width:10px;height:10px;border-radius:50%}
+  .fcard b{font-size:15px;color:var(--ink)}
+  .fcard em{font-style:normal;color:var(--muted);font-size:11.5px}
+  .fcard .n{grid-row:1;grid-column:3;font-weight:700;font-size:18px;color:var(--ink)}
+  .fcard small{grid-column:1/-1;color:var(--muted);font-size:11.5px;margin-top:3px}
+  .bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
+  input[type=search]{flex:1 1 260px;min-width:220px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+  input[type=search]:focus{outline:2px solid #C9D9EA;border-color:var(--ink)}
+  .bar label{display:flex;align-items:center;gap:4px;font-size:12.5px;color:#33404e;white-space:nowrap;user-select:none}
+  .bar select{border:1px solid var(--line);border-radius:6px;padding:5px 7px;background:#fff;font:12.5px inherit;color:#33404e}
+  .bar button{border:1px solid var(--line);background:#fff;color:#33404e;border-radius:6px;padding:5px 11px;font:12.5px inherit;cursor:pointer}
+  .bar button:hover{border-color:var(--ink)}
+  .cnt{color:var(--muted);font-size:12.5px;white-space:nowrap}
+  kbd{font:11px Consolas,monospace;border:1px solid var(--line);border-radius:3px;padding:0 4px;background:#fff;color:#6B7683}
+  .wrap{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:auto;max-height:calc(100vh - 360px);min-height:280px}
+  table{border-collapse:collapse;width:100%;font-size:12.5px}
+  th{position:sticky;top:0;z-index:1;background:#FBFCFD;border-bottom:1px solid var(--line);text-align:left;padding:8px 10px;color:var(--muted);font-weight:600;white-space:nowrap}
+  td{padding:6px 10px;border-bottom:1px solid #F0F2F5;vertical-align:top}
+  tr:hover td{background:#F8FAFC}
+  .tid{font-family:Consolas,monospace;color:#1c2530;white-space:nowrap}
+  code{font:11.5px Consolas,monospace;color:#8a5a2b;background:#FBF6EC;padding:1px 5px;border-radius:4px;white-space:nowrap}
+  .tag{color:#fff;font-size:11px;padding:1px 7px;border-radius:99px;white-space:nowrap}
+  .dep{font-size:10.5px;color:#B3261E;border:1px solid #F0C2BE;background:#FDF2F1;border-radius:99px;padding:0 6px;margin-left:4px;font-family:inherit}
+  .hint{display:inline-block;font-size:11px;color:#4A5563;background:#F1F4F7;border-radius:4px;padding:1px 6px;margin:0 3px 2px 0;white-space:nowrap}
+  .c{text-align:center;color:#1F6B3B;font-weight:700}
+  .ex{white-space:nowrap;color:var(--muted)}
+  .ex a{color:#2C5F8A;font-family:Consolas,monospace;text-decoration:none}
+  .ex a:hover{text-decoration:underline}
+  #empty td{text-align:center;color:var(--muted);padding:30px 12px;font-size:13px}
+  .help{background:#fff;border:1px solid var(--line);border-radius:10px;padding:0 16px 4px;margin:14px 0 0;font-size:12.5px;color:#33404e}
+  .help summary{cursor:pointer;padding:10px 0;font-weight:600;color:var(--ink)}
+  .help table{width:auto;min-width:520px;margin:0 0 10px}
+  .help th,.help td{padding:5px 10px;font-size:12px}
+  .help code{white-space:normal}
+  .tip{font-size:12px;color:var(--muted);margin:0 0 10px}
+  @media(max-width:760px){body{padding:18px 14px 40px}}
+</style></head><body>
+  <h1>信息图库 · 模板目录</h1>
+  <p class="sub">从 @antv/infographic 0.2.20 (MIT) 注册表自动抽取 · 276 个模板 / 7 个家族 · 点家族卡筛选，输入关键字过滤（多个词用空格 AND）· 构建于 2026-12-17 09:23 UTC</p>
+  <nav><a href="palettes.html">配色库（13 套）</a><a href="cases.html">回归报告（30 条）</a><a href="compose-promo-review/index.html">多图编排示例</a><a href="case-A.html">样例用例 A</a></nav>
+  <div class="stats">
+    <div><b>276</b><span>模板</span></div>
+    <div><b>7</b><span>家族</span></div>
+    <div><b>42</b><span>种结构</span></div>
+    <div><b>106</b><span>支持显示数值</span></div>
+    <div><b>3</b><span>已弃用（默认隐藏）</span></div>
+  </div>
+  <div class="fcards">
+  <button type="button" class="fcard" data-fam="chart" title="数值序列 / 占比 / 词频，要给准确数">
+    <span class="dot" style="background:#0F6E62"></span>
+    <b>统计图</b><em>chart</em>
+    <span class="n">11</span>
+    <small>5 种结构 · 数据键 <code>values</code></small>
+  </button>
+  <button type="button" class="fcard" data-fam="compare" title="双方对峙、逐条对照、SWOT、左右层级比较">
+    <span class="dot" style="background:#C8553D"></span>
+    <b>对比</b><em>compare</em>
+    <span class="n">20</span>
+    <small>4 种结构 · 数据键 <code>compares</code></small>
+  </button>
+  <button type="button" class="fcard" data-fam="hierarchy" title="从属、拆解、分类、思维导图、分层结构">
+    <span class="dot" style="background:#1F3A5F"></span>
+    <b>层级 / 树</b><em>hierarchy</em>
+    <span class="n">112</span>
+    <small>3 种结构 · 数据键 <code>root</code></small>
+  </button>
+  <button type="button" class="fcard" data-fam="list" title="同级条目罗列，无先后无层级">
+    <span class="dot" style="background:#7A5C1E"></span>
+    <b>并列要点</b><em>list</em>
+    <span class="n">29</span>
+    <small>8 种结构 · 数据键 <code>lists</code></small>
+  </button>
+  <button type="button" class="fcard" data-fam="quadrant" title="两个维度交叉定位">
+    <span class="dot" style="background:#6A4C93"></span>
+    <b>四象限</b><em>quadrant</em>
+    <span class="n">3</span>
+    <small>1 种结构 · 数据键 <code>compares</code> · 3 个已弃用</small>
+  </button>
+  <button type="button" class="fcard" data-fam="relation" title="对象之间有连线、流程依赖、网络">
+    <span class="dot" style="background:#2C5F8A"></span>
+    <b>关系 / 网络</b><em>relation</em>
+    <span class="n">18</span>
+    <small>3 种结构 · 数据键 <code>nodes + relations</code></small>
+  </button>
+  <button type="button" class="fcard" data-fam="sequence" title="步骤、阶段、时间线、路线图、漏斗、金字塔">
+    <span class="dot" style="background:#3F6B3C"></span>
+    <b>顺序 / 流程</b><em>sequence</em>
+    <span class="n">83</span>
+    <small>19 种结构 · 数据键 <code>sequences</code></small>
+  </button>
+  </div>
+  <div class="bar">
+    <input id="q" type="search" placeholder="搜模板名 / 结构 / 数据键 / 中文词，如 funnel、饼图、时间线、compares（按 / 聚焦）" autocomplete="off">
+    <label><input type="checkbox" id="onlyVal"> 仅支持数值</label>
+    <label><input type="checkbox" id="hideDep" checked> 隐藏已弃用</label>
+    <select id="ori" title="方向">
+      <option value="">方向：全部</option>
+      <option value="lr">横向 lr</option>
+      <option value="tb">纵向 tb</option>
+    </select>
+    <button type="button" id="clear">清空</button>
+    <span class="cnt" id="cnt"></span>
+  </div>
+  <div class="wrap"><table>
+    <thead><tr><th>家族</th><th>模板 ID</th><th>结构</th><th>数据键</th><th>条目组件</th><th>方向</th><th>数值</th><th>中文关键词</th><th>参考用例</th></tr></thead>
+    <tbody id="tb">
+<tr data-fam="chart" data-id="chart-bar-plain-text" data-or="" data-val="1" data-dep="0" data-kw="chart-bar-plain-text chart-bar values plain-text 统计图 chart 柱状图 条形图 数值">
+    <td><span class="tag" style="background:#0F6E62">统计图</span></td>
+    <td class="tid">chart-bar-plain-text</td>
+    <td><code>chart-bar</code></td>
+    <td><code>values</code></td>
+    <td>plain-text</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">柱状图</span><span class="hint">条形图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="chart" data-id="chart-column-simple" data-or="" data-val="1" data-dep="0" data-kw="chart-column-simple chart-column values simple 统计图 chart 柱状图 条形图 数值">
+    <td><span class="tag" style="background:#0F6E62">统计图</span></td>
+    <td class="tid">chart-column-simple</td>
+    <td><code>chart-column</code></td>
+    <td><code>values</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">柱状图</span><span class="hint">条形图</span></td>
+    <td class="ex">例 <a href="case-D.html" title="八个渠道的合作资金贡献">D</a> <a href="case-K.html" title="2026 年八个方案的合作资金排名">K</a> <a href="case-L.html" title="五个渠道的线索转化率排行">L</a> <a href="case-M.html" title="合作方门店规模的分布">M</a> <a href="case-N.html" title="应收回款周期的分布">N</a> <a href="case-AC.html" title="2026 年合作资金收入构成">AC</a></td>
+  </tr>
+<tr data-fam="chart" data-id="chart-line-plain-text" data-or="" data-val="1" data-dep="0" data-kw="chart-line-plain-text chart-line values plain-text 统计图 chart 折线 趋势 数值">
+    <td><span class="tag" style="background:#0F6E62">统计图</span></td>
+    <td class="tid">chart-line-plain-text</td>
+    <td><code>chart-line</code></td>
+    <td><code>values</code></td>
+    <td>plain-text</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span></td>
+    <td class="ex">例 <a href="case-C.html" title="2026 年基础资金逐季走高">C</a> <a href="case-AB.html" title="2026 下半年月度新签约方案数">AB</a></td>
+  </tr>
+<tr data-fam="chart" data-id="chart-pie-compact-card" data-or="" data-val="1" data-dep="0" data-kw="chart-pie-compact-card chart-pie values compact-card 统计图 chart 饼图 环形图 占比 数值 图标">
+    <td><span class="tag" style="background:#0F6E62">统计图</span></td>
+    <td class="tid">chart-pie-compact-card</td>
+    <td><code>chart-pie</code></td>
+    <td><code>values</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">饼图</span><span class="hint">环形图</span><span class="hint">占比</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="chart" data-id="chart-pie-donut-compact-card" data-or="" data-val="1" data-dep="0" data-kw="chart-pie-donut-compact-card chart-pie values compact-card 统计图 chart 饼图 环形图 占比 数值 图标">
+    <td><span class="tag" style="background:#0F6E62">统计图</span></td>
+    <td class="tid">chart-pie-donut-compact-card</td>
+    <td><code>chart-pie</code></td>
+    <td><code>values</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">饼图</span><span class="hint">环形图</span><span class="hint">占比</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="chart" data-id="chart-pie-donut-pill-badge" data-or="" data-val="1" data-dep="0" data-kw="chart-pie-donut-pill-badge chart-pie values pill-badge 统计图 chart 饼图 环形图 占比 胶囊 徽章 数值">
+    <td><span class="tag" style="background:#0F6E62">统计图</span></td>
+    <td class="tid">chart-pie-donut-pill-badge</td>
+    <td><code>chart-pie</code></td>
+    <td><code>values</code></td>
+    <td>pill-badge</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">饼图</span><span class="hint">环形图</span><span class="hint">占比</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="chart" data-id="chart-pie-donut-plain-text" data-or="" data-val="1" data-dep="0" data-kw="chart-pie-donut-plain-text chart-pie values plain-text 统计图 chart 饼图 环形图 占比 数值">
+    <td><span class="tag" style="background:#0F6E62">统计图</span></td>
+    <td class="tid">chart-pie-donut-plain-text</td>
+    <td><code>chart-pie</code></td>
+    <td><code>values</code></td>
+    <td>plain-text</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">饼图</span><span class="hint">环形图</span><span class="hint">占比</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="chart" data-id="chart-pie-pill-badge" data-or="" data-val="1" data-dep="0" data-kw="chart-pie-pill-badge chart-pie values pill-badge 统计图 chart 饼图 环形图 占比 胶囊 徽章 数值">
+    <td><span class="tag" style="background:#0F6E62">统计图</span></td>
+    <td class="tid">chart-pie-pill-badge</td>
+    <td><code>chart-pie</code></td>
+    <td><code>values</code></td>
+    <td>pill-badge</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">饼图</span><span class="hint">环形图</span><span class="hint">占比</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="chart" data-id="chart-pie-plain-text" data-or="" data-val="1" data-dep="0" data-kw="chart-pie-plain-text chart-pie values plain-text 统计图 chart 饼图 环形图 占比 数值">
+    <td><span class="tag" style="background:#0F6E62">统计图</span></td>
+    <td class="tid">chart-pie-plain-text</td>
+    <td><code>chart-pie</code></td>
+    <td><code>values</code></td>
+    <td>plain-text</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">饼图</span><span class="hint">环形图</span><span class="hint">占比</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="chart" data-id="chart-wordcloud" data-or="" data-val="1" data-dep="0" data-kw="chart-wordcloud chart-wordcloud values simple 统计图 chart 词云 数值">
+    <td><span class="tag" style="background:#0F6E62">统计图</span></td>
+    <td class="tid">chart-wordcloud</td>
+    <td><code>chart-wordcloud</code></td>
+    <td><code>values</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">词云</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="chart" data-id="chart-wordcloud-rotate" data-or="" data-val="1" data-dep="0" data-kw="chart-wordcloud-rotate chart-wordcloud values simple 统计图 chart 词云 数值">
+    <td><span class="tag" style="background:#0F6E62">统计图</span></td>
+    <td class="tid">chart-wordcloud-rotate</td>
+    <td><code>chart-wordcloud</code></td>
+    <td><code>values</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">词云</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-binary-horizontal-badge-card-arrow" data-or="lr" data-val="1" data-dep="0" data-kw="compare-binary-horizontal-badge-card-arrow compare-binary-horizontal compares badge-card 对比 compare 双边 vs 徽章 横向 数值 图标">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-binary-horizontal-badge-card-arrow</td>
+    <td><code>compare-binary-horizontal</code></td>
+    <td><code>compares</code></td>
+    <td>badge-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">对比</span><span class="hint">双边</span><span class="hint">VS</span></td>
+    <td class="ex">例 <a href="case-A.html" title="两个方案的合作条件对照">A</a> <a href="case-AA.html" title="方案 A vs 方案 B：两种联合推广发行方式">AA</a></td>
+  </tr>
+<tr data-fam="compare" data-id="compare-binary-horizontal-badge-card-fold" data-or="lr" data-val="1" data-dep="0" data-kw="compare-binary-horizontal-badge-card-fold compare-binary-horizontal compares badge-card 对比 compare 双边 vs 徽章 横向 数值 图标">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-binary-horizontal-badge-card-fold</td>
+    <td><code>compare-binary-horizontal</code></td>
+    <td><code>compares</code></td>
+    <td>badge-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">对比</span><span class="hint">双边</span><span class="hint">VS</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-binary-horizontal-badge-card-vs" data-or="lr" data-val="1" data-dep="0" data-kw="compare-binary-horizontal-badge-card-vs compare-binary-horizontal compares badge-card 对比 compare 双边 vs 徽章 横向 数值 图标">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-binary-horizontal-badge-card-vs</td>
+    <td><code>compare-binary-horizontal</code></td>
+    <td><code>compares</code></td>
+    <td>badge-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">对比</span><span class="hint">双边</span><span class="hint">VS</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-binary-horizontal-compact-card-arrow" data-or="lr" data-val="1" data-dep="0" data-kw="compare-binary-horizontal-compact-card-arrow compare-binary-horizontal compares compact-card 对比 compare 双边 vs 横向 数值 图标">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-binary-horizontal-compact-card-arrow</td>
+    <td><code>compare-binary-horizontal</code></td>
+    <td><code>compares</code></td>
+    <td>compact-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">对比</span><span class="hint">双边</span><span class="hint">VS</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-binary-horizontal-compact-card-fold" data-or="lr" data-val="1" data-dep="0" data-kw="compare-binary-horizontal-compact-card-fold compare-binary-horizontal compares compact-card 对比 compare 双边 vs 横向 数值 图标">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-binary-horizontal-compact-card-fold</td>
+    <td><code>compare-binary-horizontal</code></td>
+    <td><code>compares</code></td>
+    <td>compact-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">对比</span><span class="hint">双边</span><span class="hint">VS</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-binary-horizontal-compact-card-vs" data-or="lr" data-val="1" data-dep="0" data-kw="compare-binary-horizontal-compact-card-vs compare-binary-horizontal compares compact-card 对比 compare 双边 vs 横向 数值 图标">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-binary-horizontal-compact-card-vs</td>
+    <td><code>compare-binary-horizontal</code></td>
+    <td><code>compares</code></td>
+    <td>compact-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">对比</span><span class="hint">双边</span><span class="hint">VS</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-binary-horizontal-simple-arrow" data-or="lr" data-val="0" data-dep="0" data-kw="compare-binary-horizontal-simple-arrow compare-binary-horizontal compares simple 对比 compare 双边 vs 横向">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-binary-horizontal-simple-arrow</td>
+    <td><code>compare-binary-horizontal</code></td>
+    <td><code>compares</code></td>
+    <td>simple</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">对比</span><span class="hint">双边</span><span class="hint">VS</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-binary-horizontal-simple-fold" data-or="lr" data-val="0" data-dep="0" data-kw="compare-binary-horizontal-simple-fold compare-binary-horizontal compares simple 对比 compare 双边 vs 横向">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-binary-horizontal-simple-fold</td>
+    <td><code>compare-binary-horizontal</code></td>
+    <td><code>compares</code></td>
+    <td>simple</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">对比</span><span class="hint">双边</span><span class="hint">VS</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-binary-horizontal-simple-vs" data-or="lr" data-val="0" data-dep="0" data-kw="compare-binary-horizontal-simple-vs compare-binary-horizontal compares simple 对比 compare 双边 vs 横向">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-binary-horizontal-simple-vs</td>
+    <td><code>compare-binary-horizontal</code></td>
+    <td><code>compares</code></td>
+    <td>simple</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">对比</span><span class="hint">双边</span><span class="hint">VS</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-binary-horizontal-underline-text-arrow" data-or="lr" data-val="0" data-dep="0" data-kw="compare-binary-horizontal-underline-text-arrow compare-binary-horizontal compares underline-text 对比 compare 折线 趋势 双边 vs 横向">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-binary-horizontal-underline-text-arrow</td>
+    <td><code>compare-binary-horizontal</code></td>
+    <td><code>compares</code></td>
+    <td>underline-text</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">对比</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-binary-horizontal-underline-text-fold" data-or="lr" data-val="0" data-dep="0" data-kw="compare-binary-horizontal-underline-text-fold compare-binary-horizontal compares underline-text 对比 compare 折线 趋势 双边 vs 横向">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-binary-horizontal-underline-text-fold</td>
+    <td><code>compare-binary-horizontal</code></td>
+    <td><code>compares</code></td>
+    <td>underline-text</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">对比</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-binary-horizontal-underline-text-vs" data-or="lr" data-val="0" data-dep="0" data-kw="compare-binary-horizontal-underline-text-vs compare-binary-horizontal compares underline-text 对比 compare 折线 趋势 双边 vs 横向">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-binary-horizontal-underline-text-vs</td>
+    <td><code>compare-binary-horizontal</code></td>
+    <td><code>compares</code></td>
+    <td>underline-text</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">对比</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-hierarchy-left-right-circle-node-pill-badge" data-or="lr" data-val="0" data-dep="0" data-kw="compare-hierarchy-left-right-circle-node-pill-badge compare-hierarchy-left-right compares circle-node pill-badge 对比 compare 层级对比 左右对照 胶囊 徽章 横向">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-hierarchy-left-right-circle-node-pill-badge</td>
+    <td><code>compare-hierarchy-left-right</code></td>
+    <td><code>compares</code></td>
+    <td>circle-node + pill-badge</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">层级对比</span><span class="hint">左右对照</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-hierarchy-left-right-circle-node-plain-text" data-or="lr" data-val="0" data-dep="0" data-kw="compare-hierarchy-left-right-circle-node-plain-text compare-hierarchy-left-right compares circle-node plain-text 对比 compare 层级对比 左右对照 横向">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-hierarchy-left-right-circle-node-plain-text</td>
+    <td><code>compare-hierarchy-left-right</code></td>
+    <td><code>compares</code></td>
+    <td>circle-node + plain-text</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">层级对比</span><span class="hint">左右对照</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-hierarchy-row-letter-card-compact-card" data-or="" data-val="1" data-dep="0" data-kw="compare-hierarchy-row-letter-card-compact-card compare-hierarchy-row compares letter-card compact-card 对比 compare 层级对比 左右对照 数值 图标">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-hierarchy-row-letter-card-compact-card</td>
+    <td><code>compare-hierarchy-row</code></td>
+    <td><code>compares</code></td>
+    <td>letter-card + compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">层级对比</span><span class="hint">左右对照</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-hierarchy-row-letter-card-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="compare-hierarchy-row-letter-card-rounded-rect-node compare-hierarchy-row compares letter-card rounded-rect-node 对比 compare 层级对比 左右对照">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-hierarchy-row-letter-card-rounded-rect-node</td>
+    <td><code>compare-hierarchy-row</code></td>
+    <td><code>compares</code></td>
+    <td>letter-card + rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">层级对比</span><span class="hint">左右对照</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-quadrant-quarter-circular" data-or="" data-val="0" data-dep="0" data-kw="compare-quadrant-quarter-circular quadrant compares quarter-circular 对比 compare 四象限 矩阵 循环 环形流程">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-quadrant-quarter-circular</td>
+    <td><code>quadrant</code></td>
+    <td><code>compares</code></td>
+    <td>quarter-circular</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">四象限</span><span class="hint">矩阵</span><span class="hint">循环</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-quadrant-quarter-simple-card" data-or="" data-val="0" data-dep="0" data-kw="compare-quadrant-quarter-simple-card quadrant compares quarter-simple-card 对比 compare 四象限 矩阵">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-quadrant-quarter-simple-card</td>
+    <td><code>quadrant</code></td>
+    <td><code>compares</code></td>
+    <td>quarter-simple-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">四象限</span><span class="hint">矩阵</span></td>
+    <td class="ex">例 <a href="case-G.html" title="方案评估的四象限定位">G</a> <a href="case-Y.html" title="联合推广方案合作风险的四象限">Y</a></td>
+  </tr>
+<tr data-fam="compare" data-id="compare-quadrant-simple-illus" data-or="" data-val="0" data-dep="0" data-kw="compare-quadrant-simple-illus quadrant compares simple-illus 对比 compare 四象限 矩阵">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-quadrant-simple-illus</td>
+    <td><code>quadrant</code></td>
+    <td><code>compares</code></td>
+    <td>simple-illus</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">四象限</span><span class="hint">矩阵</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="compare" data-id="compare-swot" data-or="" data-val="0" data-dep="0" data-kw="compare-swot compare-hierarchy-row compares letter-card plain-text 对比 compare swot 优势劣势 层级对比 左右对照">
+    <td><span class="tag" style="background:#C8553D">对比</span></td>
+    <td class="tid">compare-swot</td>
+    <td><code>compare-hierarchy-row</code></td>
+    <td><code>compares</code></td>
+    <td>letter-card + plain-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">SWOT</span><span class="hint">优势劣势</span><span class="hint">层级对比</span></td>
+    <td class="ex">例 <a href="case-Z.html" title="某方案联合推广项目的 SWOT">Z</a></td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-mindmap-branch-gradient-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-mindmap-branch-gradient-capsule-item hierarchy-mindmap root capsule-item 层级 / 树 hierarchy 思维导图 脑图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-mindmap-branch-gradient-capsule-item</td>
+    <td><code>hierarchy-mindmap</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">思维导图</span><span class="hint">脑图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-mindmap-branch-gradient-circle-progress" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-mindmap-branch-gradient-circle-progress hierarchy-mindmap root circular-progress 层级 / 树 hierarchy 思维导图 脑图 进度 数值">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-mindmap-branch-gradient-circle-progress</td>
+    <td><code>hierarchy-mindmap</code></td>
+    <td><code>root</code></td>
+    <td>circular-progress</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">思维导图</span><span class="hint">脑图</span><span class="hint">进度</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-mindmap-branch-gradient-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-mindmap-branch-gradient-compact-card hierarchy-mindmap root compact-card 层级 / 树 hierarchy 思维导图 脑图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-mindmap-branch-gradient-compact-card</td>
+    <td><code>hierarchy-mindmap</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">思维导图</span><span class="hint">脑图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-mindmap-branch-gradient-lined-palette" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-mindmap-branch-gradient-lined-palette hierarchy-mindmap root lined-text 层级 / 树 hierarchy 思维导图 脑图 折线 趋势">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-mindmap-branch-gradient-lined-palette</td>
+    <td><code>hierarchy-mindmap</code></td>
+    <td><code>root</code></td>
+    <td>lined-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">思维导图</span><span class="hint">脑图</span><span class="hint">折线</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-mindmap-branch-gradient-rounded-rect" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-mindmap-branch-gradient-rounded-rect hierarchy-mindmap root rounded-rect-node 层级 / 树 hierarchy 思维导图 脑图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-mindmap-branch-gradient-rounded-rect</td>
+    <td><code>hierarchy-mindmap</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">思维导图</span><span class="hint">脑图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-mindmap-level-gradient-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-mindmap-level-gradient-capsule-item hierarchy-mindmap root capsule-item 层级 / 树 hierarchy 思维导图 脑图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-mindmap-level-gradient-capsule-item</td>
+    <td><code>hierarchy-mindmap</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">思维导图</span><span class="hint">脑图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-mindmap-level-gradient-circle-progress" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-mindmap-level-gradient-circle-progress hierarchy-mindmap root circular-progress 层级 / 树 hierarchy 思维导图 脑图 进度 数值">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-mindmap-level-gradient-circle-progress</td>
+    <td><code>hierarchy-mindmap</code></td>
+    <td><code>root</code></td>
+    <td>circular-progress</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">思维导图</span><span class="hint">脑图</span><span class="hint">进度</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-mindmap-level-gradient-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-mindmap-level-gradient-compact-card hierarchy-mindmap root compact-card 层级 / 树 hierarchy 思维导图 脑图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-mindmap-level-gradient-compact-card</td>
+    <td><code>hierarchy-mindmap</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">思维导图</span><span class="hint">脑图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-mindmap-level-gradient-lined-palette" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-mindmap-level-gradient-lined-palette hierarchy-mindmap root lined-text 层级 / 树 hierarchy 思维导图 脑图 折线 趋势">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-mindmap-level-gradient-lined-palette</td>
+    <td><code>hierarchy-mindmap</code></td>
+    <td><code>root</code></td>
+    <td>lined-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">思维导图</span><span class="hint">脑图</span><span class="hint">折线</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-mindmap-level-gradient-rounded-rect" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-mindmap-level-gradient-rounded-rect hierarchy-mindmap root rounded-rect-node 层级 / 树 hierarchy 思维导图 脑图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-mindmap-level-gradient-rounded-rect</td>
+    <td><code>hierarchy-mindmap</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">思维导图</span><span class="hint">脑图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-structure" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-structure hierarchy-structure items simple 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-structure</td>
+    <td><code>hierarchy-structure</code></td>
+    <td><code>items</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-structure-mirror" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-structure-mirror hierarchy-structure items simple 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-structure-mirror</td>
+    <td><code>hierarchy-structure</code></td>
+    <td><code>items</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-curved-line-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-bt-curved-line-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-curved-line-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-curved-line-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-curved-line-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 折线 趋势 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-curved-line-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-curved-line-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-bt-curved-line-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-curved-line-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-curved-line-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-curved-line-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 折线 趋势 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-curved-line-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-curved-line-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-curved-line-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 折线 趋势 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-curved-line-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-dashed-arrow-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-bt-dashed-arrow-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-dashed-arrow-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-dashed-arrow-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-dashed-arrow-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-dashed-arrow-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-dashed-arrow-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-bt-dashed-arrow-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-dashed-arrow-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-dashed-arrow-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-dashed-arrow-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-dashed-arrow-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-dashed-arrow-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-dashed-arrow-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-dashed-arrow-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-dashed-line-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-bt-dashed-line-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-dashed-line-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-dashed-line-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-dashed-line-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 折线 趋势 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-dashed-line-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-dashed-line-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-bt-dashed-line-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-dashed-line-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-dashed-line-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-dashed-line-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 折线 趋势 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-dashed-line-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-dashed-line-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-dashed-line-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 折线 趋势 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-dashed-line-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-distributed-origin-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-bt-distributed-origin-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-distributed-origin-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-distributed-origin-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-distributed-origin-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-distributed-origin-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-distributed-origin-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-bt-distributed-origin-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-distributed-origin-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-distributed-origin-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-distributed-origin-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-distributed-origin-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-distributed-origin-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-distributed-origin-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-distributed-origin-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-tech-style-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-bt-tech-style-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-tech-style-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-tech-style-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-tech-style-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-tech-style-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-tech-style-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-bt-tech-style-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-tech-style-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-tech-style-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-tech-style-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-tech-style-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-bt-tech-style-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-bt-tech-style-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-bt-tech-style-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-curved-line-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-curved-line-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-curved-line-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-curved-line-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-curved-line-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 折线 趋势 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-curved-line-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-curved-line-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-curved-line-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-curved-line-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">例 <a href="case-E.html" title="合作收入口径拆解（2026 年实际）">E</a> <a href="case-V.html" title="一条合作线的收入拆分">V</a></td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-curved-line-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-curved-line-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 折线 趋势 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-curved-line-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-curved-line-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-curved-line-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 折线 趋势 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-curved-line-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">例 <a href="case-U.html" title="联合推广周边合作的渠道结构">U</a></td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-dashed-arrow-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-dashed-arrow-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-dashed-arrow-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-dashed-arrow-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-dashed-arrow-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-dashed-arrow-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-dashed-arrow-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-dashed-arrow-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-dashed-arrow-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-dashed-arrow-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-dashed-arrow-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-dashed-arrow-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-dashed-arrow-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-dashed-arrow-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-dashed-arrow-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-dashed-line-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-dashed-line-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-dashed-line-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-dashed-line-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-dashed-line-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 折线 趋势 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-dashed-line-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-dashed-line-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-dashed-line-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-dashed-line-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-dashed-line-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-dashed-line-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 折线 趋势 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-dashed-line-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-dashed-line-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-dashed-line-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 折线 趋势 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-dashed-line-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-distributed-origin-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-distributed-origin-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-distributed-origin-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-distributed-origin-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-distributed-origin-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-distributed-origin-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-distributed-origin-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-distributed-origin-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-distributed-origin-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-distributed-origin-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-distributed-origin-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-distributed-origin-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-distributed-origin-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-distributed-origin-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-distributed-origin-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-curved-line-badge-card" data-or="lr" data-val="1" data-dep="0" data-kw="hierarchy-tree-lr-curved-line-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 徽章 横向 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-curved-line-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-curved-line-capsule-item" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-curved-line-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 折线 趋势 树形 结构图 胶囊 横向 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-curved-line-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-curved-line-compact-card" data-or="lr" data-val="1" data-dep="0" data-kw="hierarchy-tree-lr-curved-line-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 横向 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-curved-line-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-curved-line-ribbon-card" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-curved-line-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 横向">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-curved-line-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-curved-line-rounded-rect-node" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-curved-line-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 折线 趋势 树形 结构图 横向">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-curved-line-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-dashed-arrow-badge-card" data-or="lr" data-val="1" data-dep="0" data-kw="hierarchy-tree-lr-dashed-arrow-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 树形 结构图 徽章 横向 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-dashed-arrow-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-dashed-arrow-capsule-item" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-dashed-arrow-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 树形 结构图 胶囊 横向 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-dashed-arrow-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-dashed-arrow-compact-card" data-or="lr" data-val="1" data-dep="0" data-kw="hierarchy-tree-lr-dashed-arrow-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 树形 结构图 横向 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-dashed-arrow-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-dashed-arrow-ribbon-card" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-dashed-arrow-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 树形 结构图 横向">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-dashed-arrow-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-dashed-arrow-rounded-rect-node" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-dashed-arrow-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 树形 结构图 横向">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-dashed-arrow-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-dashed-line-badge-card" data-or="lr" data-val="1" data-dep="0" data-kw="hierarchy-tree-lr-dashed-line-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 徽章 横向 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-dashed-line-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-dashed-line-capsule-item" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-dashed-line-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 折线 趋势 树形 结构图 胶囊 横向 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-dashed-line-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-dashed-line-compact-card" data-or="lr" data-val="1" data-dep="0" data-kw="hierarchy-tree-lr-dashed-line-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 横向 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-dashed-line-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-dashed-line-ribbon-card" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-dashed-line-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 横向">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-dashed-line-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-dashed-line-rounded-rect-node" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-dashed-line-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 折线 趋势 树形 结构图 横向">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-dashed-line-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-distributed-origin-badge-card" data-or="lr" data-val="1" data-dep="0" data-kw="hierarchy-tree-lr-distributed-origin-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 树形 结构图 徽章 横向 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-distributed-origin-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-distributed-origin-capsule-item" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-distributed-origin-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 树形 结构图 胶囊 横向 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-distributed-origin-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-distributed-origin-compact-card" data-or="lr" data-val="1" data-dep="0" data-kw="hierarchy-tree-lr-distributed-origin-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 树形 结构图 横向 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-distributed-origin-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-distributed-origin-ribbon-card" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-distributed-origin-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 树形 结构图 横向">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-distributed-origin-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-distributed-origin-rounded-rect-node" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-distributed-origin-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 树形 结构图 横向">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-distributed-origin-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-tech-style-badge-card" data-or="lr" data-val="1" data-dep="0" data-kw="hierarchy-tree-lr-tech-style-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 树形 结构图 徽章 横向 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-tech-style-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-tech-style-capsule-item" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-tech-style-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 树形 结构图 胶囊 横向 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-tech-style-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-tech-style-compact-card" data-or="lr" data-val="1" data-dep="0" data-kw="hierarchy-tree-lr-tech-style-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 树形 结构图 横向 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-tech-style-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-tech-style-ribbon-card" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-tech-style-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 树形 结构图 横向">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-tech-style-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-lr-tech-style-rounded-rect-node" data-or="lr" data-val="0" data-dep="0" data-kw="hierarchy-tree-lr-tech-style-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 树形 结构图 横向">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-lr-tech-style-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-curved-line-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-rl-curved-line-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-curved-line-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-curved-line-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-curved-line-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 折线 趋势 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-curved-line-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-curved-line-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-rl-curved-line-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-curved-line-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-curved-line-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-curved-line-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 折线 趋势 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-curved-line-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-curved-line-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-curved-line-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 折线 趋势 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-curved-line-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-dashed-arrow-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-rl-dashed-arrow-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-dashed-arrow-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-dashed-arrow-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-dashed-arrow-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-dashed-arrow-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-dashed-arrow-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-rl-dashed-arrow-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-dashed-arrow-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-dashed-arrow-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-dashed-arrow-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-dashed-arrow-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-dashed-arrow-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-dashed-arrow-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-dashed-arrow-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-dashed-line-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-rl-dashed-line-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-dashed-line-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-dashed-line-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-dashed-line-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 折线 趋势 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-dashed-line-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-dashed-line-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-rl-dashed-line-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 折线 趋势 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-dashed-line-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-dashed-line-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-dashed-line-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 折线 趋势 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-dashed-line-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-dashed-line-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-dashed-line-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 折线 趋势 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-dashed-line-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">树形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-distributed-origin-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-rl-distributed-origin-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-distributed-origin-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-distributed-origin-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-distributed-origin-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-distributed-origin-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-distributed-origin-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-rl-distributed-origin-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-distributed-origin-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-distributed-origin-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-distributed-origin-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-distributed-origin-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-distributed-origin-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-distributed-origin-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-distributed-origin-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-tech-style-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-rl-tech-style-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-tech-style-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-tech-style-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-tech-style-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-tech-style-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-tech-style-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-rl-tech-style-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-tech-style-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-tech-style-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-tech-style-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-tech-style-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-rl-tech-style-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-rl-tech-style-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-rl-tech-style-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-tech-style-badge-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-tech-style-badge-card hierarchy-tree root badge-card 层级 / 树 hierarchy 树形 结构图 徽章 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-tech-style-badge-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-tech-style-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-tech-style-capsule-item hierarchy-tree root capsule-item 层级 / 树 hierarchy 树形 结构图 胶囊 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-tech-style-capsule-item</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-tech-style-compact-card" data-or="" data-val="1" data-dep="0" data-kw="hierarchy-tree-tech-style-compact-card hierarchy-tree root compact-card 层级 / 树 hierarchy 树形 结构图 数值 图标">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-tech-style-compact-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-tech-style-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-tech-style-ribbon-card hierarchy-tree root ribbon-card 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-tech-style-ribbon-card</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="hierarchy" data-id="hierarchy-tree-tech-style-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="hierarchy-tree-tech-style-rounded-rect-node hierarchy-tree root rounded-rect-node 层级 / 树 hierarchy 树形 结构图">
+    <td><span class="tag" style="background:#1F3A5F">层级 / 树</span></td>
+    <td class="tid">hierarchy-tree-tech-style-rounded-rect-node</td>
+    <td><code>hierarchy-tree</code></td>
+    <td><code>root</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">树形</span><span class="hint">结构图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-column-done-list" data-or="" data-val="0" data-dep="0" data-kw="list-column-done-list list-column lists done-list 并列要点 list 柱状图 条形图 分栏 栏目">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-column-done-list</td>
+    <td><code>list-column</code></td>
+    <td><code>lists</code></td>
+    <td>done-list</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">柱状图</span><span class="hint">条形图</span><span class="hint">分栏</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-column-simple-vertical-arrow" data-or="tb" data-val="0" data-dep="0" data-kw="list-column-simple-vertical-arrow list-column lists simple-vertical-arrow 并列要点 list 柱状图 条形图 分栏 栏目 纵向">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-column-simple-vertical-arrow</td>
+    <td><code>list-column</code></td>
+    <td><code>lists</code></td>
+    <td>simple-vertical-arrow</td>
+    <td>纵向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">柱状图</span><span class="hint">条形图</span><span class="hint">分栏</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-column-vertical-icon-arrow" data-or="tb" data-val="0" data-dep="0" data-kw="list-column-vertical-icon-arrow list-column lists vertical-icon-arrow 并列要点 list 柱状图 条形图 分栏 栏目 纵向 图标">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-column-vertical-icon-arrow</td>
+    <td><code>list-column</code></td>
+    <td><code>lists</code></td>
+    <td>vertical-icon-arrow</td>
+    <td>纵向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">柱状图</span><span class="hint">条形图</span><span class="hint">分栏</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-grid-badge-card" data-or="" data-val="1" data-dep="0" data-kw="list-grid-badge-card list-grid lists badge-card 并列要点 list 卡片网格 宫格 徽章 数值 图标">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-grid-badge-card</td>
+    <td><code>list-grid</code></td>
+    <td><code>lists</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">卡片网格</span><span class="hint">宫格</span><span class="hint">徽章</span></td>
+    <td class="ex">例 <a href="case-H.html" title="四条产品线的客户复购率">H</a></td>
+  </tr>
+<tr data-fam="list" data-id="list-grid-candy-card-lite" data-or="" data-val="0" data-dep="0" data-kw="list-grid-candy-card-lite list-grid lists candy-card-lite 并列要点 list 卡片网格 宫格">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-grid-candy-card-lite</td>
+    <td><code>list-grid</code></td>
+    <td><code>lists</code></td>
+    <td>candy-card-lite</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">卡片网格</span><span class="hint">宫格</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-grid-circular-progress" data-or="" data-val="1" data-dep="0" data-kw="list-grid-circular-progress list-grid lists circular-progress 并列要点 list 循环 环形流程 卡片网格 宫格 进度 数值">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-grid-circular-progress</td>
+    <td><code>list-grid</code></td>
+    <td><code>lists</code></td>
+    <td>circular-progress</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">循环</span><span class="hint">环形流程</span><span class="hint">卡片网格</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-grid-compact-card" data-or="" data-val="1" data-dep="0" data-kw="list-grid-compact-card list-grid lists compact-card 并列要点 list 卡片网格 宫格 数值 图标">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-grid-compact-card</td>
+    <td><code>list-grid</code></td>
+    <td><code>lists</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">卡片网格</span><span class="hint">宫格</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-grid-done-list" data-or="" data-val="0" data-dep="0" data-kw="list-grid-done-list list-grid lists done-list 并列要点 list 卡片网格 宫格">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-grid-done-list</td>
+    <td><code>list-grid</code></td>
+    <td><code>lists</code></td>
+    <td>done-list</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">卡片网格</span><span class="hint">宫格</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-grid-horizontal-icon-arrow" data-or="lr" data-val="0" data-dep="0" data-kw="list-grid-horizontal-icon-arrow list-grid lists horizontal-icon-arrow 并列要点 list 卡片网格 宫格 横向 图标">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-grid-horizontal-icon-arrow</td>
+    <td><code>list-grid</code></td>
+    <td><code>lists</code></td>
+    <td>horizontal-icon-arrow</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">卡片网格</span><span class="hint">宫格</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-grid-progress-card" data-or="" data-val="1" data-dep="0" data-kw="list-grid-progress-card list-grid lists progress-card 并列要点 list 卡片网格 宫格 进度 数值">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-grid-progress-card</td>
+    <td><code>list-grid</code></td>
+    <td><code>lists</code></td>
+    <td>progress-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">卡片网格</span><span class="hint">宫格</span><span class="hint">进度</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-grid-ribbon-card" data-or="" data-val="0" data-dep="0" data-kw="list-grid-ribbon-card list-grid lists ribbon-card 并列要点 list 卡片网格 宫格">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-grid-ribbon-card</td>
+    <td><code>list-grid</code></td>
+    <td><code>lists</code></td>
+    <td>ribbon-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">卡片网格</span><span class="hint">宫格</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-grid-simple" data-or="" data-val="0" data-dep="0" data-kw="list-grid-simple list-grid lists simple 并列要点 list 卡片网格 宫格">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-grid-simple</td>
+    <td><code>list-grid</code></td>
+    <td><code>lists</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">卡片网格</span><span class="hint">宫格</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-pyramid-badge-card" data-or="" data-val="1" data-dep="0" data-kw="list-pyramid-badge-card list-pyramid lists badge-card 并列要点 list 金字塔 徽章 数值 图标">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-pyramid-badge-card</td>
+    <td><code>list-pyramid</code></td>
+    <td><code>lists</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">金字塔</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-pyramid-compact-card" data-or="" data-val="1" data-dep="0" data-kw="list-pyramid-compact-card list-pyramid lists compact-card 并列要点 list 金字塔 数值 图标">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-pyramid-compact-card</td>
+    <td><code>list-pyramid</code></td>
+    <td><code>lists</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">金字塔</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-pyramid-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="list-pyramid-rounded-rect-node list-pyramid lists rounded-rect-node 并列要点 list 金字塔">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-pyramid-rounded-rect-node</td>
+    <td><code>list-pyramid</code></td>
+    <td><code>lists</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">金字塔</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-row-circular-progress" data-or="" data-val="1" data-dep="0" data-kw="list-row-circular-progress list-row lists circular-progress 并列要点 list 循环 环形流程 列表 条目 进度 数值">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-row-circular-progress</td>
+    <td><code>list-row</code></td>
+    <td><code>lists</code></td>
+    <td>circular-progress</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">循环</span><span class="hint">环形流程</span><span class="hint">列表</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-row-horizontal-icon-arrow" data-or="lr" data-val="0" data-dep="0" data-kw="list-row-horizontal-icon-arrow list-row lists horizontal-icon-arrow 并列要点 list 列表 条目 横向 图标">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-row-horizontal-icon-arrow</td>
+    <td><code>list-row</code></td>
+    <td><code>lists</code></td>
+    <td>horizontal-icon-arrow</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">列表</span><span class="hint">条目</span></td>
+    <td class="ex">例 <a href="case-I.html" title="联合推广协议签署前的五项合规检查">I</a></td>
+  </tr>
+<tr data-fam="list" data-id="list-row-horizontal-icon-line" data-or="lr" data-val="0" data-dep="0" data-kw="list-row-horizontal-icon-line list-row lists horizontal-icon-line 并列要点 list 折线 趋势 列表 条目 横向 图标">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-row-horizontal-icon-line</td>
+    <td><code>list-row</code></td>
+    <td><code>lists</code></td>
+    <td>horizontal-icon-line</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">列表</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-row-simple-horizontal-arrow" data-or="lr" data-val="0" data-dep="0" data-kw="list-row-simple-horizontal-arrow list-row lists simple-horizontal-arrow 并列要点 list 列表 条目 横向">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-row-simple-horizontal-arrow</td>
+    <td><code>list-row</code></td>
+    <td><code>lists</code></td>
+    <td>simple-horizontal-arrow</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">列表</span><span class="hint">条目</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-row-simple-illus" data-or="" data-val="0" data-dep="0" data-kw="list-row-simple-illus list-row lists simple-illus 并列要点 list 列表 条目">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-row-simple-illus</td>
+    <td><code>list-row</code></td>
+    <td><code>lists</code></td>
+    <td>simple-illus</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">列表</span><span class="hint">条目</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-sector-half-plain-text" data-or="" data-val="0" data-dep="0" data-kw="list-sector-half-plain-text list-sector lists plain-text 并列要点 list 扇形 分栏">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-sector-half-plain-text</td>
+    <td><code>list-sector</code></td>
+    <td><code>lists</code></td>
+    <td>plain-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">扇形</span><span class="hint">分栏</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-sector-plain-text" data-or="" data-val="0" data-dep="0" data-kw="list-sector-plain-text list-sector lists plain-text 并列要点 list 扇形 分栏">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-sector-plain-text</td>
+    <td><code>list-sector</code></td>
+    <td><code>lists</code></td>
+    <td>plain-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">扇形</span><span class="hint">分栏</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-sector-simple" data-or="" data-val="0" data-dep="0" data-kw="list-sector-simple list-sector lists simple 并列要点 list 扇形 分栏">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-sector-simple</td>
+    <td><code>list-sector</code></td>
+    <td><code>lists</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">扇形</span><span class="hint">分栏</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-waterfall-badge-card" data-or="" data-val="1" data-dep="0" data-kw="list-waterfall-badge-card list-waterfall lists badge-card 并列要点 list 瀑布 增减 徽章 数值 图标">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-waterfall-badge-card</td>
+    <td><code>list-waterfall</code></td>
+    <td><code>lists</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">瀑布</span><span class="hint">增减</span><span class="hint">徽章</span></td>
+    <td class="ex">例 <a href="case-J.html" title="合作资金从签约到实收的逐项增减">J</a></td>
+  </tr>
+<tr data-fam="list" data-id="list-waterfall-compact-card" data-or="" data-val="1" data-dep="0" data-kw="list-waterfall-compact-card list-waterfall lists compact-card 并列要点 list 瀑布 增减 数值 图标">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-waterfall-compact-card</td>
+    <td><code>list-waterfall</code></td>
+    <td><code>lists</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">瀑布</span><span class="hint">增减</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-zigzag-down-compact-card" data-or="" data-val="1" data-dep="0" data-kw="list-zigzag-down-compact-card list-zigzag-down lists compact-card 并列要点 list 之字形 折线路径 数值 图标">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-zigzag-down-compact-card</td>
+    <td><code>list-zigzag-down</code></td>
+    <td><code>lists</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">之字形</span><span class="hint">折线路径</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-zigzag-down-simple" data-or="" data-val="0" data-dep="0" data-kw="list-zigzag-down-simple list-zigzag-down lists simple 并列要点 list 之字形 折线路径">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-zigzag-down-simple</td>
+    <td><code>list-zigzag-down</code></td>
+    <td><code>lists</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">之字形</span><span class="hint">折线路径</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-zigzag-up-compact-card" data-or="" data-val="1" data-dep="0" data-kw="list-zigzag-up-compact-card list-zigzag-up lists compact-card 并列要点 list 之字形 折线路径 数值 图标">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-zigzag-up-compact-card</td>
+    <td><code>list-zigzag-up</code></td>
+    <td><code>lists</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">之字形</span><span class="hint">折线路径</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="list" data-id="list-zigzag-up-simple" data-or="" data-val="0" data-dep="0" data-kw="list-zigzag-up-simple list-zigzag-up lists simple 并列要点 list 之字形 折线路径">
+    <td><span class="tag" style="background:#7A5C1E">并列要点</span></td>
+    <td class="tid">list-zigzag-up-simple</td>
+    <td><code>list-zigzag-up</code></td>
+    <td><code>lists</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">之字形</span><span class="hint">折线路径</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="quadrant" data-id="quadrant-quarter-circular" data-or="" data-val="0" data-dep="1" data-kw="quadrant-quarter-circular quadrant compares quarter-circular 四象限 quadrant 矩阵 循环 环形流程 弃用">
+    <td><span class="tag" style="background:#6A4C93">四象限</span></td>
+    <td class="tid">quadrant-quarter-circular <span class="dep">已弃用</span></td>
+    <td><code>quadrant</code></td>
+    <td><code>compares</code></td>
+    <td>quarter-circular</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">四象限</span><span class="hint">矩阵</span><span class="hint">循环</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="quadrant" data-id="quadrant-quarter-simple-card" data-or="" data-val="0" data-dep="1" data-kw="quadrant-quarter-simple-card quadrant compares quarter-simple-card 四象限 quadrant 矩阵 弃用">
+    <td><span class="tag" style="background:#6A4C93">四象限</span></td>
+    <td class="tid">quadrant-quarter-simple-card <span class="dep">已弃用</span></td>
+    <td><code>quadrant</code></td>
+    <td><code>compares</code></td>
+    <td>quarter-simple-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">四象限</span><span class="hint">矩阵</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="quadrant" data-id="quadrant-simple-illus" data-or="" data-val="0" data-dep="1" data-kw="quadrant-simple-illus quadrant compares simple-illus 四象限 quadrant 矩阵 弃用">
+    <td><span class="tag" style="background:#6A4C93">四象限</span></td>
+    <td class="tid">quadrant-simple-illus <span class="dep">已弃用</span></td>
+    <td><code>quadrant</code></td>
+    <td><code>compares</code></td>
+    <td>simple-illus</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">四象限</span><span class="hint">矩阵</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-circle-circular-progress" data-or="" data-val="1" data-dep="0" data-kw="relation-circle-circular-progress relation-circle nodes relations circular-progress 关系 / 网络 relation 循环 环形流程 进度 数值">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-circle-circular-progress</td>
+    <td><code>relation-circle</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>circular-progress</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">循环</span><span class="hint">环形流程</span><span class="hint">进度</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-circle-icon-badge" data-or="" data-val="1" data-dep="0" data-kw="relation-circle-icon-badge relation-circle nodes relations icon-badge 关系 / 网络 relation 徽章 数值 图标">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-circle-icon-badge</td>
+    <td><code>relation-circle</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>icon-badge</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-lr-animated-badge-card" data-or="lr" data-val="1" data-dep="0" data-kw="relation-dagre-flow-lr-animated-badge-card relation-dagre-flow nodes relations badge-card 关系 / 网络 relation 流程 有向图 徽章 横向 数值 图标">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-lr-animated-badge-card</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>badge-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-lr-animated-capsule" data-or="lr" data-val="0" data-dep="0" data-kw="relation-dagre-flow-lr-animated-capsule relation-dagre-flow nodes relations capsule-item 关系 / 网络 relation 流程 有向图 胶囊 横向 图标">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-lr-animated-capsule</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>capsule-item</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-lr-animated-compact-card" data-or="lr" data-val="1" data-dep="0" data-kw="relation-dagre-flow-lr-animated-compact-card relation-dagre-flow nodes relations compact-card 关系 / 网络 relation 流程 有向图 横向 数值 图标">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-lr-animated-compact-card</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>compact-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-lr-animated-simple-circle-node" data-or="lr" data-val="0" data-dep="0" data-kw="relation-dagre-flow-lr-animated-simple-circle-node relation-dagre-flow nodes relations simple-circle-node 关系 / 网络 relation 流程 有向图 横向">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-lr-animated-simple-circle-node</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>simple-circle-node</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-lr-badge-card" data-or="lr" data-val="1" data-dep="0" data-kw="relation-dagre-flow-lr-badge-card relation-dagre-flow nodes relations badge-card 关系 / 网络 relation 流程 有向图 徽章 横向 数值 图标">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-lr-badge-card</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>badge-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-lr-compact-card" data-or="lr" data-val="1" data-dep="0" data-kw="relation-dagre-flow-lr-compact-card relation-dagre-flow nodes relations compact-card 关系 / 网络 relation 流程 有向图 横向 数值 图标">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-lr-compact-card</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>compact-card</td>
+    <td>横向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-lr-simple-circle-node" data-or="lr" data-val="0" data-dep="0" data-kw="relation-dagre-flow-lr-simple-circle-node relation-dagre-flow nodes relations simple-circle-node 关系 / 网络 relation 流程 有向图 横向">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-lr-simple-circle-node</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>simple-circle-node</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-tb-animated-badge-card" data-or="tb" data-val="1" data-dep="0" data-kw="relation-dagre-flow-tb-animated-badge-card relation-dagre-flow nodes relations badge-card 关系 / 网络 relation 流程 有向图 徽章 纵向 数值 图标">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-tb-animated-badge-card</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>badge-card</td>
+    <td>纵向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-tb-animated-capsule" data-or="tb" data-val="0" data-dep="0" data-kw="relation-dagre-flow-tb-animated-capsule relation-dagre-flow nodes relations capsule-item 关系 / 网络 relation 流程 有向图 胶囊 纵向 图标">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-tb-animated-capsule</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>capsule-item</td>
+    <td>纵向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-tb-animated-compact-card" data-or="tb" data-val="1" data-dep="0" data-kw="relation-dagre-flow-tb-animated-compact-card relation-dagre-flow nodes relations compact-card 关系 / 网络 relation 流程 有向图 纵向 数值 图标">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-tb-animated-compact-card</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>compact-card</td>
+    <td>纵向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-tb-animated-simple-circle-node" data-or="tb" data-val="0" data-dep="0" data-kw="relation-dagre-flow-tb-animated-simple-circle-node relation-dagre-flow nodes relations simple-circle-node 关系 / 网络 relation 流程 有向图 纵向">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-tb-animated-simple-circle-node</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>simple-circle-node</td>
+    <td>纵向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-tb-badge-card" data-or="tb" data-val="1" data-dep="0" data-kw="relation-dagre-flow-tb-badge-card relation-dagre-flow nodes relations badge-card 关系 / 网络 relation 流程 有向图 徽章 纵向 数值 图标">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-tb-badge-card</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>badge-card</td>
+    <td>纵向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span><span class="hint">徽章</span></td>
+    <td class="ex">例 <a href="case-F.html" title="一次联合推广的四方关系">F</a> <a href="case-W.html" title="一次联合推广的六方协作网络">W</a> <a href="case-X.html" title="集团与三家子公司的持股关系">X</a></td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-tb-compact-card" data-or="tb" data-val="1" data-dep="0" data-kw="relation-dagre-flow-tb-compact-card relation-dagre-flow nodes relations compact-card 关系 / 网络 relation 流程 有向图 纵向 数值 图标">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-tb-compact-card</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>compact-card</td>
+    <td>纵向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-dagre-flow-tb-simple-circle-node" data-or="tb" data-val="0" data-dep="0" data-kw="relation-dagre-flow-tb-simple-circle-node relation-dagre-flow nodes relations simple-circle-node 关系 / 网络 relation 流程 有向图 纵向">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-dagre-flow-tb-simple-circle-node</td>
+    <td><code>relation-dagre-flow</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>simple-circle-node</td>
+    <td>纵向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">流程</span><span class="hint">有向图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-network-icon-badge" data-or="" data-val="1" data-dep="0" data-kw="relation-network-icon-badge relation-network nodes relations icon-badge 关系 / 网络 relation 网络 关系图 徽章 数值 图标">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-network-icon-badge</td>
+    <td><code>relation-network</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>icon-badge</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">网络</span><span class="hint">关系图</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="relation" data-id="relation-network-simple-circle-node" data-or="" data-val="0" data-dep="0" data-kw="relation-network-simple-circle-node relation-network nodes relations simple-circle-node 关系 / 网络 relation 网络 关系图">
+    <td><span class="tag" style="background:#2C5F8A">关系 / 网络</span></td>
+    <td class="tid">relation-network-simple-circle-node</td>
+    <td><code>relation-network</code></td>
+    <td><code>nodes + relations</code></td>
+    <td>simple-circle-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">网络</span><span class="hint">关系图</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-ascending-stairs-3d-simple" data-or="" data-val="0" data-dep="0" data-kw="sequence-ascending-stairs-3d-simple sequence-ascending-stairs-3d sequences simple 顺序 / 流程 sequence 步骤 阶梯 进阶 3d">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-ascending-stairs-3d-simple</td>
+    <td><code>sequence-ascending-stairs-3d</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-ascending-stairs-3d-underline-text" data-or="" data-val="0" data-dep="0" data-kw="sequence-ascending-stairs-3d-underline-text sequence-ascending-stairs-3d sequences underline-text 顺序 / 流程 sequence 折线 趋势 步骤 阶梯 进阶 3d">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-ascending-stairs-3d-underline-text</td>
+    <td><code>sequence-ascending-stairs-3d</code></td>
+    <td><code>sequences</code></td>
+    <td>underline-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">步骤</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-ascending-steps" data-or="" data-val="0" data-dep="0" data-kw="sequence-ascending-steps sequence-ascending-steps sequences l-corner-card 顺序 / 流程 sequence 步骤 阶梯 进阶">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-ascending-steps</td>
+    <td><code>sequence-ascending-steps</code></td>
+    <td><code>sequences</code></td>
+    <td>l-corner-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-circle-arrows-indexed-card" data-or="" data-val="0" data-dep="0" data-kw="sequence-circle-arrows-indexed-card sequence-circle-arrows sequences indexed-card 顺序 / 流程 sequence 循环 环形流程">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-circle-arrows-indexed-card</td>
+    <td><code>sequence-circle-arrows</code></td>
+    <td><code>sequences</code></td>
+    <td>indexed-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">循环</span><span class="hint">环形流程</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-circular-simple" data-or="" data-val="0" data-dep="0" data-kw="sequence-circular-simple sequence-circular sequences simple 顺序 / 流程 sequence 循环 环形流程">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-circular-simple</td>
+    <td><code>sequence-circular</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">循环</span><span class="hint">环形流程</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-circular-underline-text" data-or="" data-val="0" data-dep="0" data-kw="sequence-circular-underline-text sequence-circular sequences underline-text 顺序 / 流程 sequence 折线 趋势 循环 环形流程">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-circular-underline-text</td>
+    <td><code>sequence-circular</code></td>
+    <td><code>sequences</code></td>
+    <td>underline-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">循环</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-color-snake-steps-horizontal-icon-line" data-or="lr" data-val="0" data-dep="0" data-kw="sequence-color-snake-steps-horizontal-icon-line sequence-color-snake-steps sequences horizontal-icon-line 顺序 / 流程 sequence 折线 趋势 步骤 阶梯 进阶 蛇形 蜿蜒 横向 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-color-snake-steps-horizontal-icon-line</td>
+    <td><code>sequence-color-snake-steps</code></td>
+    <td><code>sequences</code></td>
+    <td>horizontal-icon-line</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">步骤</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-color-snake-steps-simple-illus" data-or="" data-val="0" data-dep="0" data-kw="sequence-color-snake-steps-simple-illus sequence-color-snake-steps sequences simple-illus 顺序 / 流程 sequence 步骤 阶梯 进阶 蛇形 蜿蜒">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-color-snake-steps-simple-illus</td>
+    <td><code>sequence-color-snake-steps</code></td>
+    <td><code>sequences</code></td>
+    <td>simple-illus</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-cylinders-3d-simple" data-or="" data-val="0" data-dep="0" data-kw="sequence-cylinders-3d-simple sequence-cylinders-3d sequences simple 顺序 / 流程 sequence 圆柱 立体 3d">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-cylinders-3d-simple</td>
+    <td><code>sequence-cylinders-3d</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">圆柱</span><span class="hint">立体</span><span class="hint">3D</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-filter-mesh-simple" data-or="" data-val="0" data-dep="0" data-kw="sequence-filter-mesh-simple sequence-filter-mesh sequences simple 顺序 / 流程 sequence 筛选">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-filter-mesh-simple</td>
+    <td><code>sequence-filter-mesh</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">筛选</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-filter-mesh-underline-text" data-or="" data-val="0" data-dep="0" data-kw="sequence-filter-mesh-underline-text sequence-filter-mesh sequences underline-text 顺序 / 流程 sequence 折线 趋势 筛选">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-filter-mesh-underline-text</td>
+    <td><code>sequence-filter-mesh</code></td>
+    <td><code>sequences</code></td>
+    <td>underline-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">筛选</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-funnel-simple" data-or="" data-val="0" data-dep="0" data-kw="sequence-funnel-simple sequence-funnel sequences simple 顺序 / 流程 sequence 漏斗">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-funnel-simple</td>
+    <td><code>sequence-funnel</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">漏斗</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-horizontal-zigzag-horizontal-icon-line" data-or="lr" data-val="0" data-dep="0" data-kw="sequence-horizontal-zigzag-horizontal-icon-line sequence-horizontal-zigzag sequences horizontal-icon-line 顺序 / 流程 sequence 折线 趋势 之字形 折线路径 横向 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-horizontal-zigzag-horizontal-icon-line</td>
+    <td><code>sequence-horizontal-zigzag</code></td>
+    <td><code>sequences</code></td>
+    <td>horizontal-icon-line</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">之字形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-horizontal-zigzag-plain-text" data-or="lr" data-val="0" data-dep="0" data-kw="sequence-horizontal-zigzag-plain-text sequence-horizontal-zigzag sequences plain-text 顺序 / 流程 sequence 之字形 折线路径 横向">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-horizontal-zigzag-plain-text</td>
+    <td><code>sequence-horizontal-zigzag</code></td>
+    <td><code>sequences</code></td>
+    <td>plain-text</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">之字形</span><span class="hint">折线路径</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-horizontal-zigzag-simple" data-or="lr" data-val="0" data-dep="0" data-kw="sequence-horizontal-zigzag-simple sequence-horizontal-zigzag sequences simple 顺序 / 流程 sequence 之字形 折线路径 横向">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-horizontal-zigzag-simple</td>
+    <td><code>sequence-horizontal-zigzag</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">之字形</span><span class="hint">折线路径</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-horizontal-zigzag-simple-horizontal-arrow" data-or="lr" data-val="0" data-dep="0" data-kw="sequence-horizontal-zigzag-simple-horizontal-arrow sequence-horizontal-zigzag sequences simple-horizontal-arrow 顺序 / 流程 sequence 之字形 折线路径 横向">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-horizontal-zigzag-simple-horizontal-arrow</td>
+    <td><code>sequence-horizontal-zigzag</code></td>
+    <td><code>sequences</code></td>
+    <td>simple-horizontal-arrow</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">之字形</span><span class="hint">折线路径</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-horizontal-zigzag-simple-illus" data-or="lr" data-val="0" data-dep="0" data-kw="sequence-horizontal-zigzag-simple-illus sequence-horizontal-zigzag sequences simple-illus 顺序 / 流程 sequence 之字形 折线路径 横向">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-horizontal-zigzag-simple-illus</td>
+    <td><code>sequence-horizontal-zigzag</code></td>
+    <td><code>sequences</code></td>
+    <td>simple-illus</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">之字形</span><span class="hint">折线路径</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-horizontal-zigzag-underline-text" data-or="lr" data-val="0" data-dep="0" data-kw="sequence-horizontal-zigzag-underline-text sequence-horizontal-zigzag sequences underline-text 顺序 / 流程 sequence 折线 趋势 之字形 折线路径 横向">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-horizontal-zigzag-underline-text</td>
+    <td><code>sequence-horizontal-zigzag</code></td>
+    <td><code>sequences</code></td>
+    <td>underline-text</td>
+    <td>横向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">之字形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-compact-animated-badge-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-compact-animated-badge-card sequence-interaction sequences relations badge-card 顺序 / 流程 sequence 交互 关联 徽章 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-compact-animated-badge-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-compact-animated-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-compact-animated-capsule-item sequence-interaction sequences relations capsule-item 顺序 / 流程 sequence 交互 关联 胶囊 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-compact-animated-capsule-item</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-compact-animated-compact-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-compact-animated-compact-card sequence-interaction sequences relations compact-card 顺序 / 流程 sequence 交互 关联 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-compact-animated-compact-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-compact-animated-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-compact-animated-rounded-rect-node sequence-interaction sequences relations rounded-rect-node 顺序 / 流程 sequence 交互 关联">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-compact-animated-rounded-rect-node</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-compact-badge-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-compact-badge-card sequence-interaction sequences relations badge-card 顺序 / 流程 sequence 交互 关联 徽章 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-compact-badge-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-compact-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-compact-capsule-item sequence-interaction sequences relations capsule-item 顺序 / 流程 sequence 交互 关联 胶囊 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-compact-capsule-item</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-compact-compact-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-compact-compact-card sequence-interaction sequences relations compact-card 顺序 / 流程 sequence 交互 关联 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-compact-compact-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-compact-dashed-badge-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-compact-dashed-badge-card sequence-interaction sequences relations badge-card 顺序 / 流程 sequence 交互 关联 徽章 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-compact-dashed-badge-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-compact-dashed-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-compact-dashed-capsule-item sequence-interaction sequences relations capsule-item 顺序 / 流程 sequence 交互 关联 胶囊 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-compact-dashed-capsule-item</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-compact-dashed-compact-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-compact-dashed-compact-card sequence-interaction sequences relations compact-card 顺序 / 流程 sequence 交互 关联 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-compact-dashed-compact-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-compact-dashed-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-compact-dashed-rounded-rect-node sequence-interaction sequences relations rounded-rect-node 顺序 / 流程 sequence 交互 关联">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-compact-dashed-rounded-rect-node</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-compact-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-compact-rounded-rect-node sequence-interaction sequences relations rounded-rect-node 顺序 / 流程 sequence 交互 关联">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-compact-rounded-rect-node</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-default-animated-badge-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-default-animated-badge-card sequence-interaction sequences relations badge-card 顺序 / 流程 sequence 交互 关联 徽章 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-default-animated-badge-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-default-animated-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-default-animated-capsule-item sequence-interaction sequences relations capsule-item 顺序 / 流程 sequence 交互 关联 胶囊 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-default-animated-capsule-item</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-default-animated-compact-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-default-animated-compact-card sequence-interaction sequences relations compact-card 顺序 / 流程 sequence 交互 关联 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-default-animated-compact-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-default-animated-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-default-animated-rounded-rect-node sequence-interaction sequences relations rounded-rect-node 顺序 / 流程 sequence 交互 关联">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-default-animated-rounded-rect-node</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-default-badge-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-default-badge-card sequence-interaction sequences relations badge-card 顺序 / 流程 sequence 交互 关联 徽章 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-default-badge-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-default-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-default-capsule-item sequence-interaction sequences relations capsule-item 顺序 / 流程 sequence 交互 关联 胶囊 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-default-capsule-item</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-default-compact-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-default-compact-card sequence-interaction sequences relations compact-card 顺序 / 流程 sequence 交互 关联 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-default-compact-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-default-dashed-badge-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-default-dashed-badge-card sequence-interaction sequences relations badge-card 顺序 / 流程 sequence 交互 关联 徽章 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-default-dashed-badge-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-default-dashed-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-default-dashed-capsule-item sequence-interaction sequences relations capsule-item 顺序 / 流程 sequence 交互 关联 胶囊 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-default-dashed-capsule-item</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-default-dashed-compact-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-default-dashed-compact-card sequence-interaction sequences relations compact-card 顺序 / 流程 sequence 交互 关联 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-default-dashed-compact-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-default-dashed-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-default-dashed-rounded-rect-node sequence-interaction sequences relations rounded-rect-node 顺序 / 流程 sequence 交互 关联">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-default-dashed-rounded-rect-node</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-default-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-default-rounded-rect-node sequence-interaction sequences relations rounded-rect-node 顺序 / 流程 sequence 交互 关联">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-default-rounded-rect-node</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-wide-animated-badge-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-wide-animated-badge-card sequence-interaction sequences relations badge-card 顺序 / 流程 sequence 交互 关联 徽章 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-wide-animated-badge-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-wide-animated-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-wide-animated-capsule-item sequence-interaction sequences relations capsule-item 顺序 / 流程 sequence 交互 关联 胶囊 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-wide-animated-capsule-item</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-wide-animated-compact-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-wide-animated-compact-card sequence-interaction sequences relations compact-card 顺序 / 流程 sequence 交互 关联 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-wide-animated-compact-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-wide-animated-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-wide-animated-rounded-rect-node sequence-interaction sequences relations rounded-rect-node 顺序 / 流程 sequence 交互 关联">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-wide-animated-rounded-rect-node</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-wide-badge-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-wide-badge-card sequence-interaction sequences relations badge-card 顺序 / 流程 sequence 交互 关联 徽章 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-wide-badge-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-wide-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-wide-capsule-item sequence-interaction sequences relations capsule-item 顺序 / 流程 sequence 交互 关联 胶囊 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-wide-capsule-item</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-wide-compact-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-wide-compact-card sequence-interaction sequences relations compact-card 顺序 / 流程 sequence 交互 关联 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-wide-compact-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-wide-dashed-badge-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-wide-dashed-badge-card sequence-interaction sequences relations badge-card 顺序 / 流程 sequence 交互 关联 徽章 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-wide-dashed-badge-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-wide-dashed-capsule-item" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-wide-dashed-capsule-item sequence-interaction sequences relations capsule-item 顺序 / 流程 sequence 交互 关联 胶囊 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-wide-dashed-capsule-item</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>capsule-item</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-wide-dashed-compact-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-interaction-wide-dashed-compact-card sequence-interaction sequences relations compact-card 顺序 / 流程 sequence 交互 关联 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-wide-dashed-compact-card</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-wide-dashed-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-wide-dashed-rounded-rect-node sequence-interaction sequences relations rounded-rect-node 顺序 / 流程 sequence 交互 关联">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-wide-dashed-rounded-rect-node</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-interaction-wide-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="sequence-interaction-wide-rounded-rect-node sequence-interaction sequences relations rounded-rect-node 顺序 / 流程 sequence 交互 关联">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-interaction-wide-rounded-rect-node</td>
+    <td><code>sequence-interaction</code></td>
+    <td><code>sequences + relations</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">交互</span><span class="hint">关联</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-mountain-underline-text" data-or="" data-val="0" data-dep="0" data-kw="sequence-mountain-underline-text sequence-mountain sequences underline-text 顺序 / 流程 sequence 折线 趋势 山峰 里程碑">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-mountain-underline-text</td>
+    <td><code>sequence-mountain</code></td>
+    <td><code>sequences</code></td>
+    <td>underline-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">山峰</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-pyramid-simple" data-or="" data-val="0" data-dep="0" data-kw="sequence-pyramid-simple sequence-pyramid sequences simple 顺序 / 流程 sequence 金字塔">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-pyramid-simple</td>
+    <td><code>sequence-pyramid</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">金字塔</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-roadmap-vertical-badge-card" data-or="tb" data-val="1" data-dep="0" data-kw="sequence-roadmap-vertical-badge-card sequence-roadmap-vertical sequences badge-card 顺序 / 流程 sequence 路线图 规划 徽章 纵向 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-roadmap-vertical-badge-card</td>
+    <td><code>sequence-roadmap-vertical</code></td>
+    <td><code>sequences</code></td>
+    <td>badge-card</td>
+    <td>纵向</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">路线图</span><span class="hint">规划</span><span class="hint">徽章</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-roadmap-vertical-pill-badge" data-or="tb" data-val="0" data-dep="0" data-kw="sequence-roadmap-vertical-pill-badge sequence-roadmap-vertical sequences pill-badge 顺序 / 流程 sequence 路线图 规划 胶囊 徽章 纵向">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-roadmap-vertical-pill-badge</td>
+    <td><code>sequence-roadmap-vertical</code></td>
+    <td><code>sequences</code></td>
+    <td>pill-badge</td>
+    <td>纵向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">路线图</span><span class="hint">规划</span><span class="hint">胶囊</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-roadmap-vertical-plain-text" data-or="tb" data-val="0" data-dep="0" data-kw="sequence-roadmap-vertical-plain-text sequence-roadmap-vertical sequences plain-text 顺序 / 流程 sequence 路线图 规划 纵向">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-roadmap-vertical-plain-text</td>
+    <td><code>sequence-roadmap-vertical</code></td>
+    <td><code>sequences</code></td>
+    <td>plain-text</td>
+    <td>纵向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">路线图</span><span class="hint">规划</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-roadmap-vertical-quarter-circular" data-or="tb" data-val="0" data-dep="0" data-kw="sequence-roadmap-vertical-quarter-circular sequence-roadmap-vertical sequences quarter-circular 顺序 / 流程 sequence 路线图 规划 循环 环形流程 纵向">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-roadmap-vertical-quarter-circular</td>
+    <td><code>sequence-roadmap-vertical</code></td>
+    <td><code>sequences</code></td>
+    <td>quarter-circular</td>
+    <td>纵向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">路线图</span><span class="hint">规划</span><span class="hint">循环</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-roadmap-vertical-quarter-simple-card" data-or="tb" data-val="0" data-dep="0" data-kw="sequence-roadmap-vertical-quarter-simple-card sequence-roadmap-vertical sequences quarter-simple-card 顺序 / 流程 sequence 路线图 规划 纵向">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-roadmap-vertical-quarter-simple-card</td>
+    <td><code>sequence-roadmap-vertical</code></td>
+    <td><code>sequences</code></td>
+    <td>quarter-simple-card</td>
+    <td>纵向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">路线图</span><span class="hint">规划</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-roadmap-vertical-simple" data-or="tb" data-val="0" data-dep="0" data-kw="sequence-roadmap-vertical-simple sequence-roadmap-vertical sequences simple 顺序 / 流程 sequence 路线图 规划 纵向">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-roadmap-vertical-simple</td>
+    <td><code>sequence-roadmap-vertical</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>纵向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">路线图</span><span class="hint">规划</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-roadmap-vertical-underline-text" data-or="tb" data-val="0" data-dep="0" data-kw="sequence-roadmap-vertical-underline-text sequence-roadmap-vertical sequences underline-text 顺序 / 流程 sequence 路线图 规划 折线 趋势 纵向">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-roadmap-vertical-underline-text</td>
+    <td><code>sequence-roadmap-vertical</code></td>
+    <td><code>sequences</code></td>
+    <td>underline-text</td>
+    <td>纵向</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">路线图</span><span class="hint">规划</span><span class="hint">折线</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-snake-steps-compact-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-snake-steps-compact-card sequence-snake-steps sequences compact-card 顺序 / 流程 sequence 步骤 阶梯 进阶 蛇形 蜿蜒 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-snake-steps-compact-card</td>
+    <td><code>sequence-snake-steps</code></td>
+    <td><code>sequences</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-snake-steps-pill-badge" data-or="" data-val="0" data-dep="0" data-kw="sequence-snake-steps-pill-badge sequence-snake-steps sequences pill-badge 顺序 / 流程 sequence 步骤 阶梯 进阶 蛇形 蜿蜒 胶囊 徽章">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-snake-steps-pill-badge</td>
+    <td><code>sequence-snake-steps</code></td>
+    <td><code>sequences</code></td>
+    <td>pill-badge</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-snake-steps-simple" data-or="" data-val="0" data-dep="0" data-kw="sequence-snake-steps-simple sequence-snake-steps sequences simple 顺序 / 流程 sequence 步骤 阶梯 进阶 蛇形 蜿蜒">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-snake-steps-simple</td>
+    <td><code>sequence-snake-steps</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">例 <a href="case-Q.html" title="从下单到出货的六道工序">Q</a> <a href="case-R.html" title="内容审核到上线的五道流程">R</a></td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-snake-steps-simple-illus" data-or="" data-val="0" data-dep="0" data-kw="sequence-snake-steps-simple-illus sequence-snake-steps sequences simple-illus 顺序 / 流程 sequence 步骤 阶梯 进阶 蛇形 蜿蜒">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-snake-steps-simple-illus</td>
+    <td><code>sequence-snake-steps</code></td>
+    <td><code>sequences</code></td>
+    <td>simple-illus</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-snake-steps-underline-text" data-or="" data-val="0" data-dep="0" data-kw="sequence-snake-steps-underline-text sequence-snake-steps sequences underline-text 顺序 / 流程 sequence 折线 趋势 步骤 阶梯 进阶 蛇形 蜿蜒">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-snake-steps-underline-text</td>
+    <td><code>sequence-snake-steps</code></td>
+    <td><code>sequences</code></td>
+    <td>underline-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">步骤</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-stairs-front-compact-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-stairs-front-compact-card sequence-stairs-front sequences compact-card 顺序 / 流程 sequence 步骤 阶梯 进阶 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-stairs-front-compact-card</td>
+    <td><code>sequence-stairs-front</code></td>
+    <td><code>sequences</code></td>
+    <td>compact-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">例 <a href="case-B.html" title="联合推广线索转化：从接触到签约">B</a> <a href="case-P.html" title="四步完成联合推广签约（各步平均用时）">P</a> <a href="case-AD.html" title="从试签到续约的六段转化">AD</a></td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-stairs-front-pill-badge" data-or="" data-val="0" data-dep="0" data-kw="sequence-stairs-front-pill-badge sequence-stairs-front sequences pill-badge 顺序 / 流程 sequence 步骤 阶梯 进阶 胶囊 徽章">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-stairs-front-pill-badge</td>
+    <td><code>sequence-stairs-front</code></td>
+    <td><code>sequences</code></td>
+    <td>pill-badge</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-stairs-front-simple" data-or="" data-val="0" data-dep="0" data-kw="sequence-stairs-front-simple sequence-stairs-front sequences simple 顺序 / 流程 sequence 步骤 阶梯 进阶">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-stairs-front-simple</td>
+    <td><code>sequence-stairs-front</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-steps-badge-card" data-or="" data-val="1" data-dep="0" data-kw="sequence-steps-badge-card sequence-steps sequences badge-card 顺序 / 流程 sequence 步骤 阶梯 进阶 徽章 数值 图标">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-steps-badge-card</td>
+    <td><code>sequence-steps</code></td>
+    <td><code>sequences</code></td>
+    <td>badge-card</td>
+    <td>—</td>
+    <td class="c">✓</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-steps-simple" data-or="" data-val="0" data-dep="0" data-kw="sequence-steps-simple sequence-steps sequences simple 顺序 / 流程 sequence 步骤 阶梯 进阶">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-steps-simple</td>
+    <td><code>sequence-steps</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">例 <a href="case-O.html" title="新方案立项的五个步骤">O</a></td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-steps-simple-illus" data-or="" data-val="0" data-dep="0" data-kw="sequence-steps-simple-illus sequence-steps sequences simple-illus 顺序 / 流程 sequence 步骤 阶梯 进阶">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-steps-simple-illus</td>
+    <td><code>sequence-steps</code></td>
+    <td><code>sequences</code></td>
+    <td>simple-illus</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">步骤</span><span class="hint">阶梯</span><span class="hint">进阶</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-timeline-done-list" data-or="" data-val="0" data-dep="0" data-kw="sequence-timeline-done-list sequence-timeline sequences done-list 顺序 / 流程 sequence 时间线 时间轴 折线 趋势">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-timeline-done-list</td>
+    <td><code>sequence-timeline</code></td>
+    <td><code>sequences</code></td>
+    <td>done-list</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">时间线</span><span class="hint">时间轴</span><span class="hint">折线</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-timeline-plain-text" data-or="" data-val="0" data-dep="0" data-kw="sequence-timeline-plain-text sequence-timeline sequences plain-text 顺序 / 流程 sequence 时间线 时间轴 折线 趋势">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-timeline-plain-text</td>
+    <td><code>sequence-timeline</code></td>
+    <td><code>sequences</code></td>
+    <td>plain-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">时间线</span><span class="hint">时间轴</span><span class="hint">折线</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-timeline-rounded-rect-node" data-or="" data-val="0" data-dep="0" data-kw="sequence-timeline-rounded-rect-node sequence-timeline sequences rounded-rect-node 顺序 / 流程 sequence 时间线 时间轴 折线 趋势">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-timeline-rounded-rect-node</td>
+    <td><code>sequence-timeline</code></td>
+    <td><code>sequences</code></td>
+    <td>rounded-rect-node</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">时间线</span><span class="hint">时间轴</span><span class="hint">折线</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-timeline-simple" data-or="" data-val="0" data-dep="0" data-kw="sequence-timeline-simple sequence-timeline sequences simple 顺序 / 流程 sequence 时间线 时间轴 折线 趋势">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-timeline-simple</td>
+    <td><code>sequence-timeline</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">时间线</span><span class="hint">时间轴</span><span class="hint">折线</span></td>
+    <td class="ex">例 <a href="case-S.html" title="方案 A 联合推广项目 2026 时间线">S</a> <a href="case-T.html" title="合作协议续约的六个关键节点">T</a></td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-timeline-simple-illus" data-or="" data-val="0" data-dep="0" data-kw="sequence-timeline-simple-illus sequence-timeline sequences simple-illus 顺序 / 流程 sequence 时间线 时间轴 折线 趋势">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-timeline-simple-illus</td>
+    <td><code>sequence-timeline</code></td>
+    <td><code>sequences</code></td>
+    <td>simple-illus</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">时间线</span><span class="hint">时间轴</span><span class="hint">折线</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-zigzag-pucks-3d-indexed-card" data-or="" data-val="0" data-dep="0" data-kw="sequence-zigzag-pucks-3d-indexed-card sequence-zigzag-pucks-3d sequences indexed-card 顺序 / 流程 sequence 之字形 折线路径 3d">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-zigzag-pucks-3d-indexed-card</td>
+    <td><code>sequence-zigzag-pucks-3d</code></td>
+    <td><code>sequences</code></td>
+    <td>indexed-card</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">之字形</span><span class="hint">折线路径</span><span class="hint">3D</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-zigzag-pucks-3d-simple" data-or="" data-val="0" data-dep="0" data-kw="sequence-zigzag-pucks-3d-simple sequence-zigzag-pucks-3d sequences simple 顺序 / 流程 sequence 之字形 折线路径 3d">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-zigzag-pucks-3d-simple</td>
+    <td><code>sequence-zigzag-pucks-3d</code></td>
+    <td><code>sequences</code></td>
+    <td>simple</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">之字形</span><span class="hint">折线路径</span><span class="hint">3D</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-zigzag-pucks-3d-underline-text" data-or="" data-val="0" data-dep="0" data-kw="sequence-zigzag-pucks-3d-underline-text sequence-zigzag-pucks-3d sequences underline-text 顺序 / 流程 sequence 折线 趋势 之字形 折线路径 3d">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-zigzag-pucks-3d-underline-text</td>
+    <td><code>sequence-zigzag-pucks-3d</code></td>
+    <td><code>sequences</code></td>
+    <td>underline-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">之字形</span></td>
+    <td class="ex">—</td>
+  </tr>
+<tr data-fam="sequence" data-id="sequence-zigzag-steps-underline-text" data-or="" data-val="0" data-dep="0" data-kw="sequence-zigzag-steps-underline-text sequence-zigzag-steps sequences underline-text 顺序 / 流程 sequence 折线 趋势 步骤 阶梯 进阶 之字形 折线路径">
+    <td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span></td>
+    <td class="tid">sequence-zigzag-steps-underline-text</td>
+    <td><code>sequence-zigzag-steps</code></td>
+    <td><code>sequences</code></td>
+    <td>underline-text</td>
+    <td>—</td>
+    <td class="c">—</td>
+    <td class="hints"><span class="hint">折线</span><span class="hint">趋势</span><span class="hint">步骤</span></td>
+    <td class="ex">—</td>
+  </tr>
+    <tr id="empty" style="display:none"><td colspan="9">没有匹配的模板。可「清空」筛选；四象限模板在「对比」家族（<code>compare-quadrant-*</code>），旧 <code>quadrant-*</code> 已弃用。</td></tr>
+    </tbody>
+  </table></div>
+  <div class="help">
+    <details>
+      <summary>怎么用这页挑模板 / 换模板</summary>
+      <p class="tip">选定意图后由选型器出 Top1 + 2 备选；本页用来<b>看全量、换模板、确认字段要求</b>。强制某个模板：</p>
+      <p><code>node scripts/make.mjs test/cases.json --only A --template &lt;模板ID&gt;</code>　（仍会校验字段/数值/文字是否真的出现在图上）</p>
+      <details><summary>意图 → 家族 对照（13 个意图）</summary>
+        <table><thead><tr><th>意图</th><th>中文</th><th>家族</th><th>说明</th></tr></thead><tbody>
+<tr><td><code>compare</code></td><td>对比</td><td><span class="tag" style="background:#C8553D">对比</span> <code>compare</code></td><td>compare-binary-* 要求恰好 2 个根节点；SWOT 用 compare-swot</td></tr>
+<tr><td><code>trend</code></td><td>趋势</td><td><span class="tag" style="background:#0F6E62">统计图</span> <code>chart</code></td><td>数值序列 / 占比 / 词频，要给准确数</td></tr>
+<tr><td><code>composition</code></td><td>构成</td><td><span class="tag" style="background:#0F6E62">统计图</span> <code>chart</code></td><td>数值序列 / 占比 / 词频，要给准确数</td></tr>
+<tr><td><code>distribution</code></td><td>分布</td><td><span class="tag" style="background:#0F6E62">统计图</span> <code>chart</code></td><td>数值序列 / 占比 / 词频，要给准确数</td></tr>
+<tr><td><code>ranking</code></td><td>排名</td><td><span class="tag" style="background:#0F6E62">统计图</span> <code>chart</code></td><td>数值序列 / 占比 / 词频，要给准确数</td></tr>
+<tr><td><code>steps</code></td><td>步骤</td><td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span> <code>sequence</code></td><td>步骤、阶段、时间线、路线图、漏斗、金字塔</td></tr>
+<tr><td><code>process</code></td><td>流程</td><td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span> <code>sequence</code></td><td>步骤、阶段、时间线、路线图、漏斗、金字塔</td></tr>
+<tr><td><code>timeline</code></td><td>时间线</td><td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span> <code>sequence</code></td><td>按时间先后排的点，建议 ≥3 个时间点</td></tr>
+<tr><td><code>conversion</code></td><td>转化/漏斗</td><td><span class="tag" style="background:#3F6B3C">顺序 / 流程</span> <code>sequence</code></td><td>漏斗/阶梯/转化路径，按阶段递减</td></tr>
+<tr><td><code>hierarchy</code></td><td>层级</td><td><span class="tag" style="background:#1F3A5F">层级 / 树</span> <code>hierarchy</code></td><td>从属、拆解、分类、思维导图、分层结构</td></tr>
+<tr><td><code>relation</code></td><td>关系</td><td><span class="tag" style="background:#2C5F8A">关系 / 网络</span> <code>relation</code></td><td>对象之间有连线、流程依赖、网络</td></tr>
+<tr><td><code>quadrant</code></td><td>四象限</td><td><span class="tag" style="background:#C8553D">对比</span> <code>compare</code></td><td>选 compare 家族里 compare-quadrant-* 结构（旧 quadrant-* 已弃用）</td></tr>
+<tr><td><code>list</code></td><td>并列要点</td><td><span class="tag" style="background:#7A5C1E">并列要点</span> <code>list</code></td><td>同级条目罗列，无先后无层级</td></tr>
+        </tbody></table>
+      </details>
+    </details>
+  </div>
+<script>
+(function () {
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#tb tr[data-fam]'));
+  var total = rows.length;
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.fcard'));
+  var q = document.getElementById('q');
+  var cnt = document.getElementById('cnt');
+  var onlyVal = document.getElementById('onlyVal');
+  var hideDep = document.getElementById('hideDep');
+  var ori = document.getElementById('ori');
+  var clearBtn = document.getElementById('clear');
+  var empty = document.getElementById('empty');
+  var fam = '';
+  function apply() {
+    var kws = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var n = 0;
+    for (var i = 0; i < rows.length; i++) {
+      var d = rows[i].dataset;
+      var ok = (!fam || d.fam === fam) && (!onlyVal.checked || d.val === '1') &&
+        (!hideDep.checked || d.dep === '0') && (!ori.value || d.or === ori.value);
+      if (ok && kws.length) {
+        for (var j = 0; j < kws.length; j++) {
+          if (d.kw.indexOf(kws[j]) < 0) { ok = false; break; }
+        }
+      }
+      rows[i].style.display = ok ? '' : 'none';
+      if (ok) n++;
+    }
+    cnt.textContent = n + ' / ' + total + ' 个模板';
+    if (empty) empty.style.display = n ? 'none' : '';
+    try {
+      var p = new URLSearchParams();
+      if (q.value.trim()) p.set('q', q.value.trim());
+      if (fam) p.set('family', fam);
+      if (onlyVal.checked) p.set('val', '1');
+      if (!hideDep.checked) p.set('dep', '1');
+      if (ori.value) p.set('ori', ori.value);
+      var s = p.toString();
+      if (history.replaceState) history.replaceState(null, '', s ? '?' + s : location.pathname);
+    } catch (e) {}
+  }
+  cards.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var on = c.classList.contains('on');
+      cards.forEach(function (x) { x.classList.remove('on'); });
+      fam = on ? '' : c.dataset.fam;
+      if (!on) c.classList.add('on');
+      apply();
+    });
+  });
+  q.addEventListener('input', apply);
+  onlyVal.addEventListener('change', apply);
+  hideDep.addEventListener('change', apply);
+  ori.addEventListener('change', apply);
+  clearBtn.addEventListener('click', function () {
+    q.value = ''; onlyVal.checked = false; hideDep.checked = true; ori.value = '';
+    fam = ''; cards.forEach(function (x) { x.classList.remove('on'); });
+    apply(); q.focus();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || '')) {
+      e.preventDefault(); q.focus();
+    } else if (e.key === 'Escape') {
+      q.value = ''; apply(); q.blur();
+    }
+  });
+  // 支持分享链接：?q=漏斗&family=sequence&val=1&dep=1&ori=lr（筛选状态同步回地址栏）
+  try {
+    var params = new URLSearchParams(location.search);
+    if (params.get('q')) q.value = params.get('q');
+    if (params.get('family')) {
+      fam = params.get('family');
+      cards.forEach(function (x) { if (x.dataset.fam === fam) x.classList.add('on'); });
+    }
+    if (params.get('val') === '1') onlyVal.checked = true;
+    if (params.get('dep') === '1') hideDep.checked = false;
+    if (params.get('ori')) ori.value = params.get('ori');
+  } catch (e) {}
+  apply();
+})();
+</script>
+</body></html>

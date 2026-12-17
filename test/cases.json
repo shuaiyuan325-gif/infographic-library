@@ -1,0 +1,929 @@
+[
+  {
+    "id": "A",
+    "name": "两个方案的合作条件对照",
+    "intent": "compare",
+    "expect": {
+      "family": "compare",
+      "chosen": "compare-binary-horizontal-badge-card-arrow"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 2,
+      "twoSides": true,
+      "mustShowValue": true,
+      "values": [
+        "1200万",
+        "8%",
+        "3年",
+        "900万",
+        "11%",
+        "5年"
+      ]
+    },
+    "expectText": [
+      "基础资金",
+      "全渠道",
+      "单一渠道"
+    ],
+    "footnote": {
+      "source": "内部商务条款对比表（2026-11 版本）",
+      "period": "2026-11-01 至 2026-12-15",
+      "definition": "基础资金为首年最低保证金额，金额含税；两方案口径不同，只逐条读数、不做加减",
+      "note": "收益比例按净销售额计"
+    },
+    "data": "data\n  title 两个方案的合作条件对照\n  desc 口径互不可比，只做逐条读数，不做加减\n  compares\n    - label 方案 A\n      icon briefcase\n      children\n        - label 基础资金\n          value 1200万\n          icon coins\n        - label 收益比例\n          value 8%\n          icon percent\n        - label 合作期\n          value 3年\n          icon calendar\n        - label 渠道独占\n          value 全渠道\n          icon lock\n    - label 方案 B\n      icon star\n      children\n        - label 基础资金\n          value 900万\n          icon coins\n        - label 收益比例\n          value 11%\n          icon percent\n        - label 合作期\n          value 5年\n          icon calendar\n        - label 渠道独占\n          value 单一渠道\n          icon lock"
+  },
+  {
+    "id": "B",
+    "name": "联合推广线索转化：从接触到签约",
+    "intent": "conversion",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-stairs-front-compact-card"
+    },
+    "prefer": "portrait",
+    "shape": {
+      "n": 5,
+      "mustShowValue": true,
+      "values": [
+        "120",
+        "48",
+        "22",
+        "9",
+        "3"
+      ]
+    },
+    "expectText": [
+      "初步接触",
+      "意向函",
+      "条款清单",
+      "商务谈判",
+      "签约立项"
+    ],
+    "footnote": {
+      "source": "某方案联合推广项目 CRM 线索记录",
+      "period": "2026Q1–2026Q3",
+      "definition": "各阶段为截至统计日累计进入该阶段的线索数（个），非同口径新增，阶段间不做减法",
+      "note": "同一线索进入下一阶段即计一次，已剔除重复与无效线索"
+    },
+    "data": "data\n  title 联合推广线索转化：从接触到签约\n  desc 2026 年某方案联合推广项目各阶段线索数（个）\n  sequences\n    - label 初步接触\n      value 120\n      icon phone\n    - label 意向函\n      value 48\n      icon mail\n    - label 条款清单\n      value 22\n      icon list\n    - label 商务谈判\n      value 9\n      icon message\n    - label 签约立项\n      value 3\n      icon pen"
+  },
+  {
+    "id": "C",
+    "name": "2026 年基础资金逐季走高",
+    "intent": "trend",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-line-plain-text"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 4,
+      "timePoints": 4,
+      "values": [
+        "320",
+        "368",
+        "415",
+        "482"
+      ]
+    },
+    "expectText": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "footnote": {
+      "source": "合作方季度结算单汇总",
+      "period": "2026Q1–2026Q4",
+      "definition": "基础资金按当季确认收入计，单位万元、含税，不含收益与提成"
+    },
+    "data": "data\n  title 2026 年基础资金逐季走高\n  desc 单位：万元\n  values\n    - label Q1\n      value 320\n    - label Q2\n      value 368\n    - label Q3\n      value 415\n    - label Q4\n      value 482"
+  },
+  {
+    "id": "D",
+    "name": "八个渠道的合作资金贡献",
+    "intent": "composition",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-column-simple"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 8,
+      "mustShowValue": true,
+      "values": [
+        "860",
+        "610",
+        "540",
+        "380",
+        "320",
+        "260",
+        "210",
+        "140"
+      ]
+    },
+    "expectText": [
+      "童装",
+      "玩具",
+      "食品",
+      "文具",
+      "项目",
+      "卡牌",
+      "服饰",
+      "其他"
+    ],
+    "footnote": {
+      "source": "2026 年合作资金台账（按渠道）",
+      "period": "2026 全年",
+      "definition": "按合作方主营渠道归类，单位万元；8 个渠道合计 3320 万元，占比以 3320 为分母",
+      "note": "数值为收入确认额，四舍五入到万元"
+    },
+    "data": "data\n  title 八个渠道的合作资金贡献\n  desc 单位：万元\n  values\n    - label 童装\n      value 860\n    - label 玩具\n      value 610\n    - label 食品\n      value 540\n    - label 文具\n      value 380\n    - label 项目\n      value 320\n    - label 卡牌\n      value 260\n    - label 服饰\n      value 210\n    - label 其他\n      value 140"
+  },
+  {
+    "id": "E",
+    "name": "合作收入口径拆解（2026 年实际）",
+    "intent": "hierarchy",
+    "expect": {
+      "family": "hierarchy",
+      "chosen": "hierarchy-tree-curved-line-compact-card"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 3,
+      "mustShowValue": true,
+      "values": [
+        "1860万",
+        "1150万",
+        "460万",
+        "1200万",
+        "810万"
+      ]
+    },
+    "expectText": [
+      "合作收入",
+      "基础资金",
+      "增量收益",
+      "衍生合作"
+    ],
+    "footnote": {
+      "source": "2026 年合作收入结转表",
+      "period": "2026-01-01 至 2026-12-31",
+      "definition": "合作收入 = 基础资金 + 增量收益 + 衍生合作；三大口径互斥，不含一次性买断与跨期递延确认",
+      "note": "首年基础 1200 万 + 续约递增 660 万 = 基础资金 1860 万；单位万元，含税"
+    },
+    "data": "data\n  title 合作收入口径拆解（2026 年实际）\n  desc 单位：万元；三大口径，不含一次性买断\n  root\n    label 合作收入\n    children\n      - label 基础资金\n        value 1860万\n        desc 3 份主协议\n        children\n          - label 首年基础\n            value 1200万\n          - label 续约递增\n            value 660万\n      - label 增量收益\n        value 1150万\n        desc 超基础部分\n        children\n          - label 销售回报\n            value 810万\n          - label 周边回报\n            value 340万\n      - label 衍生合作\n        value 460万\n        desc 联合推广与周边合作"
+  },
+  {
+    "id": "F",
+    "name": "一次联合推广的四方关系",
+    "intent": "relation",
+    "expect": {
+      "family": "relation",
+      "chosen": "relation-dagre-flow-tb-badge-card"
+    },
+    "prefer": "portrait",
+    "shape": {
+      "n": 4,
+      "relations": true
+    },
+    "expectText": [
+      "方案方",
+      "品牌方",
+      "代理商",
+      "生产方"
+    ],
+    "footnote": {
+      "source": "联合推广项目合同与委托加工协议",
+      "period": "2026 年该项目执行期",
+      "definition": "箭头方向为合作 / 委托流向，不代表资金流向；节点只列参与主体，不含平台渠道方",
+      "note": "四方关系为简化示意，实际另有两级经销商"
+    },
+    "data": "data\n  title 一次联合推广的四方关系\n  desc 箭头方向为合作 / 委托流向\n  nodes\n    - id plan\n      label 方案方\n      icon star\n    - id brand\n      label 品牌方\n      icon store\n    - id agency\n      label 代理商\n      icon briefcase\n    - id factory\n      label 生产方\n      icon factory\n  relations\n    plan - 合作 -> brand\n    brand - 委托 -> agency\n    agency - 下产线 -> factory"
+  },
+  {
+    "id": "G",
+    "name": "方案评估的四象限定位",
+    "intent": "quadrant",
+    "expect": {
+      "family": "compare",
+      "chosen": "compare-quadrant-quarter-simple-card"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 4,
+      "quadrant": true
+    },
+    "expectText": [
+      "优先接触",
+      "重点谈判",
+      "备选池",
+      "直接放弃"
+    ],
+    "footnote": {
+      "source": "方案评估表（商务 + 内容 + 数据三方打分）",
+      "period": "2026-12 评估批次",
+      "definition": "横轴受众契合度（低→高）、纵轴合作成本（低→高），均为相对评分；象限内按高分优先",
+      "note": "共 4 个方案，评分口径见评估表"
+    },
+    "data": "data\n  title 方案评估的四象限定位\n  desc 横轴：受众契合度（低→高）；纵轴：合作成本（低→高）\n  compares\n    - label 高契合 低成本\n      desc 优先接触\n    - label 高契合 高成本\n      desc 重点谈判\n    - label 低契合 低成本\n      desc 备选池\n    - label 低契合 高成本\n      desc 直接放弃"
+  },
+  {
+    "id": "H",
+    "name": "四条产品线的客户复购率",
+    "intent": "list",
+    "expect": {
+      "family": "list",
+      "chosen": "list-grid-badge-card"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 4,
+      "mustShowValue": true,
+      "values": [
+        "62%",
+        "48%",
+        "55%",
+        "37%"
+      ]
+    },
+    "expectText": [
+      "童装",
+      "玩具",
+      "食品",
+      "文具"
+    ],
+    "footnote": {
+      "source": "2026 年合作方复购统计表",
+      "period": "2026-01-01 至 2026-12-31",
+      "definition": "复购率 = 年内下单 ≥2 次的客户数 ÷ 当年有下单客户数",
+      "note": "按合作方主营渠道归并，退货订单已剔除"
+    },
+    "data": "data\n  title 四条产品线的客户复购率\n  desc 2026 年；复购 = 年内下单两次及以上\n  lists\n    - label 童装\n      value 62%\n      desc 二次下单客户占比\n      icon 童装\n    - label 玩具\n      value 48%\n      desc 二次下单客户占比\n      icon 玩具\n    - label 食品\n      value 55%\n      desc 二次下单客户占比\n      icon 食品\n    - label 文具\n      value 37%\n      desc 二次下单客户占比\n      icon 文具"
+  },
+  {
+    "id": "I",
+    "name": "联合推广协议签署前的五项合规检查",
+    "intent": "list",
+    "expect": {
+      "family": "list",
+      "chosen": "list-row-horizontal-icon-arrow"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 5
+    },
+    "expectText": [
+      "主体资质",
+      "条款边界",
+      "价格审查",
+      "风险披露",
+      "归档留痕"
+    ],
+    "footnote": {
+      "source": "公司法务部《联合推广合作合规检查表》v3.2",
+      "period": "2026-12-01 起执行",
+      "definition": "五项全部通过才允许进入用印流程；任一项不通过需在 5 个工作日内整改"
+    },
+    "data": "data\n  title 联合推广协议签署前的五项合规检查\n  desc 缺任何一项都不得进入盖章流程\n  lists\n    - label 主体资质\n      desc 营业执照与资质链完整\n      icon 认证\n    - label 条款边界\n      desc 渠道、区域、期限写清\n      icon 条款\n    - label 价格审查\n      desc 基础与收益不触发返点红线\n      icon 审核\n    - label 风险披露\n      desc 竞品独占与违约条款逐条确认\n      icon 风险\n    - label 归档留痕\n      desc 评审记录与版本可追溯\n      icon 合同"
+  },
+  {
+    "id": "J",
+    "name": "合作资金从签约到实收的逐项增减",
+    "intent": "list",
+    "expect": {
+      "family": "list",
+      "chosen": "list-waterfall-badge-card"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 4,
+      "incremental": true,
+      "mustShowValue": true,
+      "values": [
+        "1200万",
+        "-180万",
+        "60万",
+        "1080万"
+      ]
+    },
+    "expectText": [
+      "签约基础",
+      "退货冲减",
+      "续约补差",
+      "年末实收"
+    ],
+    "footnote": {
+      "source": "2026 年某合作方合作资金结算台账",
+      "period": "2026-01-01 至 2026-12-31",
+      "definition": "签约基础 + 退货冲减 + 续约补差 = 年末实收；冲减为负数，单位万元",
+      "note": "续约补差来自补充协议追加的两个渠道"
+    },
+    "data": "data\n  title 合作资金从签约到实收的逐项增减\n  desc 单位：万元；负数为冲减\n  lists\n    - label 签约基础\n      value 1200万\n      desc 合同约定的首年基础\n      icon 合同\n    - label 退货冲减\n      value -180万\n      desc 渠道退货冲抵合作资金\n      icon 减少\n    - label 续约补差\n      value 60万\n      desc 补充协议追加渠道\n      icon 增长\n    - label 年末实收\n      value 1080万\n      desc 实际到账金额\n      icon 合作资金"
+  },
+  {
+    "id": "K",
+    "name": "2026 年八个方案的合作资金排名",
+    "intent": "ranking",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-column-simple"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 8,
+      "mustShowValue": true,
+      "values": [
+        "1860",
+        "1420",
+        "1180",
+        "960",
+        "720",
+        "540",
+        "380",
+        "210"
+      ]
+    },
+    "expectText": [
+      "方案 A",
+      "方案 G",
+      "其他"
+    ],
+    "footnote": {
+      "source": "2026 年合作资金台账（按方案汇总）",
+      "period": "2026 全年",
+      "definition": "按 2026 年确认合作资金从高到低排列，单位万元；其他 = 年合作资金低于 200 万的 6 个方案合计",
+      "note": "同一方案的多份协议已合并"
+    },
+    "data": "data\n  title 2026 年八个方案的合作资金排名\n  desc 单位：万元；按确认合作资金从高到低\n  values\n    - label 方案 A\n      value 1860\n    - label 方案 B\n      value 1420\n    - label 方案 C\n      value 1180\n    - label 方案 D\n      value 960\n    - label 方案 E\n      value 720\n    - label 方案 F\n      value 540\n    - label 方案 G\n      value 380\n    - label 其他\n      value 210"
+  },
+  {
+    "id": "L",
+    "name": "五个渠道的线索转化率排行",
+    "intent": "ranking",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-column-simple"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 5,
+      "mustShowValue": true,
+      "values": [
+        "38",
+        "31",
+        "14",
+        "10",
+        "7"
+      ]
+    },
+    "expectText": [
+      "品牌直营",
+      "内容电商",
+      "跨境渠道",
+      "38"
+    ],
+    "footnote": {
+      "source": "2026 年联合推广项目 CRM 渠道归因报表",
+      "period": "2026Q1–2026Q4",
+      "definition": "渠道转化率 = 该渠道签约线索数 ÷ 该渠道有效线索数；按首次触达渠道归因",
+      "note": "跨渠道线索只计首次触达渠道，不重复计数"
+    },
+    "data": "data\n  title 五个渠道的线索转化率排行\n  desc 单位：%；线索到签约的转化率\n  values\n    - label 品牌直营\n      value 38\n    - label 内容电商\n      value 31\n    - label 社群团购\n      value 14\n    - label 线下集合店\n      value 10\n    - label 跨境渠道\n      value 7"
+  },
+  {
+    "id": "M",
+    "name": "合作方门店规模的分布",
+    "intent": "distribution",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-column-simple"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 5,
+      "mustShowValue": true,
+      "values": [
+        "128",
+        "86",
+        "54",
+        "31",
+        "12"
+      ]
+    },
+    "expectText": [
+      "1–19 家",
+      "500 家以上"
+    ],
+    "footnote": {
+      "source": "2026 年合作方门店台账",
+      "period": "2026-12-31 时点",
+      "definition": "按合作方名下实际营业门店数分档计数，单位：家；区间含下限不含上限，最后一档含 500 家",
+      "note": "共 311 家合作方"
+    },
+    "data": "data\n  title 合作方门店规模的分布\n  desc 单位：家；按营业门店数分档\n  values\n    - label 1–19 家\n      value 128\n    - label 20–49 家\n      value 86\n    - label 50–99 家\n      value 54\n    - label 100–499 家\n      value 31\n    - label 500 家以上\n      value 12"
+  },
+  {
+    "id": "N",
+    "name": "应收回款周期的分布",
+    "intent": "distribution",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-column-simple"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 6,
+      "mustShowValue": true,
+      "values": [
+        "46",
+        "32",
+        "21",
+        "17",
+        "9",
+        "4"
+      ]
+    },
+    "expectText": [
+      "30 天内",
+      "超过 365 天"
+    ],
+    "footnote": {
+      "source": "2026 年合作资金应收账款账龄表",
+      "period": "2026-12-31 时点",
+      "definition": "按自应收确认日到实际回款日的天数分档，单位：笔；区间含下限不含上限",
+      "note": "共 129 笔应收，已剔除核销与坏账"
+    },
+    "data": "data\n  title 应收回款周期的分布\n  desc 单位：笔；按自确认日到回款日的天数分档\n  values\n    - label 30 天内\n      value 46\n    - label 31–60 天\n      value 32\n    - label 61–90 天\n      value 21\n    - label 91–180 天\n      value 17\n    - label 181–365 天\n      value 9\n    - label 超过 365 天\n      value 4"
+  },
+  {
+    "id": "O",
+    "name": "新方案立项的五个步骤",
+    "intent": "steps",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-steps-simple"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 5
+    },
+    "expectText": [
+      "立项评审",
+      "合同条款",
+      "合作资金确认",
+      "排期排产",
+      "上市首发"
+    ],
+    "footnote": {
+      "source": "公司《联合推广立项流程》2026 版",
+      "period": "2026-01 起执行",
+      "definition": "五个步骤按先后顺序串行，平均全程 14 周；评审否决则退回上一步"
+    },
+    "data": "data\n  title 新方案立项的五个步骤\n  desc 从评审到首发，平均 14 周\n  sequences\n    - label 立项评审\n      desc 商务、内容、数据三方过会\n      icon 审核\n    - label 合同条款\n      desc 基础、收益、独占逐条确认\n      icon 合同\n    - label 合作资金确认\n      desc 首年基础与支付节点\n      icon 合作资金\n    - label 排期排产\n      desc 样品与大货排期锁定\n      icon 工厂\n    - label 上市首发\n      desc 渠道与传播同步启动\n      icon 发布"
+  },
+  {
+    "id": "P",
+    "name": "四步完成联合推广签约（各步平均用时）",
+    "intent": "steps",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-stairs-front-compact-card"
+    },
+    "prefer": "portrait",
+    "shape": {
+      "n": 4,
+      "mustShowValue": true,
+      "values": [
+        "3 天",
+        "5 天",
+        "7 天",
+        "2 天"
+      ]
+    },
+    "expectText": [
+      "意向确认",
+      "条款谈判",
+      "协议会签",
+      "立项归档"
+    ],
+    "footnote": {
+      "source": "2026 年 23 个联合推广项目的签约周期记录",
+      "period": "2026-01-01 至 2026-11-30",
+      "definition": "每步用时 = 该步完成日 − 上一步完成日，取 23 个项目的算术平均，四舍五入到天",
+      "note": "不含对方内部审批等待超过 10 天的 2 个异常项目"
+    },
+    "data": "data\n  title 四步完成联合推广签约\n  desc 括号内为平均用时，共 23 个联合推广项目\n  sequences\n    - label 意向确认\n      value 3 天\n      desc 意向函与初步条款\n      icon 沟通\n    - label 条款谈判\n      value 5 天\n      desc 基础、收益与独占范围\n      icon 谈判\n    - label 协议会签\n      value 7 天\n      desc 法务与财务双线会签\n      icon 签署\n    - label 立项归档\n      value 2 天\n      desc 合同归档并建项目台账\n      icon 审核"
+  },
+  {
+    "id": "Q",
+    "name": "从下单到出货的六道工序",
+    "intent": "process",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-snake-steps-simple"
+    },
+    "prefer": "portrait",
+    "shape": {
+      "n": 6
+    },
+    "expectText": [
+      "接单评审",
+      "物料备齐",
+      "打样确认",
+      "批量生产",
+      "质检抽检",
+      "出货发运"
+    ],
+    "footnote": {
+      "source": "某合作方 2026 年生产 SOP",
+      "period": "2026 年标准交期版本",
+      "definition": "标准交期 45 天（自接单评审通过起算至出货发运）；各工序串行，打样最多 3 轮"
+    },
+    "data": "data\n  title 从下单到出货的六道工序\n  desc 某合作方 2026 年标准交期 45 天\n  sequences\n    - label 接单评审\n      desc 确认渠道、数量与交期\n      icon 审核\n    - label 物料备齐\n      desc 面辅料与包装到仓\n      icon 库存\n    - label 打样确认\n      desc 三轮以内封样\n      icon 实验\n    - label 批量生产\n      desc 排产与过程巡检\n      icon 工厂\n    - label 质检抽检\n      desc AQL 2.5 抽检标准\n      icon 质检\n    - label 出货发运\n      desc 按渠道分仓发运\n      icon 物流"
+  },
+  {
+    "id": "R",
+    "name": "内容审核到上线的五道流程",
+    "intent": "process",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-snake-steps-simple"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 5
+    },
+    "expectText": [
+      "脚本提交",
+      "初审",
+      "法务复核",
+      "终审放行",
+      "上线发布"
+    ],
+    "footnote": {
+      "source": "公司《联合推广内容合规 SOP》2026 版",
+      "period": "2026-06 起执行",
+      "definition": "五道流程顺序执行，任一道不通过退回脚本提交；法务复核仅针对涉合作资金与独占条款的内容",
+      "note": "紧急项目可并行初审与法务复核，但终审放行不可跳过"
+    },
+    "data": "data\n  title 内容审核到上线的五道流程\n  desc 2026 年联合推广内容合规 SOP\n  sequences\n    - label 脚本提交\n      desc 含素材清单与版权证明\n      icon 文档\n    - label 初审\n      desc 品牌与合规初审\n      icon 审核\n    - label 法务复核\n      desc 涉合作资金与独占条款\n      icon 风险\n    - label 终审放行\n      desc 双签后进入排期\n      icon 通过\n    - label 上线发布\n      desc 渠道同步上线\n      icon 发布"
+  },
+  {
+    "id": "S",
+    "name": "方案 A 联合推广项目 2026 时间线",
+    "intent": "timeline",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-timeline-simple"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 5
+    },
+    "expectText": [
+      "1 月签约",
+      "3 月首轮打样",
+      "5 月全球首发",
+      "8 月二期上线",
+      "11 月年度复盘"
+    ],
+    "footnote": {
+      "source": "方案 A 联合推广项目 2026 年项目周报",
+      "period": "2026-01 至 2026-11",
+      "definition": "节点日期取自项目周报里程碑页；首发与二期上线为实际日期，其余为计划日期",
+      "note": "12 月为双旦档期，不另设里程碑"
+    },
+    "data": "data\n  title 方案 A 联合推广项目 2026 时间线\n  desc 从签约到年度复盘的关键节点\n  sequences\n    - label 1 月签约\n      desc 签署三年期主协议\n      icon 签署\n    - label 3 月首轮打样\n      desc 首批 12 个 SKU 封样\n      icon 实验\n    - label 5 月全球首发\n      desc 线上与集合店同步\n      icon 发布\n    - label 8 月二期上线\n      desc 追加家居渠道\n      icon 启动\n    - label 11 月年度复盘\n      desc 合作资金实收与退货复盘\n      icon 报告"
+  },
+  {
+    "id": "T",
+    "name": "合作协议续约的六个关键节点",
+    "intent": "timeline",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-timeline-simple"
+    },
+    "prefer": "portrait",
+    "shape": {
+      "n": 6
+    },
+    "expectText": [
+      "T-180 续约评估",
+      "T-150 续约意向",
+      "T-0 新约生效"
+    ],
+    "footnote": {
+      "source": "公司《合作协议续约管理办法》2026 版",
+      "period": "2026-01 起执行",
+      "definition": "T 为现协议到期日，T-n 为到期前 n 天；各节点为最迟完成时点",
+      "note": "对方书面提出不续约的，流程在 T-150 节点终止"
+    },
+    "data": "data\n  title 合作协议续约的六个关键节点\n  desc 到期前 180 天启动续约，T 为到期日\n  sequences\n    - label T-180 续约评估\n      desc 销量、退货与实收复盘\n      icon 评估\n    - label T-150 续约意向\n      desc 双方确认是否续约\n      icon 邮件\n    - label T-120 条款谈判\n      desc 基础、收益与渠道范围\n      icon 谈判\n    - label T-90 签署补充协议\n      desc 法务会签与盖章\n      icon 签署\n    - label T-30 新约生效准备\n      desc 价格与物料换版\n      icon 排期\n    - label T-0 新约生效\n      desc 进入下一年度结算\n      icon 提醒"
+  },
+  {
+    "id": "U",
+    "name": "联合推广周边合作的渠道结构",
+    "intent": "hierarchy",
+    "expect": {
+      "family": "hierarchy",
+      "chosen": "hierarchy-tree-curved-line-rounded-rect-node"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 8
+    },
+    "expectText": [
+      "联合推广周边合作",
+      "棒球帽",
+      "徽章"
+    ],
+    "footnote": {
+      "source": "2026 年合作渠道开放清单",
+      "period": "2026-12 版本",
+      "definition": "只列已开放合作的周边渠道，不含食品与美妆；渠道归属按合作方申报的主渠道",
+      "note": "展示类与数字藏品不在本次统计范围"
+    },
+    "data": "data\n  title 联合推广周边合作的渠道结构\n  desc 2026 年已开放的三大渠道\n  root\n    label 联合推广周边合作\n    children\n      - label 服饰配件\n        children\n          - label 棒球帽\n          - label 联合推广 T 恤\n          - label 帆布包\n      - label 家居日用\n        children\n          - label 保温杯\n          - label 抱枕\n          - label 香薰\n      - label 收藏周边\n        children\n          - label 亚克力立牌\n          - label 徽章"
+  },
+  {
+    "id": "V",
+    "name": "一条合作线的收入拆分",
+    "intent": "hierarchy",
+    "expect": {
+      "family": "hierarchy",
+      "chosen": "hierarchy-tree-curved-line-compact-card"
+    },
+    "prefer": "portrait",
+    "shape": {
+      "n": 4,
+      "mustShowValue": true,
+      "values": [
+        "3200万",
+        "1800万",
+        "1200万",
+        "600万",
+        "900万",
+        "500万"
+      ]
+    },
+    "expectText": [
+      "合作收入",
+      "基础资金",
+      "续约递增",
+      "衍生合作"
+    ],
+    "footnote": {
+      "source": "2026 年某合作线收入结转表",
+      "period": "2026-01-01 至 2026-12-31",
+      "definition": "合作收入 = 基础资金 + 增量收益 + 衍生合作，单位万元、含税；基础资金 = 首年基础 + 续约递增",
+      "note": "首年基础与续约递增来自同一主协议的两份附件"
+    },
+    "data": "data\n  title 一条合作线的收入拆分\n  desc 单位：万元；2026 年实际\n  root\n    label 合作收入\n    value 3200万\n    children\n      - label 基础资金\n        value 1800万\n        desc 首年基础加续约递增\n        children\n          - label 首年基础\n            value 1200万\n          - label 续约递增\n            value 600万\n      - label 增量收益\n        value 900万\n        desc 超基础销售回报\n      - label 衍生合作\n        value 500万\n        desc 周边与联合推广定制"
+  },
+  {
+    "id": "W",
+    "name": "一次联合推广的六方协作网络",
+    "intent": "relation",
+    "expect": {
+      "family": "relation",
+      "chosen": "relation-dagre-flow-tb-badge-card"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 6,
+      "relations": true
+    },
+    "expectText": [
+      "方案方",
+      "合作方",
+      "设计方",
+      "传播方"
+    ],
+    "footnote": {
+      "source": "联合推广项目合同、委托设计协议与渠道推广协议",
+      "period": "2026 年该项目执行期",
+      "definition": "箭头为合作、委托、交稿、供货、推广流向，不代表资金流向；不含平台与代运营方",
+      "note": "为便于阅读共 5 条边，实际另有 2 份补充委托"
+    },
+    "data": "data\n  title 一次联合推广的六方协作网络\n  desc 箭头为合作、委托、供货流向\n  nodes\n    - id plan\n      label 方案方\n      icon star\n    - id licensee\n      label 合作方\n      icon 合作资金\n    - id design\n      label 设计方\n      icon 创意\n    - id factory\n      label 生产方\n      icon 工厂\n    - id channel\n      label 渠道方\n      icon 渠道\n    - id media\n      label 传播方\n      icon 营销\n  relations\n    plan - 合作 -> licensee\n    licensee - 委托 -> design\n    design - 交稿 -> factory\n    factory - 供货 -> channel\n    channel - 推广 -> media"
+  },
+  {
+    "id": "X",
+    "name": "集团与三家子公司的持股关系",
+    "intent": "relation",
+    "expect": {
+      "family": "relation",
+      "chosen": "relation-dagre-flow-tb-badge-card"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 4,
+      "relations": true,
+      "noIcon": true
+    },
+    "expectText": [
+      "集团",
+      "发行子公司",
+      "合作子公司",
+      "联合推广子公司"
+    ],
+    "footnote": {
+      "source": "2026 年末集团股权结构表（简化）",
+      "period": "2026-12-31 时点",
+      "definition": "箭头由股东指向被持股公司，标注为直接持股比例；不含间接持股与员工持股平台",
+      "note": "三家子公司均纳入合并报表范围"
+    },
+    "data": "data\n  title 集团与三家子公司的持股关系\n  desc 2026 年末股权结构（简化）\n  nodes\n    - id group\n      label 集团\n    - id publishing\n      label 发行子公司\n    - id licensing\n      label 合作子公司\n    - id collab\n      label 联合推广子公司\n  relations\n    group - 100% 持股 -> publishing\n    group - 70% 持股 -> licensing\n    group - 51% 持股 -> collab"
+  },
+  {
+    "id": "Y",
+    "name": "联合推广方案合作风险的四象限",
+    "intent": "quadrant",
+    "expect": {
+      "family": "compare",
+      "chosen": "compare-quadrant-quarter-simple-card"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 4,
+      "quadrant": true
+    },
+    "expectText": [
+      "立即推进",
+      "加设基础上限",
+      "小规模试水",
+      "直接放弃"
+    ],
+    "footnote": {
+      "source": "2026-12 联合推广方案评估会纪要",
+      "period": "2026-12 评估批次",
+      "definition": "横轴潜在收益、纵轴合作风险，均为相对评分（低→高）；象限内策略为评估会共识",
+      "note": "仅针对待签约的 4 个方案，已签约项目不在本次评估范围"
+    },
+    "data": "data\n  title 联合推广方案合作风险的四象限\n  desc 横轴：潜在收益（低→高）；纵轴：合作风险（低→高）\n  compares\n    - label 高收益 低风险\n      desc 立即推进\n    - label 高收益 高风险\n      desc 加设基础上限\n    - label 低收益 低风险\n      desc 小规模试水\n    - label 低收益 高风险\n      desc 直接放弃"
+  },
+  {
+    "id": "Z",
+    "name": "某方案联合推广项目的 SWOT",
+    "intent": "compare",
+    "expect": {
+      "family": "compare",
+      "chosen": "compare-swot"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 4,
+      "twoSides": false
+    },
+    "expectText": [
+      "优势 S",
+      "劣势 W",
+      "机会 O",
+      "威胁 T",
+      "海外渠道扩张"
+    ],
+    "footnote": {
+      "source": "2026-12 某方案联合推广项目立项评审材料",
+      "period": "2026-12 评审批次",
+      "definition": "S/W 为项目自身条件，O/T 为外部环境；每条为评审会共识要点，未做权重排序",
+      "note": "评审结论为有条件通过，需补充基础上限测算"
+    },
+    "data": "data\n  title 某方案联合推广项目的 SWOT\n  desc 2026-12 立项评审\n  compares\n    - label 优势 S\n      children\n        - label 粉丝基础稳固\n        - label 渠道空白多\n    - label 劣势 W\n      children\n        - label 基础资金偏高\n        - label 交付周期长\n    - label 机会 O\n      children\n        - label 海外渠道扩张\n        - label 家居渠道热销\n    - label 威胁 T\n      children\n        - label 同类方案扎堆\n        - label 退货率上行"
+  },
+  {
+    "id": "AA",
+    "name": "方案 A vs 方案 B：两种联合推广发行方式",
+    "intent": "compare",
+    "expect": {
+      "family": "compare",
+      "chosen": "compare-binary-horizontal-badge-card-arrow"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 2,
+      "twoSides": true,
+      "mustShowValue": false
+    },
+    "expectText": [
+      "方案 A",
+      "方案 B",
+      "起步速度"
+    ],
+    "footnote": {
+      "source": "商务团队《发行方式评估》2026-12",
+      "period": "2026-12 评估批次",
+      "definition": "只做要点对照，两种方式利润与渠道口径不同，不做加减；起步周期为团队估算值",
+      "note": "不构成财务建议，最终以立项会决议为准"
+    },
+    "data": "data\n  title 方案 A vs 方案 B：两种联合推广发行方式\n  desc 只做要点对照，不做加减\n  compares\n    - label 方案 A\n      icon 团队\n      children\n        - label 利润归属\n          desc 全部留存\n          icon 收益\n        - label 渠道掌控\n          desc 直营与内容电商全控\n          icon 渠道\n        - label 起步速度\n          desc 需先组建团队，约 12 周\n          icon 速度\n    - label 方案 B\n      icon 伙伴\n      children\n        - label 利润归属\n          desc 与代理收益\n          icon 收益\n        - label 渠道掌控\n          desc 依赖代理现有渠道\n          icon 合作\n        - label 起步速度\n          desc 现成渠道，约 4 周\n          icon 快速"
+  },
+  {
+    "id": "AB",
+    "name": "2026 下半年月度新签约方案数",
+    "intent": "trend",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-line-plain-text"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 6,
+      "timePoints": 6,
+      "values": [
+        "8",
+        "12",
+        "11",
+        "15",
+        "19",
+        "22"
+      ]
+    },
+    "expectText": [
+      "2026-07",
+      "2026-10",
+      "2026-12"
+    ],
+    "footnote": {
+      "source": "2026 年方案签约台账",
+      "period": "2026-07-01 至 2026-12-31",
+      "definition": "按签约日期归属月份计数，单位：份；同一方案多份协议分别计数",
+      "note": "12 月数据截至 2026-12-15"
+    },
+    "data": "data\n  title 2026 下半年月度新签约方案数\n  desc 单位：份；按签约日期归月\n  values\n    - label 2026-07\n      value 8\n    - label 2026-08\n      value 12\n    - label 2026-09\n      value 11\n    - label 2026-10\n      value 15\n    - label 2026-11\n      value 19\n    - label 2026-12\n      value 22"
+  },
+  {
+    "id": "AC",
+    "name": "2026 年合作资金收入构成",
+    "intent": "composition",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-column-simple"
+    },
+    "prefer": "landscape",
+    "shape": {
+      "n": 5,
+      "mustShowValue": true,
+      "values": [
+        "1860",
+        "1150",
+        "460",
+        "320",
+        "210"
+      ]
+    },
+    "expectText": [
+      "基础资金",
+      "增量收益",
+      "衍生合作",
+      "联合推广定制",
+      "其他"
+    ],
+    "footnote": {
+      "source": "2026 年合作收入结转表",
+      "period": "2026 全年",
+      "definition": "五项合计 4000 万元，单位万元；按收入来源归类，五项互斥",
+      "note": "其他 = 单笔金额低于 100 万元的 9 项收入合计"
+    },
+    "data": "data\n  title 2026 年合作资金收入构成\n  desc 单位：万元；合计 4000 万元\n  values\n    - label 基础资金\n      value 1860\n    - label 增量收益\n      value 1150\n    - label 衍生合作\n      value 460\n    - label 联合推广定制\n      value 320\n    - label 其他\n      value 210"
+  },
+  {
+    "id": "AD",
+    "name": "从试签到续约的六段转化",
+    "intent": "conversion",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-stairs-front-compact-card"
+    },
+    "prefer": "portrait",
+    "shape": {
+      "n": 6,
+      "mustShowValue": true,
+      "values": [
+        "420",
+        "260",
+        "150",
+        "88",
+        "46",
+        "21"
+      ]
+    },
+    "expectText": [
+      "试用申请",
+      "样品寄送",
+      "首单试销",
+      "首单复购",
+      "年度续约",
+      "战略合作"
+    ],
+    "footnote": {
+      "source": "2026 年客户分层运营报表",
+      "period": "2026Q1–2026Q4",
+      "definition": "各阶段为截至 2026-12-31 累计到达该阶段的客户数（家），非同口径新增，阶段间不做减法",
+      "note": "同一客户跨阶段只在其到达的最高阶段计一次"
+    },
+    "data": "data\n  title 从试签到续约的六段转化\n  desc 各阶段为累计客户数（家）\n  sequences\n    - label 试用申请\n      value 420\n      icon 用户\n    - label 样品寄送\n      value 260\n      icon 物流\n    - label 首单试销\n      value 150\n      icon 购物车\n    - label 首单复购\n      value 88\n      icon 循环\n    - label 年度续约\n      value 46\n      icon 签署\n    - label 战略合作\n      value 21\n      icon 合作"
+  }
+]

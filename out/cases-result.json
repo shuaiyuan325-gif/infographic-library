@@ -1,0 +1,1165 @@
+[
+  {
+    "id": "A",
+    "name": "两个方案的合作条件对照",
+    "intent": "compare",
+    "family": "compare",
+    "chosen": "compare-binary-horizontal-badge-card-arrow",
+    "expect": {
+      "family": "compare",
+      "chosen": "compare-binary-horizontal-badge-card-arrow"
+    },
+    "alternatives": [
+      "compare-binary-horizontal-badge-card-vs",
+      "compare-binary-horizontal-compact-card-arrow"
+    ],
+    "vetoedCount": 13,
+    "weights": null,
+    "footnoteLines": 3,
+    "icons": {
+      "used": [
+        "coins→coins",
+        "percent→percent",
+        "calendar→calendar",
+        "lock→lock"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "B",
+    "name": "联合推广线索转化：从接触到签约",
+    "intent": "conversion",
+    "family": "sequence",
+    "chosen": "sequence-stairs-front-compact-card",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-stairs-front-compact-card"
+    },
+    "alternatives": [
+      "sequence-steps-badge-card",
+      "sequence-roadmap-vertical-badge-card"
+    ],
+    "vetoedCount": 79,
+    "weights": null,
+    "footnoteLines": 3,
+    "icons": {
+      "used": [
+        "phone→phone",
+        "mail→mail",
+        "list→list",
+        "message→message-square",
+        "pen→pen"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "C",
+    "name": "2026 年基础资金逐季走高",
+    "intent": "trend",
+    "family": "chart",
+    "chosen": "chart-line-plain-text",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-line-plain-text"
+    },
+    "alternatives": [
+      "chart-column-simple",
+      "chart-bar-plain-text"
+    ],
+    "vetoedCount": 2,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "D",
+    "name": "八个渠道的合作资金贡献",
+    "intent": "composition",
+    "family": "chart",
+    "chosen": "chart-column-simple",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-column-simple"
+    },
+    "alternatives": [
+      "chart-bar-plain-text"
+    ],
+    "vetoedCount": 9,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "E",
+    "name": "合作收入口径拆解（2026 年实际）",
+    "intent": "hierarchy",
+    "family": "hierarchy",
+    "chosen": "hierarchy-tree-curved-line-compact-card",
+    "expect": {
+      "family": "hierarchy",
+      "chosen": "hierarchy-tree-curved-line-compact-card"
+    },
+    "alternatives": [
+      "hierarchy-tree-tech-style-compact-card",
+      "hierarchy-tree-curved-line-badge-card"
+    ],
+    "vetoedCount": 68,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "F",
+    "name": "一次联合推广的四方关系",
+    "intent": "relation",
+    "family": "relation",
+    "chosen": "relation-dagre-flow-tb-badge-card",
+    "expect": {
+      "family": "relation",
+      "chosen": "relation-dagre-flow-tb-badge-card"
+    },
+    "alternatives": [
+      "relation-dagre-flow-tb-simple-circle-node",
+      "relation-dagre-flow-lr-badge-card"
+    ],
+    "vetoedCount": 0,
+    "weights": null,
+    "footnoteLines": 5,
+    "icons": {
+      "used": [
+        "star→star",
+        "store→store",
+        "briefcase→briefcase",
+        "factory→factory"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "G",
+    "name": "方案评估的四象限定位",
+    "intent": "quadrant",
+    "family": "compare",
+    "chosen": "compare-quadrant-quarter-simple-card",
+    "expect": {
+      "family": "compare",
+      "chosen": "compare-quadrant-quarter-simple-card"
+    },
+    "alternatives": [
+      "compare-quadrant-quarter-circular",
+      "compare-quadrant-simple-illus"
+    ],
+    "vetoedCount": 0,
+    "weights": null,
+    "footnoteLines": 3,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "H",
+    "name": "四条产品线的客户复购率",
+    "intent": "list",
+    "family": "list",
+    "chosen": "list-grid-badge-card",
+    "expect": {
+      "family": "list",
+      "chosen": "list-grid-badge-card"
+    },
+    "alternatives": [
+      "list-grid-compact-card",
+      "list-row-circular-progress"
+    ],
+    "vetoedCount": 20,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [
+        "童装→shirt",
+        "玩具→puzzle",
+        "食品→utensils",
+        "文具→pencil"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "I",
+    "name": "联合推广协议签署前的五项合规检查",
+    "intent": "list",
+    "family": "list",
+    "chosen": "list-row-horizontal-icon-arrow",
+    "expect": {
+      "family": "list",
+      "chosen": "list-row-horizontal-icon-arrow"
+    },
+    "alternatives": [
+      "list-grid-badge-card",
+      "list-column-simple-vertical-arrow"
+    ],
+    "vetoedCount": 2,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [
+        "认证→badge-check",
+        "条款→scroll-text",
+        "审核→clipboard-check",
+        "风险→triangle-alert",
+        "合同→file-text"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "J",
+    "name": "合作资金从签约到实收的逐项增减",
+    "intent": "list",
+    "family": "list",
+    "chosen": "list-waterfall-badge-card",
+    "expect": {
+      "family": "list",
+      "chosen": "list-waterfall-badge-card"
+    },
+    "alternatives": [
+      "list-waterfall-compact-card",
+      "list-grid-badge-card"
+    ],
+    "vetoedCount": 18,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [
+        "合同→file-text",
+        "减少→trending-down",
+        "增长→trending-up",
+        "合作资金→coins"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "K",
+    "name": "2026 年八个方案的合作资金排名",
+    "intent": "ranking",
+    "family": "chart",
+    "chosen": "chart-column-simple",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-column-simple"
+    },
+    "alternatives": [
+      "chart-bar-plain-text"
+    ],
+    "vetoedCount": 9,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "L",
+    "name": "五个渠道的线索转化率排行",
+    "intent": "ranking",
+    "family": "chart",
+    "chosen": "chart-column-simple",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-column-simple"
+    },
+    "alternatives": [
+      "chart-bar-plain-text",
+      "chart-pie-donut-compact-card"
+    ],
+    "vetoedCount": 3,
+    "weights": null,
+    "footnoteLines": 3,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "M",
+    "name": "合作方门店规模的分布",
+    "intent": "distribution",
+    "family": "chart",
+    "chosen": "chart-column-simple",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-column-simple"
+    },
+    "alternatives": [
+      "chart-bar-plain-text",
+      "chart-pie-donut-compact-card"
+    ],
+    "vetoedCount": 3,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "N",
+    "name": "应收回款周期的分布",
+    "intent": "distribution",
+    "family": "chart",
+    "chosen": "chart-column-simple",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-column-simple"
+    },
+    "alternatives": [
+      "chart-bar-plain-text",
+      "chart-pie-donut-compact-card"
+    ],
+    "vetoedCount": 3,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "O",
+    "name": "新方案立项的五个步骤",
+    "intent": "steps",
+    "family": "sequence",
+    "chosen": "sequence-steps-simple",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-steps-simple"
+    },
+    "alternatives": [
+      "sequence-ascending-steps",
+      "sequence-ascending-stairs-3d-simple"
+    ],
+    "vetoedCount": 36,
+    "weights": null,
+    "footnoteLines": 1,
+    "icons": {
+      "used": [
+        "审核→clipboard-check",
+        "合同→file-text",
+        "合作资金→coins",
+        "工厂→factory",
+        "发布→rocket"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "P",
+    "name": "四步完成联合推广签约（各步平均用时）",
+    "intent": "steps",
+    "family": "sequence",
+    "chosen": "sequence-stairs-front-compact-card",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-stairs-front-compact-card"
+    },
+    "alternatives": [
+      "sequence-steps-badge-card",
+      "sequence-roadmap-vertical-badge-card"
+    ],
+    "vetoedCount": 79,
+    "weights": null,
+    "footnoteLines": 3,
+    "icons": {
+      "used": [
+        "沟通→message-square",
+        "谈判→messages-square",
+        "签署→pen-line",
+        "审核→clipboard-check"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "Q",
+    "name": "从下单到出货的六道工序",
+    "intent": "process",
+    "family": "sequence",
+    "chosen": "sequence-snake-steps-simple",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-snake-steps-simple"
+    },
+    "alternatives": [
+      "sequence-horizontal-zigzag-simple",
+      "sequence-steps-simple"
+    ],
+    "vetoedCount": 36,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [
+        "审核→clipboard-check",
+        "库存→boxes",
+        "实验→flask-conical",
+        "工厂→factory",
+        "质检→shield-check",
+        "物流→truck"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "R",
+    "name": "内容审核到上线的五道流程",
+    "intent": "process",
+    "family": "sequence",
+    "chosen": "sequence-snake-steps-simple",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-snake-steps-simple"
+    },
+    "alternatives": [
+      "sequence-horizontal-zigzag-simple",
+      "sequence-steps-simple"
+    ],
+    "vetoedCount": 36,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [
+        "文档→file-text",
+        "审核→clipboard-check",
+        "风险→triangle-alert",
+        "通过→circle-check",
+        "发布→rocket"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "S",
+    "name": "方案 A 联合推广项目 2026 时间线",
+    "intent": "timeline",
+    "family": "sequence",
+    "chosen": "sequence-timeline-simple",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-timeline-simple"
+    },
+    "alternatives": [
+      "sequence-timeline-rounded-rect-node",
+      "sequence-timeline-plain-text"
+    ],
+    "vetoedCount": 36,
+    "weights": null,
+    "footnoteLines": 4,
+    "icons": {
+      "used": [
+        "签署→pen-line",
+        "实验→flask-conical",
+        "发布→rocket",
+        "启动→play",
+        "报告→file-text"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "T",
+    "name": "合作协议续约的六个关键节点",
+    "intent": "timeline",
+    "family": "sequence",
+    "chosen": "sequence-timeline-simple",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-timeline-simple"
+    },
+    "alternatives": [
+      "sequence-timeline-rounded-rect-node",
+      "sequence-timeline-plain-text"
+    ],
+    "vetoedCount": 36,
+    "weights": null,
+    "footnoteLines": 4,
+    "icons": {
+      "used": [
+        "评估→clipboard-list",
+        "邮件→mail",
+        "谈判→messages-square",
+        "签署→pen-line",
+        "排期→calendar-days",
+        "提醒→bell"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "U",
+    "name": "联合推广周边合作的渠道结构",
+    "intent": "hierarchy",
+    "family": "hierarchy",
+    "chosen": "hierarchy-tree-curved-line-rounded-rect-node",
+    "expect": {
+      "family": "hierarchy",
+      "chosen": "hierarchy-tree-curved-line-rounded-rect-node"
+    },
+    "alternatives": [
+      "hierarchy-mindmap-level-gradient-compact-card",
+      "hierarchy-structure"
+    ],
+    "vetoedCount": 0,
+    "weights": null,
+    "footnoteLines": 1,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "V",
+    "name": "一条合作线的收入拆分",
+    "intent": "hierarchy",
+    "family": "hierarchy",
+    "chosen": "hierarchy-tree-curved-line-compact-card",
+    "expect": {
+      "family": "hierarchy",
+      "chosen": "hierarchy-tree-curved-line-compact-card"
+    },
+    "alternatives": [
+      "hierarchy-tree-tech-style-compact-card",
+      "hierarchy-tree-curved-line-badge-card"
+    ],
+    "vetoedCount": 68,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "W",
+    "name": "一次联合推广的六方协作网络",
+    "intent": "relation",
+    "family": "relation",
+    "chosen": "relation-dagre-flow-tb-badge-card",
+    "expect": {
+      "family": "relation",
+      "chosen": "relation-dagre-flow-tb-badge-card"
+    },
+    "alternatives": [
+      "relation-dagre-flow-lr-badge-card",
+      "relation-dagre-flow-tb-simple-circle-node"
+    ],
+    "vetoedCount": 0,
+    "weights": null,
+    "footnoteLines": 5,
+    "icons": {
+      "used": [
+        "star→star",
+        "合作资金→coins",
+        "创意→lightbulb",
+        "工厂→factory",
+        "渠道→store",
+        "营销→megaphone"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "X",
+    "name": "集团与三家子公司的持股关系",
+    "intent": "relation",
+    "family": "relation",
+    "chosen": "relation-dagre-flow-tb-badge-card",
+    "expect": {
+      "family": "relation",
+      "chosen": "relation-dagre-flow-tb-badge-card"
+    },
+    "alternatives": [
+      "relation-dagre-flow-lr-badge-card",
+      "relation-dagre-flow-tb-simple-circle-node"
+    ],
+    "vetoedCount": 0,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "Y",
+    "name": "联合推广方案合作风险的四象限",
+    "intent": "quadrant",
+    "family": "compare",
+    "chosen": "compare-quadrant-quarter-simple-card",
+    "expect": {
+      "family": "compare",
+      "chosen": "compare-quadrant-quarter-simple-card"
+    },
+    "alternatives": [
+      "compare-quadrant-quarter-circular",
+      "compare-quadrant-simple-illus"
+    ],
+    "vetoedCount": 0,
+    "weights": null,
+    "footnoteLines": 4,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "Z",
+    "name": "某方案联合推广项目的 SWOT",
+    "intent": "compare",
+    "family": "compare",
+    "chosen": "compare-swot",
+    "expect": {
+      "family": "compare",
+      "chosen": "compare-swot"
+    },
+    "alternatives": [
+      "compare-hierarchy-row-letter-card-compact-card",
+      "compare-hierarchy-row-letter-card-rounded-rect-node"
+    ],
+    "vetoedCount": 17,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "AA",
+    "name": "方案 A vs 方案 B：两种联合推广发行方式",
+    "intent": "compare",
+    "family": "compare",
+    "chosen": "compare-binary-horizontal-badge-card-arrow",
+    "expect": {
+      "family": "compare",
+      "chosen": "compare-binary-horizontal-badge-card-arrow"
+    },
+    "alternatives": [
+      "compare-binary-horizontal-badge-card-vs",
+      "compare-binary-horizontal-simple-fold"
+    ],
+    "vetoedCount": 3,
+    "weights": null,
+    "footnoteLines": 3,
+    "icons": {
+      "used": [
+        "收益→percent",
+        "渠道→store",
+        "速度→gauge",
+        "合作→handshake",
+        "快速→zap"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "AB",
+    "name": "2026 下半年月度新签约方案数",
+    "intent": "trend",
+    "family": "chart",
+    "chosen": "chart-line-plain-text",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-line-plain-text"
+    },
+    "alternatives": [
+      "chart-column-simple",
+      "chart-bar-plain-text"
+    ],
+    "vetoedCount": 2,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "AC",
+    "name": "2026 年合作资金收入构成",
+    "intent": "composition",
+    "family": "chart",
+    "chosen": "chart-column-simple",
+    "expect": {
+      "family": "chart",
+      "chosen": "chart-column-simple"
+    },
+    "alternatives": [
+      "chart-bar-plain-text",
+      "chart-pie-donut-compact-card"
+    ],
+    "vetoedCount": 3,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  },
+  {
+    "id": "AD",
+    "name": "从试签到续约的六段转化",
+    "intent": "conversion",
+    "family": "sequence",
+    "chosen": "sequence-stairs-front-compact-card",
+    "expect": {
+      "family": "sequence",
+      "chosen": "sequence-stairs-front-compact-card"
+    },
+    "alternatives": [
+      "sequence-steps-badge-card",
+      "sequence-roadmap-vertical-badge-card"
+    ],
+    "vetoedCount": 79,
+    "weights": null,
+    "footnoteLines": 2,
+    "icons": {
+      "used": [
+        "用户→user",
+        "物流→truck",
+        "购物车→shopping-cart",
+        "循环→refresh-cw",
+        "签署→pen-line",
+        "合作→handshake"
+      ],
+      "misses": []
+    },
+    "warnings": [],
+    "footnoteAudit": {
+      "hasFootnote": true,
+      "fields": [
+        "source",
+        "period",
+        "definition",
+        "note"
+      ],
+      "missing": [],
+      "okForDelivery": true
+    },
+    "ok": true,
+    "issues": []
+  }
+]

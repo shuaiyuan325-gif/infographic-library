@@ -1,0 +1,41 @@
+{
+  "name": "infographic-library",
+  "version": "1.0.0",
+  "description": "信息图库：276 个模板目录 + 选型规则 + 渲染与校验",
+  "type": "module",
+  "main": "lib/select.mjs",
+  "scripts": {
+    "build-catalog": "node scripts/build-catalog.mjs",
+    "test": "node test/run-cases.mjs",
+    "make": "node scripts/make.mjs",
+    "palette": "node scripts/palette.mjs",
+    "palettes-page": "node scripts/build-palettes-page.mjs",
+    "export": "node scripts/export.mjs",
+    "fix-pdf": "node scripts/fix-pdf.mjs",
+    "footnote": "node scripts/footnote.mjs",
+    "check-export": "node test/check-export.mjs",
+    "build-icons": "node scripts/build-icons.mjs",
+    "font": "node scripts/register-font.mjs",
+    "compose": "node scripts/compose.mjs",
+    "veto": "node scripts/veto-log.mjs",
+    "score": "node scripts/score.mjs",
+    "test:icons": "node test/check-icons.mjs",
+    "test:font": "node test/check-font.mjs",
+    "test:compose": "node test/check-compose.mjs",
+    "test:pptx": "node test/check-pptx.mjs",
+    "test:veto": "node test/check-veto.mjs",
+    "test:pdftext": "node test/check-pdftext.mjs",
+    "test:catalog": "node test/check-catalog.mjs",
+    "test:contrast": "node test/check-contrast.mjs",
+    "test:layout": "python test/check-layout.py",
+    "test:score": "node test/check-score.mjs",
+    "test:all": "node test/run-cases.mjs && node test/check-icons.mjs && node test/check-font.mjs && node test/check-compose.mjs && node test/check-pptx.mjs && node test/check-veto.mjs && node test/check-pdftext.mjs && node test/check-catalog.mjs && node test/check-contrast.mjs && python test/check-layout.py && node test/check-score.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@antv/infographic": "0.2.20",
+    "fflate": "^0.8.4",
+    "fontkit": "^3.1.1",
+    "pptxgenjs": "4.0.1"
+  }
+}

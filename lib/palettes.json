@@ -1,0 +1,170 @@
+{
+  "_meta": {
+    "version": "2026-12-17",
+    "note": "配色库：所有色值均有出处（source）。palette = 分类/系列色（按顺序取）；primary = 主色（标题/强调，保证白底可读）；bg = 画布底色。选色：node scripts/palette.mjs use <id>；自定义：node scripts/palette.mjs custom / extract。",
+    "categories": {
+      "engine": "引擎内置",
+      "trend": "2022–2026 年度色 / 趋势色",
+      "accessible": "色盲友好 / 学术",
+      "report": "报告风（本库自建）"
+    }
+  },
+  "palettes": [
+    {
+      "id": "antv",
+      "name": "AntV 品牌色",
+      "category": "engine",
+      "source": "AntV Infographic 内置色板 antv（src/renderer/palettes/built-in.ts）",
+      "sourceUrl": "https://github.com/antvis/Infographic/blob/main/src/renderer/palettes/built-in.ts",
+      "year": null,
+      "primary": "#1783FF",
+      "bg": "#FFFFFF",
+      "palette": ["#1783FF", "#00C9C9", "#F0884D", "#D580FF", "#7863FF", "#60C42D", "#BD8F24", "#FF80CA", "#2491B3", "#17C76F", "#70CAF8"],
+      "note": "引擎默认；11 色适合系列最多的场景。蓝色占比高，正负/好坏语义色需另配。注意：主色 #1783FF 在白底仅 3.67:1（< 4.5），适合图形/大标题，正文与小字请换深色（如 report-navy-brick）或加深底。"
+    },
+    {
+      "id": "pantone-2022-very-peri",
+      "name": "2022 长春花蓝 Very Peri",
+      "category": "trend",
+      "source": "Pantone Color of the Year 2022（17-3938 Very Peri）+ 同色系明度阶 / 金棕对比色派生",
+      "sourceUrl": "https://swatches.page/pantone-color-of-the-year",
+      "year": "2022",
+      "primary": "#6667AB",
+      "bg": "#FFFFFF",
+      "palette": ["#6667AB", "#8B8CC7", "#B6B4E0", "#D9A441", "#4A4E69"],
+      "note": "蓝紫主调偏冷静，适合趋势与结构类页面；金色作为唯一高亮点。"
+    },
+    {
+      "id": "pantone-2023-viva-magenta",
+      "name": "2023 非凡洋红 Viva Magenta",
+      "category": "trend",
+      "source": "Pantone Color of the Year 2023（18-1750 Viva Magenta）+ 深蓝 / 金派生",
+      "sourceUrl": "https://swatches.page/pantone-color-of-the-year",
+      "year": "2023",
+      "primary": "#BB2649",
+      "bg": "#FFFFFF",
+      "palette": ["#BB2649", "#D75A75", "#F0A8B6", "#2F3B52", "#C99A3E"],
+      "note": "强对比、有进攻性；适合结论页/重点页，不适合大段内容页（红面积 > 20% 易疲劳）。"
+    },
+    {
+      "id": "pantone-2024-peach-fuzz",
+      "name": "2024 柔和桃 Peach Fuzz",
+      "category": "trend",
+      "source": "Pantone Color of the Year 2024（13-1023 Peach Fuzz #FFBE98）+ 暖橙阶 / 青灰补色",
+      "sourceUrl": "https://swatches.page/pantone-color-of-the-year",
+      "year": "2024",
+      "primary": "#B4532F",
+      "bg": "#FFFFFF",
+      "palette": ["#B4532F", "#E8845C", "#FFBE98", "#F3D8CA", "#4F6D7A"],
+      "note": "年度色 #FFBE98 过浅，主色取其深色阶 #B4532F 保证标题对比；#FFBE98 留在色板里做数据色/底。" 
+    },
+    {
+      "id": "pantone-2025-mocha-mousse",
+      "name": "2025 摩卡慕斯 Mocha Mousse",
+      "category": "trend",
+      "source": "Pantone Color of the Year 2025（17-1230 Mocha Mousse #A47864）+ 焦糖阶 / 墨绿补色",
+      "sourceUrl": "https://swatches.page/pantone-color-of-the-year",
+      "year": "2025",
+      "primary": "#6B4A3A",
+      "bg": "#FFFFFF",
+      "palette": ["#6B4A3A", "#A47864", "#D2B39E", "#E8DCD0", "#3F6F6A"],
+      "note": "大地色系，质感稳；适合对外/品牌提案页。整体偏暗，投影时注意对比度。"
+    },
+    {
+      "id": "pantone-2026-cloud-dancer",
+      "name": "2026 云上舞白 Cloud Dancer",
+      "category": "trend",
+      "source": "Pantone Color of the Year 2026（11-4201 Cloud Dancer #F0EEE9）",
+      "sourceUrl": "https://swatches.page/pantone-color-of-the-year",
+      "year": "2026",
+      "primary": "#2B2A26",
+      "bg": "#F0EEE9",
+      "palette": ["#2B2A26", "#8A8578", "#B4532F", "#5B7C99", "#E3DDD1"],
+      "note": "年度色是近白中性色 → 当画布底（bg=#F0EEE9），文字用墨黑；陶土红与灰蓝作仅有的两个强调色。浅底打印/投影需确认不糊。"
+    },
+    {
+      "id": "wgsn-2026-transformative-teal",
+      "name": "2026 变革青 Transformative Teal",
+      "category": "trend",
+      "source": "WGSN × Coloro Colour of the Year 2026（Transformative Teal，#2F6364）+ 浅青阶 / 琥珀对比色",
+      "sourceUrl": "https://www.wgsn.com/fashion/p/article/692e3cea3fba0c63e18cf9cb",
+      "year": "2026",
+      "primary": "#2F6364",
+      "bg": "#FFFFFF",
+      "palette": ["#2F6364", "#4E8F86", "#9CC9BE", "#E0B04C", "#2B3A44"],
+      "note": "青绿主色替代深蓝做汇报主色，不沉闷；琥珀色做强调。"
+    },
+    {
+      "id": "okabe-ito",
+      "name": "Okabe–Ito 色盲友好",
+      "category": "accessible",
+      "source": "Okabe & Ito, Color Universal Design (2008)；8 色经 scifigure.org 于 2026-09-15 核对",
+      "sourceUrl": "https://scifigure.org/colorblind-friendly-palette",
+      "year": null,
+      "primary": "#0072B2",
+      "bg": "#FFFFFF",
+      "palette": ["#0072B2", "#E69F00", "#009E73", "#D55E00", "#CC79A7", "#56B4E9", "#F0E442", "#000000"],
+      "note": "学术/无障碍默认；注意黄 #F0E442 在白底很浅，不要做细线或小字，也不要用红/绿单独编码。"
+    },
+    {
+      "id": "ibm-colorblind",
+      "name": "IBM 色盲安全",
+      "category": "accessible",
+      "source": "IBM Design Language 色盲安全色板（ultramarine / indigo / magenta / orange / gold）",
+      "sourceUrl": "https://www.ibm.com/design/language/color/",
+      "year": null,
+      "primary": "#785EF0",
+      "bg": "#FFFFFF",
+      "palette": ["#648FFF", "#785EF0", "#DC267F", "#FE6100", "#FFB000"],
+      "note": "只有 5 色，饱和度高、区分度强；适合类别少（≤5）且需要投影可辨的页面。"
+    },
+    {
+      "id": "tableau10",
+      "name": "Tableau 10",
+      "category": "accessible",
+      "source": "Tableau 10 默认分类色板（Tableau Desktop）",
+      "sourceUrl": "https://www.tableau.com/",
+      "year": null,
+      "primary": "#4E79A7",
+      "bg": "#FFFFFF",
+      "palette": ["#4E79A7", "#F28E2B", "#E15759", "#76B7B2", "#59A14F", "#EDC948", "#B07AA1", "#FF9DA7", "#9C755F", "#BAB0AC"],
+      "note": "10 色柠檬水风格，通用耐看；第 9–10 色（棕/灰）区分度下降，>8 类建议归并「其他」。"
+    },
+    {
+      "id": "report-navy-brick",
+      "name": "报告 · 深蓝砖红（默认）",
+      "category": "report",
+      "source": "本库自建（此前 style.json 的占位配色，保留为默认）",
+      "sourceUrl": null,
+      "year": null,
+      "primary": "#1F3A5F",
+      "bg": "#FFFFFF",
+      "palette": ["#1F3A5F", "#C8553D", "#E8B84B", "#7A8A99"],
+      "note": "商务汇报默认：深蓝主色压得住、砖红做对比、金黄做重音、灰蓝做中性。"
+    },
+    {
+      "id": "report-ink-teal",
+      "name": "报告 · 墨青琥珀",
+      "category": "report",
+      "source": "本库自建（报告风）",
+      "sourceUrl": null,
+      "year": null,
+      "primary": "#16242C",
+      "bg": "#FFFFFF",
+      "palette": ["#16242C", "#0F766E", "#D99A1F", "#6B7C8A", "#B4533C"],
+      "note": "近黑墨青作主色更现代；青绿 + 琥珀负责数据色，适合 4–5 个分类。"
+    },
+    {
+      "id": "report-morandi",
+      "name": "报告 · 莫兰迪灰调",
+      "category": "report",
+      "source": "本库自建（低饱和灰调，莫兰迪风）",
+      "sourceUrl": null,
+      "year": null,
+      "primary": "#5C6B73",
+      "bg": "#FFFFFF",
+      "palette": ["#5C6B73", "#A98467", "#7D9D8C", "#C9ADA1", "#8D99AE"],
+      "note": "低饱和柔和，适合对内汇报/审美向页面；投影会进一步压灰，色块之间要靠标签和位置区分。"
+    }
+  ]
+}

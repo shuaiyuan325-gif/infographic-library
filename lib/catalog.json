@@ -1,0 +1,5135 @@
+{
+  "source": "@antv/infographic 0.2.20 (MIT)",
+  "generatedAt": "2026-12-17T09:23:51.029Z",
+  "total": 276,
+  "families": [
+    {
+      "family": "chart",
+      "zh": "统计图",
+      "count": 11,
+      "structures": [
+        "chart-bar",
+        "chart-column",
+        "chart-line",
+        "chart-pie",
+        "chart-wordcloud"
+      ],
+      "dataKey": "values"
+    },
+    {
+      "family": "compare",
+      "zh": "对比",
+      "count": 20,
+      "structures": [
+        "compare-binary-horizontal",
+        "compare-hierarchy-left-right",
+        "compare-hierarchy-row",
+        "quadrant"
+      ],
+      "dataKey": "compares"
+    },
+    {
+      "family": "hierarchy",
+      "zh": "层级 / 树",
+      "count": 112,
+      "structures": [
+        "hierarchy-mindmap",
+        "hierarchy-structure",
+        "hierarchy-tree"
+      ],
+      "dataKey": "root | items"
+    },
+    {
+      "family": "list",
+      "zh": "并列要点",
+      "count": 29,
+      "structures": [
+        "list-column",
+        "list-grid",
+        "list-pyramid",
+        "list-row",
+        "list-sector",
+        "list-waterfall",
+        "list-zigzag-down",
+        "list-zigzag-up"
+      ],
+      "dataKey": "lists"
+    },
+    {
+      "family": "quadrant",
+      "zh": "四象限",
+      "count": 3,
+      "structures": [
+        "quadrant"
+      ],
+      "dataKey": "compares"
+    },
+    {
+      "family": "relation",
+      "zh": "关系 / 网络",
+      "count": 18,
+      "structures": [
+        "relation-circle",
+        "relation-dagre-flow",
+        "relation-network"
+      ],
+      "dataKey": "nodes"
+    },
+    {
+      "family": "sequence",
+      "zh": "顺序 / 流程",
+      "count": 83,
+      "structures": [
+        "sequence-ascending-stairs-3d",
+        "sequence-ascending-steps",
+        "sequence-circle-arrows",
+        "sequence-circular",
+        "sequence-color-snake-steps",
+        "sequence-cylinders-3d",
+        "sequence-filter-mesh",
+        "sequence-funnel",
+        "sequence-horizontal-zigzag",
+        "sequence-interaction",
+        "sequence-mountain",
+        "sequence-pyramid",
+        "sequence-roadmap-vertical",
+        "sequence-snake-steps",
+        "sequence-stairs-front",
+        "sequence-steps",
+        "sequence-timeline",
+        "sequence-zigzag-pucks-3d",
+        "sequence-zigzag-steps"
+      ],
+      "dataKey": "sequences"
+    }
+  ],
+  "templates": [
+    {
+      "id": "compare-hierarchy-left-right-circle-node-pill-badge",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-hierarchy-left-right",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "circle-node",
+        "pill-badge"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-hierarchy-left-right-circle-node-plain-text",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-hierarchy-left-right",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "circle-node",
+        "plain-text"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-pyramid-rounded-rect-node",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-pyramid",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-pyramid-badge-card",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-pyramid",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-pyramid-compact-card",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-pyramid",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-column-done-list",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-column",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "done-list"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-column-vertical-icon-arrow",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-column",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "vertical-icon-arrow"
+      ],
+      "orient": "tb",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-grid-badge-card",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-grid",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-grid-candy-card-lite",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-grid",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "candy-card-lite"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "chart-column-simple",
+      "family": "chart",
+      "familyZh": "统计图",
+      "structure": "chart-column",
+      "dataKey": "values",
+      "dataKeys": [
+        "values"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-grid-circular-progress",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-grid",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "circular-progress"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-grid-compact-card",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-grid",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-grid-done-list",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-grid",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "done-list"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-grid-horizontal-icon-arrow",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-grid",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "horizontal-icon-arrow"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-grid-progress-card",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-grid",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "progress-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-grid-ribbon-card",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-grid",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-grid-simple",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-grid",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-row-circular-progress",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-row",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "circular-progress"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-row-horizontal-icon-arrow",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-row",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "horizontal-icon-arrow"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-circle-circular-progress",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-circle",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "circular-progress"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-circle-icon-badge",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-circle",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "icon-badge"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-network-icon-badge",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-network",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "icon-badge"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-network-simple-circle-node",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-network",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "simple-circle-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-steps-badge-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-steps",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-steps-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-steps",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-timeline-done-list",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-timeline",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "done-list"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-timeline-plain-text",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-timeline",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "plain-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-timeline-rounded-rect-node",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-timeline",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-ascending-steps",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-ascending-steps",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "l-corner-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-timeline-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-timeline",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-cylinders-3d-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-cylinders-3d",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-column-simple-vertical-arrow",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-column",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "simple-vertical-arrow"
+      ],
+      "orient": "tb",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-row-simple-horizontal-arrow",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-row",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "simple-horizontal-arrow"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-swot",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-hierarchy-row",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "letter-card",
+        "plain-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-hierarchy-row-letter-card-compact-card",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-hierarchy-row",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "letter-card",
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-hierarchy-row-letter-card-rounded-rect-node",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-hierarchy-row",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "letter-card",
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-snake-steps-compact-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-snake-steps",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-snake-steps-pill-badge",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-snake-steps",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "pill-badge"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-snake-steps-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-snake-steps",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-color-snake-steps-horizontal-icon-line",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-color-snake-steps",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "horizontal-icon-line"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-pyramid-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-pyramid",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-funnel-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-funnel",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": "#1677ff"
+    },
+    {
+      "id": "list-row-horizontal-icon-line",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-row",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "horizontal-icon-line"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-sector-simple",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-sector",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-sector-plain-text",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-sector",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "plain-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-sector-half-plain-text",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-sector",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "plain-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-waterfall-badge-card",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-waterfall",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-waterfall-compact-card",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-waterfall",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-roadmap-vertical-plain-text",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-roadmap-vertical",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "plain-text"
+      ],
+      "orient": "tb",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-roadmap-vertical-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-roadmap-vertical",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "tb",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-roadmap-vertical-badge-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-roadmap-vertical",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "tb",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-roadmap-vertical-pill-badge",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-roadmap-vertical",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "pill-badge"
+      ],
+      "orient": "tb",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-roadmap-vertical-quarter-circular",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-roadmap-vertical",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "quarter-circular"
+      ],
+      "orient": "tb",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-roadmap-vertical-quarter-simple-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-roadmap-vertical",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "quarter-simple-card"
+      ],
+      "orient": "tb",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-horizontal-zigzag-simple-illus",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-horizontal-zigzag",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple-illus"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-horizontal-zigzag-horizontal-icon-line",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-horizontal-zigzag",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "horizontal-icon-line"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-horizontal-zigzag-plain-text",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-horizontal-zigzag",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "plain-text"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-horizontal-zigzag-simple-horizontal-arrow",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-horizontal-zigzag",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple-horizontal-arrow"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-horizontal-zigzag-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-horizontal-zigzag",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-row-simple-illus",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-row",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "simple-illus"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-color-snake-steps-simple-illus",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-color-snake-steps",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple-illus"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-snake-steps-simple-illus",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-snake-steps",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple-illus"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-steps-simple-illus",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-steps",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple-illus"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-timeline-simple-illus",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-timeline",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple-illus"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-zigzag-steps-underline-text",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-zigzag-steps",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "underline-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-horizontal-zigzag-underline-text",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-horizontal-zigzag",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "underline-text"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-roadmap-vertical-underline-text",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-roadmap-vertical",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "underline-text"
+      ],
+      "orient": "tb",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-snake-steps-underline-text",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-snake-steps",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "underline-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-circle-arrows-indexed-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-circle-arrows",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "indexed-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-zigzag-pucks-3d-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-zigzag-pucks-3d",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-zigzag-pucks-3d-underline-text",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-zigzag-pucks-3d",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "underline-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-zigzag-pucks-3d-indexed-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-zigzag-pucks-3d",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "indexed-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-ascending-stairs-3d-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-ascending-stairs-3d",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-ascending-stairs-3d-underline-text",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-ascending-stairs-3d",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "underline-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-circular-underline-text",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-circular",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "underline-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-circular-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-circular",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-filter-mesh-underline-text",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-filter-mesh",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "underline-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-filter-mesh-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-filter-mesh",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-mountain-underline-text",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-mountain",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "underline-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-binary-horizontal-simple-fold",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-binary-horizontal",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-binary-horizontal-underline-text-fold",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-binary-horizontal",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "underline-text"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-binary-horizontal-badge-card-fold",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-binary-horizontal",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-binary-horizontal-compact-card-fold",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-binary-horizontal",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-binary-horizontal-simple-arrow",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-binary-horizontal",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-binary-horizontal-underline-text-arrow",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-binary-horizontal",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "underline-text"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-binary-horizontal-badge-card-arrow",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-binary-horizontal",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-binary-horizontal-compact-card-arrow",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-binary-horizontal",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-binary-horizontal-simple-vs",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-binary-horizontal",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-binary-horizontal-underline-text-vs",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-binary-horizontal",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "underline-text"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-binary-horizontal-badge-card-vs",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-binary-horizontal",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-binary-horizontal-compact-card-vs",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "compare-binary-horizontal",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "chart-bar-plain-text",
+      "family": "chart",
+      "familyZh": "统计图",
+      "structure": "chart-bar",
+      "dataKey": "values",
+      "dataKeys": [
+        "values"
+      ],
+      "itemTypes": [
+        "plain-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "chart-line-plain-text",
+      "family": "chart",
+      "familyZh": "统计图",
+      "structure": "chart-line",
+      "dataKey": "values",
+      "dataKeys": [
+        "values"
+      ],
+      "itemTypes": [
+        "plain-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "chart-pie-plain-text",
+      "family": "chart",
+      "familyZh": "统计图",
+      "structure": "chart-pie",
+      "dataKey": "values",
+      "dataKeys": [
+        "values"
+      ],
+      "itemTypes": [
+        "plain-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "chart-pie-compact-card",
+      "family": "chart",
+      "familyZh": "统计图",
+      "structure": "chart-pie",
+      "dataKey": "values",
+      "dataKeys": [
+        "values"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "chart-pie-pill-badge",
+      "family": "chart",
+      "familyZh": "统计图",
+      "structure": "chart-pie",
+      "dataKey": "values",
+      "dataKeys": [
+        "values"
+      ],
+      "itemTypes": [
+        "pill-badge"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "chart-pie-donut-plain-text",
+      "family": "chart",
+      "familyZh": "统计图",
+      "structure": "chart-pie",
+      "dataKey": "values",
+      "dataKeys": [
+        "values"
+      ],
+      "itemTypes": [
+        "plain-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "chart-pie-donut-compact-card",
+      "family": "chart",
+      "familyZh": "统计图",
+      "structure": "chart-pie",
+      "dataKey": "values",
+      "dataKeys": [
+        "values"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "chart-pie-donut-pill-badge",
+      "family": "chart",
+      "familyZh": "统计图",
+      "structure": "chart-pie",
+      "dataKey": "values",
+      "dataKeys": [
+        "values"
+      ],
+      "itemTypes": [
+        "pill-badge"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "compare-quadrant-quarter-simple-card",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "quadrant",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "quarter-simple-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "quadrant-quarter-simple-card",
+      "family": "quadrant",
+      "familyZh": "四象限",
+      "structure": "quadrant",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "quarter-simple-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": true,
+      "palette": null
+    },
+    {
+      "id": "compare-quadrant-quarter-circular",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "quadrant",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "quarter-circular"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "quadrant-quarter-circular",
+      "family": "quadrant",
+      "familyZh": "四象限",
+      "structure": "quadrant",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "quarter-circular"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": true,
+      "palette": null
+    },
+    {
+      "id": "compare-quadrant-simple-illus",
+      "family": "compare",
+      "familyZh": "对比",
+      "structure": "quadrant",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "simple-illus"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "quadrant-simple-illus",
+      "family": "quadrant",
+      "familyZh": "四象限",
+      "structure": "quadrant",
+      "dataKey": "compares",
+      "dataKeys": [
+        "compares"
+      ],
+      "itemTypes": [
+        "simple-illus"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": true,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-tech-style-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-tech-style-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-tech-style-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-tech-style-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-dashed-line-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-dashed-line-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-dashed-line-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-dashed-line-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-distributed-origin-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-distributed-origin-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-distributed-origin-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-distributed-origin-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-curved-line-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-curved-line-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-curved-line-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-curved-line-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-dashed-arrow-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-dashed-arrow-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-dashed-arrow-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-dashed-arrow-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-tech-style-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-tech-style-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-tech-style-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-tech-style-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-dashed-line-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-dashed-line-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-dashed-line-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-dashed-line-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-distributed-origin-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-distributed-origin-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-distributed-origin-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-distributed-origin-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-curved-line-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-curved-line-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-curved-line-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-curved-line-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-dashed-arrow-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-dashed-arrow-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-dashed-arrow-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-dashed-arrow-rounded-rect-node",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-tech-style-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-tech-style-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-tech-style-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-tech-style-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-dashed-line-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-dashed-line-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-dashed-line-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-dashed-line-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-distributed-origin-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-distributed-origin-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-distributed-origin-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-distributed-origin-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-curved-line-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-curved-line-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-curved-line-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-curved-line-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-dashed-arrow-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-dashed-arrow-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-dashed-arrow-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-dashed-arrow-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-tech-style-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-tech-style-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-tech-style-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-tech-style-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-dashed-line-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-dashed-line-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-dashed-line-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-dashed-line-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-distributed-origin-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-distributed-origin-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-distributed-origin-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-distributed-origin-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-curved-line-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-curved-line-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-curved-line-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-curved-line-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-dashed-arrow-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-dashed-arrow-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-dashed-arrow-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-dashed-arrow-badge-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-tech-style-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-tech-style-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-tech-style-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-tech-style-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-dashed-line-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-dashed-line-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-dashed-line-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-dashed-line-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-distributed-origin-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-distributed-origin-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-distributed-origin-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-distributed-origin-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-curved-line-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-curved-line-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-curved-line-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-curved-line-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-dashed-arrow-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-bt-dashed-arrow-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-lr-dashed-arrow-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-tree-rl-dashed-arrow-ribbon-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-tree",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "ribbon-card"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-mindmap-branch-gradient-lined-palette",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-mindmap",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "lined-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-mindmap-level-gradient-lined-palette",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-mindmap",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "lined-text"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-mindmap-branch-gradient-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-mindmap",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-mindmap-level-gradient-capsule-item",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-mindmap",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-mindmap-branch-gradient-circle-progress",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-mindmap",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "circular-progress"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-mindmap-level-gradient-circle-progress",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-mindmap",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "circular-progress"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-mindmap-branch-gradient-rounded-rect",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-mindmap",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-mindmap-level-gradient-rounded-rect",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-mindmap",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-mindmap-branch-gradient-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-mindmap",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-mindmap-level-gradient-compact-card",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-mindmap",
+      "dataKey": "root",
+      "dataKeys": [
+        "root"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-stairs-front-pill-badge",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-stairs-front",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "pill-badge"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-stairs-front-compact-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-stairs-front",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-stairs-front-simple",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-stairs-front",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "chart-wordcloud-rotate",
+      "family": "chart",
+      "familyZh": "统计图",
+      "structure": "chart-wordcloud",
+      "dataKey": "values",
+      "dataKeys": [
+        "values"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "chart-wordcloud",
+      "family": "chart",
+      "familyZh": "统计图",
+      "structure": "chart-wordcloud",
+      "dataKey": "values",
+      "dataKeys": [
+        "values"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-zigzag-up-compact-card",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-zigzag-up",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-zigzag-up-simple",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-zigzag-up",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-zigzag-down-compact-card",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-zigzag-down",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "list-zigzag-down-simple",
+      "family": "list",
+      "familyZh": "并列要点",
+      "structure": "list-zigzag-down",
+      "dataKey": "lists",
+      "dataKeys": [
+        "lists"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-tb-simple-circle-node",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "simple-circle-node"
+      ],
+      "orient": "tb",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-tb-badge-card",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "tb",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-tb-compact-card",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "tb",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-lr-simple-circle-node",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "simple-circle-node"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-lr-badge-card",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-lr-compact-card",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-tb-animated-simple-circle-node",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "simple-circle-node"
+      ],
+      "orient": "tb",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-tb-animated-badge-card",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "tb",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-tb-animated-capsule",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "tb",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-tb-animated-compact-card",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "tb",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-lr-animated-simple-circle-node",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "simple-circle-node"
+      ],
+      "orient": "lr",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-lr-animated-badge-card",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-lr-animated-capsule",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "relation-dagre-flow-lr-animated-compact-card",
+      "family": "relation",
+      "familyZh": "关系 / 网络",
+      "structure": "relation-dagre-flow",
+      "dataKey": "nodes",
+      "dataKeys": [
+        "nodes",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "lr",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-default-badge-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-default-compact-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-default-capsule-item",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-default-rounded-rect-node",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-default-dashed-badge-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-default-dashed-compact-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-default-dashed-capsule-item",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-default-dashed-rounded-rect-node",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-default-animated-badge-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-default-animated-compact-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-default-animated-capsule-item",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-default-animated-rounded-rect-node",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-compact-badge-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-compact-compact-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-compact-capsule-item",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-compact-rounded-rect-node",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-compact-dashed-badge-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-compact-dashed-compact-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-compact-dashed-capsule-item",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-compact-dashed-rounded-rect-node",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-compact-animated-badge-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-compact-animated-compact-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-compact-animated-capsule-item",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-compact-animated-rounded-rect-node",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-wide-badge-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-wide-compact-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-wide-capsule-item",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-wide-rounded-rect-node",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-wide-dashed-badge-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-wide-dashed-compact-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-wide-dashed-capsule-item",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-wide-dashed-rounded-rect-node",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-wide-animated-badge-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "badge-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-wide-animated-compact-card",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "compact-card"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": true,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-wide-animated-capsule-item",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "capsule-item"
+      ],
+      "orient": "",
+      "hasIcon": true,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "sequence-interaction-wide-animated-rounded-rect-node",
+      "family": "sequence",
+      "familyZh": "顺序 / 流程",
+      "structure": "sequence-interaction",
+      "dataKey": "sequences",
+      "dataKeys": [
+        "sequences",
+        "relations"
+      ],
+      "itemTypes": [
+        "rounded-rect-node"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-structure",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-structure",
+      "dataKey": "items",
+      "dataKeys": [
+        "items"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    },
+    {
+      "id": "hierarchy-structure-mirror",
+      "family": "hierarchy",
+      "familyZh": "层级 / 树",
+      "structure": "hierarchy-structure",
+      "dataKey": "items",
+      "dataKeys": [
+        "items"
+      ],
+      "itemTypes": [
+        "simple"
+      ],
+      "orient": "",
+      "hasIcon": false,
+      "supportsValue": false,
+      "deprecated": false,
+      "palette": null
+    }
+  ]
+}

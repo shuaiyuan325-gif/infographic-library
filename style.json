@@ -1,0 +1,46 @@
+{
+  "_note": "唯一风格来源（配色入口）。paletteMode=preset 时按 paletteId 从 lib/palettes.json 取色；paletteMode=custom 时用 custom 里的色值（适配你提供模板的配色，可用 scripts/palette.mjs extract 从模板自动提取）。渲染脚本只读这一个文件。",
+  "paletteMode": "preset",
+  "paletteId": "report-navy-brick",
+  "custom": {
+    "name": "我的PPT模板",
+    "palette": [
+      "#1F3864",
+      "#2E75B6",
+      "#C00000",
+      "#BF9000",
+      "#548235",
+      "#7030A0"
+    ],
+    "primary": "#1F3864",
+    "bg": "#FFFFFF"
+  },
+  "footnote": {
+    "fontSize": 11.5,
+    "lineHeight": 1.45,
+    "color": "#6B7683",
+    "rule": "#D9DEE4",
+    "darkColor": "#C3CAD2",
+    "darkRule": "#5A6672",
+    "gap": 14,
+    "padTop": 16,
+    "padBottom": 12,
+    "sidePad": 20,
+    "divider": true,
+    "separator": " ｜ ",
+    "labels": {
+      "source": "数据来源",
+      "period": "统计时间",
+      "definition": "指标定义",
+      "note": "备注"
+    }
+  },
+  "_footnote_note": "口径脚注（标准后处理，lib/footnote.mjs）：配色/字号/标签用词只在这里改；深底自动切 darkColor/darkRule。",
+  "fontFamily": "",
+  "fontFile": "",
+  "fontMetrics": "",
+  "fontBoldFile": "",
+  "fontMetricsBold": "",
+  "fontDisplayName": "",
+  "_font_note": "留空 fontFamily = 用引擎内置 Alibaba PuHuiTi（度量已注册、不截断）。换字体别手写：跑 node scripts/register-font.mjs <字体.ttf|otf|ttc> [--bold <粗体>] --write —— 它会生成 lib/font-metrics/*.json 并写入 fontFamily/fontFile/fontMetrics；直接写字体名没有度量会报错（否则标题截断、副标题错位，已实测）。"
+}

@@ -1,0 +1,833 @@
+{
+  "total": 30,
+  "intents": [
+    "compare",
+    "conversion",
+    "trend",
+    "composition",
+    "hierarchy",
+    "relation",
+    "quadrant",
+    "list",
+    "ranking",
+    "distribution",
+    "steps",
+    "process",
+    "timeline"
+  ],
+  "targets": {
+    "top1": 1,
+    "top3": 1,
+    "render": 1,
+    "footnote": 1
+  },
+  "metrics": {
+    "top1": {
+      "hits": 30,
+      "total": 30,
+      "rate": 1,
+      "target": 1,
+      "pass": true
+    },
+    "top3": {
+      "hits": 30,
+      "total": 30,
+      "rate": 1,
+      "target": 1,
+      "pass": true
+    },
+    "render": {
+      "hits": 30,
+      "total": 30,
+      "rate": 1,
+      "target": 1,
+      "pass": true
+    },
+    "footnote": {
+      "hits": 30,
+      "total": 30,
+      "rate": 1,
+      "target": 1,
+      "pass": true
+    }
+  },
+  "pass": true,
+  "failed": [],
+  "misses": {
+    "top1": [],
+    "top3": [],
+    "render": [],
+    "footnote": []
+  },
+  "unlocked": [],
+  "byIntent": {
+    "compare": {
+      "cases": 3,
+      "top1": 3,
+      "render": 3,
+      "footnote": 3
+    },
+    "conversion": {
+      "cases": 2,
+      "top1": 2,
+      "render": 2,
+      "footnote": 2
+    },
+    "trend": {
+      "cases": 2,
+      "top1": 2,
+      "render": 2,
+      "footnote": 2
+    },
+    "composition": {
+      "cases": 2,
+      "top1": 2,
+      "render": 2,
+      "footnote": 2
+    },
+    "hierarchy": {
+      "cases": 3,
+      "top1": 3,
+      "render": 3,
+      "footnote": 3
+    },
+    "relation": {
+      "cases": 3,
+      "top1": 3,
+      "render": 3,
+      "footnote": 3
+    },
+    "quadrant": {
+      "cases": 2,
+      "top1": 2,
+      "render": 2,
+      "footnote": 2
+    },
+    "list": {
+      "cases": 3,
+      "top1": 3,
+      "render": 3,
+      "footnote": 3
+    },
+    "ranking": {
+      "cases": 2,
+      "top1": 2,
+      "render": 2,
+      "footnote": 2
+    },
+    "distribution": {
+      "cases": 2,
+      "top1": 2,
+      "render": 2,
+      "footnote": 2
+    },
+    "steps": {
+      "cases": 2,
+      "top1": 2,
+      "render": 2,
+      "footnote": 2
+    },
+    "process": {
+      "cases": 2,
+      "top1": 2,
+      "render": 2,
+      "footnote": 2
+    },
+    "timeline": {
+      "cases": 2,
+      "top1": 2,
+      "render": 2,
+      "footnote": 2
+    }
+  },
+  "records": [
+    {
+      "id": "A",
+      "intent": "compare",
+      "family": "compare",
+      "goldFamily": "compare",
+      "goldChosen": "compare-binary-horizontal-badge-card-arrow",
+      "chosen": "compare-binary-horizontal-badge-card-arrow",
+      "top3": [
+        "compare-binary-horizontal-badge-card-arrow",
+        "compare-binary-horizontal-badge-card-vs",
+        "compare-binary-horizontal-compact-card-arrow"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 3,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "B",
+      "intent": "conversion",
+      "family": "sequence",
+      "goldFamily": "sequence",
+      "goldChosen": "sequence-stairs-front-compact-card",
+      "chosen": "sequence-stairs-front-compact-card",
+      "top3": [
+        "sequence-stairs-front-compact-card",
+        "sequence-steps-badge-card",
+        "sequence-roadmap-vertical-badge-card"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 3,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "C",
+      "intent": "trend",
+      "family": "chart",
+      "goldFamily": "chart",
+      "goldChosen": "chart-line-plain-text",
+      "chosen": "chart-line-plain-text",
+      "top3": [
+        "chart-line-plain-text",
+        "chart-column-simple",
+        "chart-bar-plain-text"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "D",
+      "intent": "composition",
+      "family": "chart",
+      "goldFamily": "chart",
+      "goldChosen": "chart-column-simple",
+      "chosen": "chart-column-simple",
+      "top3": [
+        "chart-column-simple",
+        "chart-bar-plain-text"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "E",
+      "intent": "hierarchy",
+      "family": "hierarchy",
+      "goldFamily": "hierarchy",
+      "goldChosen": "hierarchy-tree-curved-line-compact-card",
+      "chosen": "hierarchy-tree-curved-line-compact-card",
+      "top3": [
+        "hierarchy-tree-curved-line-compact-card",
+        "hierarchy-tree-tech-style-compact-card",
+        "hierarchy-tree-curved-line-badge-card"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "F",
+      "intent": "relation",
+      "family": "relation",
+      "goldFamily": "relation",
+      "goldChosen": "relation-dagre-flow-tb-badge-card",
+      "chosen": "relation-dagre-flow-tb-badge-card",
+      "top3": [
+        "relation-dagre-flow-tb-badge-card",
+        "relation-dagre-flow-tb-simple-circle-node",
+        "relation-dagre-flow-lr-badge-card"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 5,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "G",
+      "intent": "quadrant",
+      "family": "compare",
+      "goldFamily": "compare",
+      "goldChosen": "compare-quadrant-quarter-simple-card",
+      "chosen": "compare-quadrant-quarter-simple-card",
+      "top3": [
+        "compare-quadrant-quarter-simple-card",
+        "compare-quadrant-quarter-circular",
+        "compare-quadrant-simple-illus"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 3,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "H",
+      "intent": "list",
+      "family": "list",
+      "goldFamily": "list",
+      "goldChosen": "list-grid-badge-card",
+      "chosen": "list-grid-badge-card",
+      "top3": [
+        "list-grid-badge-card",
+        "list-grid-compact-card",
+        "list-row-circular-progress"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "I",
+      "intent": "list",
+      "family": "list",
+      "goldFamily": "list",
+      "goldChosen": "list-row-horizontal-icon-arrow",
+      "chosen": "list-row-horizontal-icon-arrow",
+      "top3": [
+        "list-row-horizontal-icon-arrow",
+        "list-grid-badge-card",
+        "list-column-simple-vertical-arrow"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "J",
+      "intent": "list",
+      "family": "list",
+      "goldFamily": "list",
+      "goldChosen": "list-waterfall-badge-card",
+      "chosen": "list-waterfall-badge-card",
+      "top3": [
+        "list-waterfall-badge-card",
+        "list-waterfall-compact-card",
+        "list-grid-badge-card"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "K",
+      "intent": "ranking",
+      "family": "chart",
+      "goldFamily": "chart",
+      "goldChosen": "chart-column-simple",
+      "chosen": "chart-column-simple",
+      "top3": [
+        "chart-column-simple",
+        "chart-bar-plain-text"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "L",
+      "intent": "ranking",
+      "family": "chart",
+      "goldFamily": "chart",
+      "goldChosen": "chart-column-simple",
+      "chosen": "chart-column-simple",
+      "top3": [
+        "chart-column-simple",
+        "chart-bar-plain-text",
+        "chart-pie-donut-compact-card"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 3,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "M",
+      "intent": "distribution",
+      "family": "chart",
+      "goldFamily": "chart",
+      "goldChosen": "chart-column-simple",
+      "chosen": "chart-column-simple",
+      "top3": [
+        "chart-column-simple",
+        "chart-bar-plain-text",
+        "chart-pie-donut-compact-card"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "N",
+      "intent": "distribution",
+      "family": "chart",
+      "goldFamily": "chart",
+      "goldChosen": "chart-column-simple",
+      "chosen": "chart-column-simple",
+      "top3": [
+        "chart-column-simple",
+        "chart-bar-plain-text",
+        "chart-pie-donut-compact-card"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "O",
+      "intent": "steps",
+      "family": "sequence",
+      "goldFamily": "sequence",
+      "goldChosen": "sequence-steps-simple",
+      "chosen": "sequence-steps-simple",
+      "top3": [
+        "sequence-steps-simple",
+        "sequence-ascending-steps",
+        "sequence-ascending-stairs-3d-simple"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 1,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "P",
+      "intent": "steps",
+      "family": "sequence",
+      "goldFamily": "sequence",
+      "goldChosen": "sequence-stairs-front-compact-card",
+      "chosen": "sequence-stairs-front-compact-card",
+      "top3": [
+        "sequence-stairs-front-compact-card",
+        "sequence-steps-badge-card",
+        "sequence-roadmap-vertical-badge-card"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 3,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "Q",
+      "intent": "process",
+      "family": "sequence",
+      "goldFamily": "sequence",
+      "goldChosen": "sequence-snake-steps-simple",
+      "chosen": "sequence-snake-steps-simple",
+      "top3": [
+        "sequence-snake-steps-simple",
+        "sequence-horizontal-zigzag-simple",
+        "sequence-steps-simple"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "R",
+      "intent": "process",
+      "family": "sequence",
+      "goldFamily": "sequence",
+      "goldChosen": "sequence-snake-steps-simple",
+      "chosen": "sequence-snake-steps-simple",
+      "top3": [
+        "sequence-snake-steps-simple",
+        "sequence-horizontal-zigzag-simple",
+        "sequence-steps-simple"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "S",
+      "intent": "timeline",
+      "family": "sequence",
+      "goldFamily": "sequence",
+      "goldChosen": "sequence-timeline-simple",
+      "chosen": "sequence-timeline-simple",
+      "top3": [
+        "sequence-timeline-simple",
+        "sequence-timeline-rounded-rect-node",
+        "sequence-timeline-plain-text"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 4,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "T",
+      "intent": "timeline",
+      "family": "sequence",
+      "goldFamily": "sequence",
+      "goldChosen": "sequence-timeline-simple",
+      "chosen": "sequence-timeline-simple",
+      "top3": [
+        "sequence-timeline-simple",
+        "sequence-timeline-rounded-rect-node",
+        "sequence-timeline-plain-text"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 4,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "U",
+      "intent": "hierarchy",
+      "family": "hierarchy",
+      "goldFamily": "hierarchy",
+      "goldChosen": "hierarchy-tree-curved-line-rounded-rect-node",
+      "chosen": "hierarchy-tree-curved-line-rounded-rect-node",
+      "top3": [
+        "hierarchy-tree-curved-line-rounded-rect-node",
+        "hierarchy-mindmap-level-gradient-compact-card",
+        "hierarchy-structure"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 1,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "V",
+      "intent": "hierarchy",
+      "family": "hierarchy",
+      "goldFamily": "hierarchy",
+      "goldChosen": "hierarchy-tree-curved-line-compact-card",
+      "chosen": "hierarchy-tree-curved-line-compact-card",
+      "top3": [
+        "hierarchy-tree-curved-line-compact-card",
+        "hierarchy-tree-tech-style-compact-card",
+        "hierarchy-tree-curved-line-badge-card"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "W",
+      "intent": "relation",
+      "family": "relation",
+      "goldFamily": "relation",
+      "goldChosen": "relation-dagre-flow-tb-badge-card",
+      "chosen": "relation-dagre-flow-tb-badge-card",
+      "top3": [
+        "relation-dagre-flow-tb-badge-card",
+        "relation-dagre-flow-lr-badge-card",
+        "relation-dagre-flow-tb-simple-circle-node"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 5,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "X",
+      "intent": "relation",
+      "family": "relation",
+      "goldFamily": "relation",
+      "goldChosen": "relation-dagre-flow-tb-badge-card",
+      "chosen": "relation-dagre-flow-tb-badge-card",
+      "top3": [
+        "relation-dagre-flow-tb-badge-card",
+        "relation-dagre-flow-lr-badge-card",
+        "relation-dagre-flow-tb-simple-circle-node"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "Y",
+      "intent": "quadrant",
+      "family": "compare",
+      "goldFamily": "compare",
+      "goldChosen": "compare-quadrant-quarter-simple-card",
+      "chosen": "compare-quadrant-quarter-simple-card",
+      "top3": [
+        "compare-quadrant-quarter-simple-card",
+        "compare-quadrant-quarter-circular",
+        "compare-quadrant-simple-illus"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 4,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "Z",
+      "intent": "compare",
+      "family": "compare",
+      "goldFamily": "compare",
+      "goldChosen": "compare-swot",
+      "chosen": "compare-swot",
+      "top3": [
+        "compare-swot",
+        "compare-hierarchy-row-letter-card-compact-card",
+        "compare-hierarchy-row-letter-card-rounded-rect-node"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "AA",
+      "intent": "compare",
+      "family": "compare",
+      "goldFamily": "compare",
+      "goldChosen": "compare-binary-horizontal-badge-card-arrow",
+      "chosen": "compare-binary-horizontal-badge-card-arrow",
+      "top3": [
+        "compare-binary-horizontal-badge-card-arrow",
+        "compare-binary-horizontal-badge-card-vs",
+        "compare-binary-horizontal-simple-fold"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 3,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "AB",
+      "intent": "trend",
+      "family": "chart",
+      "goldFamily": "chart",
+      "goldChosen": "chart-line-plain-text",
+      "chosen": "chart-line-plain-text",
+      "top3": [
+        "chart-line-plain-text",
+        "chart-column-simple",
+        "chart-bar-plain-text"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "AC",
+      "intent": "composition",
+      "family": "chart",
+      "goldFamily": "chart",
+      "goldChosen": "chart-column-simple",
+      "chosen": "chart-column-simple",
+      "top3": [
+        "chart-column-simple",
+        "chart-bar-plain-text",
+        "chart-pie-donut-compact-card"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    },
+    {
+      "id": "AD",
+      "intent": "conversion",
+      "family": "sequence",
+      "goldFamily": "sequence",
+      "goldChosen": "sequence-stairs-front-compact-card",
+      "chosen": "sequence-stairs-front-compact-card",
+      "top3": [
+        "sequence-stairs-front-compact-card",
+        "sequence-steps-badge-card",
+        "sequence-roadmap-vertical-badge-card"
+      ],
+      "rank": 1,
+      "top1": true,
+      "top3Hit": true,
+      "familyHit": true,
+      "renderOk": true,
+      "footnoteOk": true,
+      "footnoteLines": 2,
+      "warnings": 0,
+      "iconMiss": 0,
+      "issues": []
+    }
+  ]
+}

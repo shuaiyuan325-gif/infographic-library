@@ -1,0 +1,12 @@
+layout check report  2026-12-17 17:25:42
+
+✓ case-A       page=395.04x499.92pt words=33 margins(L15 T16.1 R26.72 B11.81) foot=3/3 gap=51.83pt overlaps=0
+✓ case-C       page=481.92x426pt words=23 margins(L15 T16.1 R23.41 B11.89) foot=2/2 gap=69.64pt overlaps=0
+✓ case-E       page=863.04x364.08pt words=48 margins(L15.01 T54.18 R21.55 B12.22) foot=2/2 gap=32.3pt overlaps=0
+✓ case-F       page=228x612pt words=23 margins(L15 T16.1 R15.05 B11.87) foot=5/5 gap=49.22pt overlaps=0
+✓ case-G       page=342x421.92pt words=29 margins(L15 T16.1 R18.11 B11.81) foot=3/3 gap=70.45pt overlaps=0
+✓ case-J       page=675.12x305.04pt words=31 margins(L15 T16.1 R39.1 B12.43) foot=2/2 gap=41.82pt overlaps=0
+✓ case-O       page=810x250.08pt words=23 margins(L15.01 T16.1 R42.8 B11.98) foot=1/1 gap=44.22pt overlaps=0
+
+[negative long-title] PASS codes=text-overflow
+  [text-overflow] 文字超出画布：『推广合作中的全部合作条件与收益机制对照以及基础』bbox=(-16.6, 16.1, 397.2, 34.1) 页面=395.0x499.9pt（左越界 16.6 / 右越界 2.1）

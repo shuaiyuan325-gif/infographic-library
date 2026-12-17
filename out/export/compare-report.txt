@@ -1,0 +1,10 @@
+[A] png=1052x1336 mean_abs_diff=2.87 changed(>30)=2.16%
+[C] png=1284x1138 mean_abs_diff=1.44 changed(>30)=0.88%
+[E] png=2300x972 mean_abs_diff=0.96 changed(>30)=0.76%
+[F] png=608x1634 mean_abs_diff=2.11 changed(>30)=1.42%
+[G] png=912x1128 mean_abs_diff=2.95 changed(>30)=2.28%
+[A] pdf pages=1 size=395x500pt chars=214 maxbottom=488/500 text="两个方案的合作条件对照 / 口径互不可比，只做逐条读数，不做加减 / 方案 A 方案 B / 基础资金 基础资金 / 1200万 900万 / 收益比例 收益比例 / 8% 11% / VS / 合作"
+[C] pdf pages=1 size=482x426pt chars=135 maxbottom=414/426 text="2026 年基础资金逐季走高 / 单位：万元 / 482 / 500 / 415 / 400 368 / 320 / 300 / 200 / 100 / 0 / Q1 Q2 Q3 Q4 / 数据来源："
+[E] pdf pages=1 size=863x364pt chars=220 maxbottom=352/364 text="合作收入 / 基础资金 1860 增量收益 1150 衍生合作 460万 / 万 万 / 3 份主协议 超基础部分 联合推广与周边合作 / 首年基础 1200 续约递增 660万 销售回报 810万 "
+[F] pdf pages=1 size=228x612pt chars=157 maxbottom=600/612 text="一次联合推广的四方关系 / 箭头方向为合作 / 委托流向 / 方案方 / 合作 / 品牌方 / 委托 / 代理商 / 下产线 / 生产方 / 数据来源：联合推广项目合同与委托加工协议 / 统计时间：2"
+[G] pdf pages=1 size=342x422pt chars=188 maxbottom=410/422 text="方案评估的四象限定位 / 横轴：受众契合度（低→高）；纵轴：合作成本（低→高） / 高契合 低成本 高契合 高成本 / 优先接触 重点谈判 / 低契合 低成本 低契合 高成本 / 备选池 直接放弃 /"

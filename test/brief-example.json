@@ -1,0 +1,59 @@
+{
+  "id": "promo-review",
+  "title": "2026 年某方案联合推广项目：合作条件与线索转化复盘",
+  "text": "2026 年某方案联合推广项目整体好于预期，核心看合作条件与线索转化两端。合作条件上，方案 A 基础资金 1200 万、收益比例 8%，方案 B 基础资金 900 万、收益比例 11%。双方口径不同，只逐条读数、不做加减。线索转化上，初步接触 120 条，经意向函 48 条、条款清单 22 条，最终签约 3 条。五级线索逐级收窄，签约转化率约 2.5%。",
+  "footnote": {
+    "source": "内部项目周报与 CRM 线索记录（2026-11 版本）",
+    "period": "2026-01 至 2026-11",
+    "definition": "合作条件取自商务条款对照表；线索为各阶段累计进入数（条），阶段间不做减法"
+  },
+  "datasets": [
+    {
+      "id": "license",
+      "name": "合作条件对照",
+      "title": "两个方案的合作条件对照",
+      "desc": "口径互不可比，只逐条读数，不做加减",
+      "kind": "compare",
+      "intent": "compare",
+      "keywords": ["合作条件", "基础资金", "收益比例", "基础", "收益", "方案 A", "方案 B", "逐条读数", "不做加减"],
+      "sides": [
+        {
+          "label": "方案 A",
+          "icon": "briefcase",
+          "children": [
+            { "label": "基础资金", "value": "1200万", "icon": "coins" },
+            { "label": "收益比例", "value": "8%", "icon": "percent" },
+            { "label": "合作期", "value": "3年", "icon": "calendar" },
+            { "label": "渠道独占", "value": "全渠道", "icon": "lock" }
+          ]
+        },
+        {
+          "label": "方案 B",
+          "icon": "star",
+          "children": [
+            { "label": "基础资金", "value": "900万", "icon": "coins" },
+            { "label": "收益比例", "value": "11%", "icon": "percent" },
+            { "label": "合作期", "value": "5年", "icon": "calendar" },
+            { "label": "渠道独占", "value": "单一渠道", "icon": "lock" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "funnel",
+      "name": "线索转化",
+      "title": "联合推广线索转化：从接触到签约",
+      "desc": "2026 年各阶段累计线索数（条），阶段间不做减法",
+      "kind": "sequence",
+      "intent": "conversion",
+      "keywords": ["线索转化", "线索", "初步接触", "意向函", "条款清单", "签约", "转化率", "收窄"],
+      "items": [
+        { "label": "初步接触", "value": "120", "icon": "phone" },
+        { "label": "意向函", "value": "48", "icon": "mail" },
+        { "label": "条款清单", "value": "22", "icon": "list" },
+        { "label": "商务谈判", "value": "9", "icon": "message" },
+        { "label": "签约", "value": "3", "icon": "file-text" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "briefId": "promo-review",
+  "title": "2026 年某方案联合推广项目：合作条件与线索转化复盘",
+  "text": "2026 年某方案联合推广项目整体好于预期，核心看合作条件与线索转化两端。合作条件上，方案 A 基础资金 1200 万、收益比例 8%，方案 B 基础资金 900 万、收益比例 11%。双方口径不同，只逐条读数、不做加减。线索转化上，初步接触 120 条，经意向函 48 条、条款清单 22 条，最终签约 3 条。五级线索逐级收窄，签约转化率约 2.5%。",
+  "sentenceCount": 5,
+  "claim": {
+    "index": 0,
+    "text": "2026 年某方案联合推广项目整体好于预期，核心看合作条件与线索转化两端。"
+  },
+  "charts": [
+    {
+      "chartId": "funnel",
+      "role": "main",
+      "datasetId": "funnel",
+      "datasetIndex": 1,
+      "title": "联合推广线索转化：从接触到签约",
+      "subtitle": "2026 年各阶段累计线索数（条），阶段间不做减法",
+      "intent": "conversion",
+      "prefer": null,
+      "data": "data\n  title 联合推广线索转化：从接触到签约\n  desc 2026 年各阶段累计线索数（条），阶段间不做减法\n  sequences\n    - label 初步接触\n      value 120\n      icon phone\n    - label 意向函\n      value 48\n      icon mail\n    - label 条款清单\n      value 22\n      icon list\n    - label 商务谈判\n      value 9\n      icon message\n    - label 签约\n      value 3\n      icon file-text",
+      "shape": {
+        "n": 5,
+        "mustShowValue": true,
+        "values": [
+          "120",
+          "48",
+          "22",
+          "9",
+          "3"
+        ]
+      },
+      "expectText": [
+        "初步接触",
+        "意向函",
+        "条款清单",
+        "商务谈判",
+        "签约"
+      ],
+      "footnote": {
+        "source": "内部项目周报与 CRM 线索记录（2026-11 版本）",
+        "period": "2026-01 至 2026-11",
+        "definition": "合作条件取自商务条款对照表；线索为各阶段累计进入数（条），阶段间不做减法"
+      },
+      "footnoteSource": "brief",
+      "caveatMerged": false,
+      "relatedCaveatIndexes": [],
+      "sourceSentences": [
+        3,
+        4
+      ],
+      "templateId": "sequence-stairs-front-compact-card",
+      "family": "sequence",
+      "selection": {
+        "chosen": "sequence-stairs-front-compact-card",
+        "why": [
+          "优先级 1/4"
+        ],
+        "alternatives": [
+          {
+            "id": "sequence-steps-badge-card",
+            "structure": "sequence-steps",
+            "score": 90
+          },
+          {
+            "id": "sequence-roadmap-vertical-badge-card",
+            "structure": "sequence-roadmap-vertical",
+            "score": 80
+          }
+        ],
+        "vetoedCount": 79,
+        "poolSize": 83
+      },
+      "validation": {
+        "ok": true,
+        "issues": []
+      },
+      "warnings": [],
+      "icons": {
+        "used": [
+          "phone→phone",
+          "mail→mail",
+          "list→list",
+          "message→message-square",
+          "file-text→file-text"
+        ],
+        "misses": []
+      },
+      "footnoteStats": {
+        "lines": 2,
+        "added": 75.35
+      },
+      "files": {
+        "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.svg",
+        "html": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.html"
+      },
+      "pptx": {
+        "slide": {
+          "width": 7.329,
+          "height": 7.5,
+          "unit": "in"
+        },
+        "textCount": 19,
+        "lines": 19,
+        "warnings": []
+      },
+      "exported": {
+        "svgText": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.text.svg",
+        "png": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.png",
+        "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.pdf",
+        "pptx": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.pptx"
+      },
+      "pdfTextFix": {
+        "changed": true,
+        "maps": 4,
+        "fixes": [
+          {
+            "from": "2F34",
+            "to": "5E7F"
+          },
+          {
+            "from": "2F0A",
+            "to": "5165"
+          },
+          {
+            "from": "2F6C",
+            "to": "76EE"
+          },
+          {
+            "from": "2F83",
+            "to": "81EA"
+          },
+          {
+            "from": "2F84",
+            "to": "81F3"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "chartId": "license",
+      "role": "support",
+      "datasetId": "license",
+      "datasetIndex": 0,
+      "title": "两个方案的合作条件对照",
+      "subtitle": "口径互不可比，只逐条读数，不做加减",
+      "intent": "compare",
+      "prefer": null,
+      "data": "data\n  title 两个方案的合作条件对照\n  desc 口径互不可比，只逐条读数，不做加减\n  compares\n    - label 方案 A\n      icon briefcase\n      children\n        - label 基础资金\n          value 1200万\n          icon coins\n        - label 收益比例\n          value 8%\n          icon percent\n        - label 合作期\n          value 3年\n          icon calendar\n        - label 渠道独占\n          value 全渠道\n          icon lock\n    - label 方案 B\n      icon star\n      children\n        - label 基础资金\n          value 900万\n          icon coins\n        - label 收益比例\n          value 11%\n          icon percent\n        - label 合作期\n          value 5年\n          icon calendar\n        - label 渠道独占\n          value 单一渠道\n          icon lock",
+      "shape": {
+        "n": 2,
+        "mustShowValue": true,
+        "values": [
+          "1200万",
+          "8%",
+          "3年",
+          "全渠道",
+          "900万",
+          "11%",
+          "5年",
+          "单一渠道"
+        ],
+        "twoSides": true
+      },
+      "expectText": [
+        "方案 A",
+        "方案 B",
+        "基础资金",
+        "收益比例",
+        "合作期",
+        "渠道独占"
+      ],
+      "footnote": {
+        "source": "内部项目周报与 CRM 线索记录（2026-11 版本）",
+        "period": "2026-01 至 2026-11",
+        "definition": "合作条件取自商务条款对照表；线索为各阶段累计进入数（条），阶段间不做减法",
+        "note": "双方口径不同，只逐条读数、不做加减"
+      },
+      "footnoteSource": "brief",
+      "caveatMerged": true,
+      "relatedCaveatIndexes": [
+        2
+      ],
+      "sourceSentences": [
+        1
+      ],
+      "templateId": "compare-binary-horizontal-badge-card-arrow",
+      "family": "compare",
+      "selection": {
+        "chosen": "compare-binary-horizontal-badge-card-arrow",
+        "why": [
+          "优先级 1/3"
+        ],
+        "alternatives": [
+          {
+            "id": "compare-binary-horizontal-badge-card-vs",
+            "structure": "compare-binary-horizontal",
+            "score": 90
+          },
+          {
+            "id": "compare-binary-horizontal-compact-card-arrow",
+            "structure": "compare-binary-horizontal",
+            "score": 80
+          }
+        ],
+        "vetoedCount": 13,
+        "poolSize": 20
+      },
+      "validation": {
+        "ok": true,
+        "issues": []
+      },
+      "warnings": [],
+      "icons": {
+        "used": [
+          "coins→coins",
+          "percent→percent",
+          "calendar→calendar",
+          "lock→lock"
+        ],
+        "misses": []
+      },
+      "footnoteStats": {
+        "lines": 3,
+        "added": 92.03
+      },
+      "files": {
+        "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.svg",
+        "html": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.html"
+      },
+      "pptx": {
+        "slide": {
+          "width": 5.914,
+          "height": 7.5,
+          "unit": "in"
+        },
+        "textCount": 24,
+        "lines": 24,
+        "warnings": []
+      },
+      "exported": {
+        "svgText": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.text.svg",
+        "png": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.png",
+        "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.pdf",
+        "pptx": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.pptx"
+      },
+      "pdfTextFix": {
+        "changed": true,
+        "maps": 10,
+        "fixes": [
+          {
+            "from": "2F45",
+            "to": "65B9"
+          },
+          {
+            "from": "2F1D",
+            "to": "53E3"
+          },
+          {
+            "from": "2F50",
+            "to": "6BD4"
+          },
+          {
+            "from": "2FA6",
+            "to": "91D1"
+          },
+          {
+            "from": "2F00",
+            "to": "4E00"
+          },
+          {
+            "from": "2F0A",
+            "to": "5165"
+          },
+          {
+            "from": "2F6C",
+            "to": "76EE"
+          },
+          {
+            "from": "2F83",
+            "to": "81EA"
+          },
+          {
+            "from": "2F84",
+            "to": "81F3"
+          }
+        ],
+        "skipped": []
+      }
+    }
+  ],
+  "correspondence": [
+    {
+      "index": 0,
+      "text": "2026 年某方案联合推广项目整体好于预期，核心看合作条件与线索转化两端。",
+      "role": "claim",
+      "chartId": "funnel",
+      "chartIds": [
+        "funnel"
+      ],
+      "chartTitle": "联合推广线索转化：从接触到签约",
+      "element": "主图结论 · 标题「联合推广线索转化：从接触到签约」",
+      "note": "结论句落到主图标题"
+    },
+    {
+      "index": 1,
+      "text": "合作条件上，方案 A 基础资金 1200 万、收益比例 8%，方案 B 基础资金 900 万、收益比例 11%。",
+      "role": "evidence",
+      "chartId": "license",
+      "chartIds": [
+        "license"
+      ],
+      "chartTitle": "两个方案的合作条件对照",
+      "element": "「基础资金」= 1200万、「收益比例」= 8%、「基础资金」= 900万、「收益比例」= 11%、「方案 A」、「方案 B」",
+      "note": ""
+    },
+    {
+      "index": 2,
+      "text": "双方口径不同，只逐条读数、不做加减。",
+      "role": "caveat",
+      "chartId": "license",
+      "chartIds": [
+        "license"
+      ],
+      "chartTitle": "两个方案的合作条件对照",
+      "element": "口径脚注 · 备注（已并入 「license」 的 note）",
+      "note": "自动并入脚注 note"
+    },
+    {
+      "index": 3,
+      "text": "线索转化上，初步接触 120 条，经意向函 48 条、条款清单 22 条，最终签约 3 条。",
+      "role": "evidence",
+      "chartId": "funnel",
+      "chartIds": [
+        "funnel"
+      ],
+      "chartTitle": "联合推广线索转化：从接触到签约",
+      "element": "「初步接触」= 120、「意向函」= 48、「条款清单」= 22、「签约」= 3",
+      "note": ""
+    },
+    {
+      "index": 4,
+      "text": "五级线索逐级收窄，签约转化率约 2.5%。",
+      "role": "evidence",
+      "chartId": "funnel",
+      "chartIds": [
+        "funnel"
+      ],
+      "chartTitle": "联合推广线索转化：从接触到签约",
+      "element": "「签约」",
+      "note": ""
+    }
+  ],
+  "caveats": [
+    {
+      "index": 2,
+      "text": "双方口径不同，只逐条读数、不做加减。",
+      "matchedDatasetId": "license",
+      "matchedChartId": "license",
+      "mergedInto": [
+        "license"
+      ]
+    }
+  ],
+  "dropped": [],
+  "warnings": [],
+  "meta": {
+    "maxCharts": 3,
+    "datasetCount": 2,
+    "chartCount": 2,
+    "layout": "1 主图 + 1 辅图"
+  },
+  "style": {
+    "name": "报告 · 深蓝砖红（默认）",
+    "paletteId": "report-navy-brick",
+    "source": "preset",
+    "fontFamily": ""
+  },
+  "outputs": {
+    "dir": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review",
+    "page": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\index.html",
+    "table": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\correspondence.md",
+    "plan": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\plan.json",
+    "charts": [
+      {
+        "chartId": "funnel",
+        "role": "main",
+        "title": "联合推广线索转化：从接触到签约",
+        "templateId": "sequence-stairs-front-compact-card",
+        "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.svg",
+        "html": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.html",
+        "exported": {
+          "svgText": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.text.svg",
+          "png": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.png",
+          "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.pdf",
+          "pptx": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.pptx"
+        }
+      },
+      {
+        "chartId": "license",
+        "role": "support",
+        "title": "两个方案的合作条件对照",
+        "templateId": "compare-binary-horizontal-badge-card-arrow",
+        "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.svg",
+        "html": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.html",
+        "exported": {
+          "svgText": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.text.svg",
+          "png": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.png",
+          "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.pdf",
+          "pptx": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.pptx"
+        }
+      }
+    ]
+  }
+}

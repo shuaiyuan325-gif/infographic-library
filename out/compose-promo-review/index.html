@@ -1,0 +1,149 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>多图编排 · 2026 年某方案联合推广项目：合作条件与线索转化复盘</title>
+<style>
+  :root{--ink:#1F3A5F;--accent:#C8553D;--soft:#E8B84B;--line:#E3E7EC;--muted:#6B7683;--bg:#F6F7F9}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:#1c2530;font:14px/1.65 "Microsoft YaHei","PingFang SC",sans-serif;padding:34px 36px 64px}
+  .wrap{max-width:1120px;margin:0 auto}
+  .hero{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-bottom:18px;border-top:4px solid var(--ink)}
+  .kicker{font-size:12px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+  h1{font-size:25px;line-height:1.35;margin:6px 0 10px;color:var(--ink)}
+  .claim{font-size:15.5px;line-height:1.75;margin:0 0 14px;padding-left:12px;border-left:3px solid var(--accent)}
+  .stats{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:12.5px;color:var(--muted)}
+  .stats b{color:var(--ink);font-size:17px;margin-right:4px}
+  h2{font-size:18px;margin:0;color:var(--ink)}
+  .chart{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px 14px;margin-bottom:18px}
+  .chart.support{border-left:4px solid var(--accent)}
+  .chart.main{border-left:4px solid var(--ink)}
+  .chart header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:9px}
+  .chart h2{flex:1;min-width:220px}
+  .role{font-size:12px;color:#fff;padding:1px 10px;border-radius:99px;font-weight:600;white-space:nowrap}
+  .role.main{background:var(--ink)} .role.support{background:var(--accent)}
+  .role.mini{font-size:11px;padding:0 7px;margin-right:4px}
+  .chip{font-size:12px;color:var(--muted);background:#F3F5F8;border:1px solid var(--line);border-radius:99px;padding:1px 9px}
+  .verdict{font-size:12px;font-weight:700}.verdict.ok{color:#1F6B3B}.verdict.fail{color:#B3261E}
+  .sub{margin:0 0 8px;font-size:12.5px;color:var(--muted)}
+  .stage{border:1px solid var(--line);border-radius:10px;background:#fff;padding:10px 14px;display:flex;justify-content:center}
+  .stage img{width:100%;height:auto;max-height:660px;object-fit:contain;display:block}
+  .meta{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:12px;color:var(--muted);margin-top:9px}
+  code{font:12px Consolas,monospace;color:#8a5a2b;background:#FBF6EC;padding:1px 5px;border-radius:4px}
+  .err{color:#B3261E;white-space:pre-wrap;font-size:12.5px;margin:6px 0}
+  .warn{color:#8A5A00;background:#FDF6E3;border:1px solid #F0DDA8;border-radius:6px;padding:6px 10px;font-size:12px;white-space:pre-wrap;margin:6px 0}
+  .links{display:flex;gap:8px 14px;flex-wrap:wrap;font-size:12.5px;margin-top:8px}
+  .links a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--ink)}
+  .block,.table-sec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:18px}
+  .table-sec h2{margin-bottom:4px}
+  .hint{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th{text-align:left;font-weight:600;color:var(--muted);font-size:12px;border-bottom:1px solid var(--line);padding:6px 8px;background:#FAFBFC}
+  td{border-bottom:1px solid #EEF1F4;padding:8px;vertical-align:top}
+  td.num{width:34px;color:var(--muted);font-family:Consolas,monospace}
+  td.sent{width:40%;line-height:1.7}
+  .role-tag{font-size:11.5px;padding:1px 8px;border-radius:99px;white-space:nowrap}
+  .r-claim .role-tag,.role-tag.r-claim{background:var(--ink);color:#fff}
+  .r-ev .role-tag,.role-tag.r-ev{background:#E8F2F0;color:#0F6E62}
+  .r-cav .role-tag,.role-tag.r-cav{background:#FDF6E3;color:#8A5A00}
+  .r-bg .role-tag,.role-tag.r-bg{background:#EEF1F4;color:#55606c}
+  .note{font-size:11.5px;color:var(--muted);margin-top:2px}
+  .plain{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.8}
+  .merged{display:inline-block;margin-left:8px;font-size:11.5px;color:#1F6B3B;background:#E8F2F0;border-radius:4px;padding:0 6px}
+  .merged.warnin{color:#8A5A00;background:#FDF6E3}
+  footer{font-size:11.5px;color:var(--muted);text-align:center;margin-top:22px}
+  @media print{body{background:#fff;padding:0}.chart,.hero,.block,.table-sec{break-inside:avoid;border-color:#ccc}.links{display:none}}
+</style></head><body><div class="wrap">
+  <header class="hero">
+    <div class="kicker">多图编排 · promo-review</div>
+    <h1>2026 年某方案联合推广项目：合作条件与线索转化复盘</h1>
+    <p class="claim">2026 年某方案联合推广项目整体好于预期，核心看合作条件与线索转化两端。</p>
+    <div class="stats">
+      <span><b>5</b>讲稿句数</span>
+      <span><b>2</b>张图（主图 1 + 辅图 1）</span>
+      <span><b>5</b>句已落到图上</span>
+      <span><b>1</b>条口径提示</span>
+      <span>配色 报告 · 深蓝砖红（默认）</span>
+    </div>
+  </header>
+  <article class="chart main">
+    <header>
+      <span class="role main">主图</span>
+      <h2>联合推广线索转化：从接触到签约</h2>
+      <span class="chip">意图 <code>conversion</code></span>
+      <span class="chip">模板 <code>sequence-stairs-front-compact-card</code></span>
+      <span class="verdict ok">校验通过</span>
+    </header>
+    <p class="sub">2026 年各阶段累计线索数（条），阶段间不做减法</p>
+    <div class="stage"><img src="./case-funnel.svg" alt="联合推广线索转化：从接触到签约"></div>
+    <div class="meta">
+      <span>选型：<code>sequence-stairs-front-compact-card</code>（sequence） · 优先级 1/4</span>
+      <span>备选：<code>sequence-steps-badge-card</code> <code>sequence-roadmap-vertical-badge-card</code></span>
+      <span>脚注：+2 行 / +75.35px</span>
+      <span>图标：5 个</span>
+      <span>讲稿来源：第 4、5 句</span>
+    </div>
+    
+    <div class="links"><a href="./case-funnel.svg">SVG</a><a href="./case-funnel.html">HTML 预览</a><a href="./case-funnel.text.svg">text.svg</a><a href="./case-funnel.png">PNG</a><a href="./case-funnel.pdf">PDF</a><a href="./case-funnel.pptx">PPTX（可改字）</a></div>
+  </article>
+<article class="chart support">
+    <header>
+      <span class="role support">辅图</span>
+      <h2>两个方案的合作条件对照</h2>
+      <span class="chip">意图 <code>compare</code></span>
+      <span class="chip">模板 <code>compare-binary-horizontal-badge-card-arrow</code></span>
+      <span class="verdict ok">校验通过</span>
+    </header>
+    <p class="sub">口径互不可比，只逐条读数，不做加减</p>
+    <div class="stage"><img src="./case-license.svg" alt="两个方案的合作条件对照"></div>
+    <div class="meta">
+      <span>选型：<code>compare-binary-horizontal-badge-card-arrow</code>（compare） · 优先级 1/3</span>
+      <span>备选：<code>compare-binary-horizontal-badge-card-vs</code> <code>compare-binary-horizontal-compact-card-arrow</code></span>
+      <span>脚注：+3 行 / +92.03px</span>
+      <span>图标：4 个</span>
+      <span>讲稿来源：第 2 句</span>
+    </div>
+    
+    <div class="links"><a href="./case-license.svg">SVG</a><a href="./case-license.html">HTML 预览</a><a href="./case-license.text.svg">text.svg</a><a href="./case-license.png">PNG</a><a href="./case-license.pdf">PDF</a><a href="./case-license.pptx">PPTX（可改字）</a></div>
+  </article>
+  <section class="table-sec">
+    <h2>讲稿—图元素对应表</h2>
+    <p class="hint">每一句讲稿 → 角色（结论 / 证据 / 口径 / 背景）→ 对应哪张图 → 图上哪个元素；结论句对应主图标题，口径句对应脚注 note。</p>
+    <table>
+      <thead><tr><th>#</th><th>讲稿原句</th><th>角色</th><th>对应图</th><th>图上元素</th></tr></thead>
+      <tbody><tr class="r-claim">
+      <td class="num">1</td>
+      <td class="sent">2026 年某方案联合推广项目整体好于预期，核心看合作条件与线索转化两端。</td>
+      <td><span class="role-tag r-claim">结论</span></td>
+      <td><span class="role mini main">主图</span><code>funnel</code> 联合推广线索转化：从接触到签约</td>
+      <td>主图结论 · 标题「联合推广线索转化：从接触到签约」<div class="note">结论句落到主图标题</div></td>
+    </tr>
+<tr class="r-ev">
+      <td class="num">2</td>
+      <td class="sent">合作条件上，方案 A 基础资金 1200 万、收益比例 8%，方案 B 基础资金 900 万、收益比例 11%。</td>
+      <td><span class="role-tag r-ev">证据</span></td>
+      <td><span class="role mini support">辅图</span><code>license</code> 两个方案的合作条件对照</td>
+      <td>「基础资金」= 1200万、「收益比例」= 8%、「基础资金」= 900万、「收益比例」= 11%、「方案 A」、「方案 B」</td>
+    </tr>
+<tr class="r-cav">
+      <td class="num">3</td>
+      <td class="sent">双方口径不同，只逐条读数、不做加减。</td>
+      <td><span class="role-tag r-cav">口径</span></td>
+      <td><span class="role mini support">辅图</span><code>license</code> 两个方案的合作条件对照</td>
+      <td>口径脚注 · 备注（已并入 「license」 的 note）<div class="note">自动并入脚注 note</div></td>
+    </tr>
+<tr class="r-ev">
+      <td class="num">4</td>
+      <td class="sent">线索转化上，初步接触 120 条，经意向函 48 条、条款清单 22 条，最终签约 3 条。</td>
+      <td><span class="role-tag r-ev">证据</span></td>
+      <td><span class="role mini main">主图</span><code>funnel</code> 联合推广线索转化：从接触到签约</td>
+      <td>「初步接触」= 120、「意向函」= 48、「条款清单」= 22、「签约」= 3</td>
+    </tr>
+<tr class="r-ev">
+      <td class="num">5</td>
+      <td class="sent">五级线索逐级收窄，签约转化率约 2.5%。</td>
+      <td><span class="role-tag r-ev">证据</span></td>
+      <td><span class="role mini main">主图</span><code>funnel</code> 联合推广线索转化：从接触到签约</td>
+      <td>「签约」</td>
+    </tr></tbody>
+    </table>
+  </section>
+  <section class="block"><h2>口径提示（caveat）</h2><ul class="plain"><li><b>第 3 句</b>：双方口径不同，只逐条读数、不做加减。<span class="merged">已并入 <code>license</code> 的脚注 note</span></li></ul></section>
+  <footer>由 scripts/compose.mjs 生成 · 计划 plan.json / 对应表 correspondence.md · 同一份 style.json 驱动全部图（字体与配色一致）</footer>
+</div></body></html>

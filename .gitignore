@@ -1,0 +1,16 @@
+node_modules/
+lib/font-metrics/*.json
+!lib/font-metrics/README.txt
+out/*.png
+out/export/*.png
+out/export/*.pdf
+out/export/*.pptx
+out/compose-promo-review/*.png
+out/compose-promo-review/*.pdf
+out/compose-promo-review/*.pptx
+out/layout-check/*.pdf
+out/layout-check/case-*.*
+out/_*
+out/font-check/
+logs/*.jsonl
+.DS_Store
