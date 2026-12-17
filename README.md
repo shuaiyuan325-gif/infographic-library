@@ -47,19 +47,28 @@ node scripts/export.mjs out/case-A.svg --out out/export   # → .text.svg + .png
 
 ### 模板库：7 个家族 / 276 个模板
 
-| 家族 | 数量 | 内置结构（数量） | 适合表达 |
-|---|---|---|---|
-| [层级 / 树](out/catalog.html?family=hierarchy) | 112 | 树图 ×100、思维导图 ×10、组织结构 ×2 | 分类、从属、拆解、知识结构 |
-| [顺序 / 流程](out/catalog.html?family=sequence) | 83 | 交互 ×36、路线图 ×7、之字 ×6、时间线 ×5、蛇形 ×5、步骤 ×3 等 19 种 | 时间线、阶段、漏斗、步骤、路线图 |
-| [并列要点](out/catalog.html?family=list) | 29 | 网格 ×9、行 ×5、金字塔 ×3、分栏 ×3、扇区 ×3、瀑布 ×2 | 并列特征、清单、优劣势、要素罗列 |
-| [对比](out/catalog.html?family=compare) | 20 | 双项对比 ×12、层级对比 ×3、四象限 ×3 | 两方案对照、SWOT、优劣并列 |
-| [关系 / 网络](out/catalog.html?family=relation) | 18 | DAG 流程 ×14、环形 ×2、网络 ×2 | 依赖、流向、网络关系 |
-| [统计图](out/catalog.html?family=chart) | 11 | 饼图 ×6、词云 ×2、柱 / 条 / 折线各 ×1 | 占比、词频、简单趋势 |
-| [四象限](out/catalog.html?family=quadrant) | 3 | 象限图 ×3 | 优先级、定位、二维分类 |
+每个家族一张真实渲染样例（中性示例数据）：
 
-> 模板 id 形如 `sequence-funnel-...` / `hierarchy-tree-...`；选型由 `lib/select.mjs` 按意图与数据形态自动完成，无需手记 id。完整清单与中文关键词见 [模板检索页](out/catalog.html)。
+<table>
+<tr>
+<td align="center" width="33%"><b>层级 / 树 · 112</b><br><img src="out/gallery/hierarchy/case-E.png" alt="层级树示例"><br><sub>树图 ×100、思维导图 ×10、组织结构 ×2 · 分类/从属/拆解</sub></td>
+<td align="center" width="33%"><b>顺序 / 流程 · 83</b><br><img src="out/gallery/sequence/case-S.png" alt="时间线示例"><br><sub>19 种结构：交互 ×36、路线图 ×7、之字 ×6、时间线 ×5 等 · 阶段/漏斗/步骤</sub></td>
+<td align="center" width="33%"><b>并列要点 · 29</b><br><img src="out/gallery/list/case-H.png" alt="网格列表示例"><br><sub>网格 ×9、行 ×5、金字塔 ×3、分栏 ×3 · 清单/优劣势/要素</sub></td>
+</tr>
+<tr>
+<td align="center"><b>对比 · 20</b><br><img src="out/gallery/compare/case-A.png" alt="两方案对比示例"><br><sub>双项对比 ×12、层级对比 ×3、四象限 ×3 · 两方案/SWOT</sub></td>
+<td align="center"><b>关系 / 网络 · 18</b><br><img src="out/gallery/relation/case-F.png" alt="DAG 流程示例"><br><sub>DAG 流程 ×14、环形 ×2、网络 ×2 · 依赖/流向/网络</sub></td>
+<td align="center"><b>统计图 · 11</b><br><img src="out/gallery/chart/case-D.png" alt="柱状图示例"><br><sub>饼图 ×6、词云 ×2、柱/条/折线各 ×1 · 占比/词频/趋势</sub></td>
+</tr>
+<tr>
+<td align="center"><b>四象限 · 3</b><br><img src="out/gallery/quadrant/case-G.png" alt="四象限示例"><br><sub>象限图 ×3 · 优先级/定位/二维分类</sub></td>
+<td colspan="2" align="left" valign="middle">模板 id 形如 <code>sequence-funnel-…</code> / <code>hierarchy-tree-…</code>；选型由 <code>lib/select.mjs</code> 按意图与数据形态自动完成，无需手记 id。每族 276 个模板的完整清单与中文关键词见 <a href="out/catalog.html">模板检索页</a>（本地打开可交互筛选）。</td>
+</tr>
+</table>
 
 ### 配色库：13 套（含对比度读数）
+
+![13 套配色色卡](out/gallery/palettes.png)
 
 | 配色 | 主色 / 底色 | 色数 | 适合 |
 |---|---|---|---|

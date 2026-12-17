@@ -2,6 +2,9 @@ node_modules/
 lib/font-metrics/*.json
 !lib/font-metrics/README.txt
 out/*.png
+!out/gallery/
+!out/gallery/**/*.png
+!out/gallery/*.png
 out/export/*.png
 out/export/*.pdf
 out/export/*.pptx
