@@ -27,11 +27,62 @@ node scripts/export.mjs out/case-A.svg --out out/export   # → .text.svg + .png
 
 ## 示例输出
 
-![方案对照示例](out/case-A.svg)
+![方案对照示例（两方案合作条件对照 + 口径脚注）](out/case-A.svg)
 
-- [用例 A 预览](out/case-A.html) · [多图编排示例](out/compose-promo-review/index.html)
-- [模板检索页](out/catalog.html) · [配色库样张](out/palettes.html)
-- [30 条回归报告](out/cases.html) · [黄金评测集跑分](out/score.txt) · [布局体检报告](out/layout-check/report.txt)
+<details>
+<summary>点开查看 SVG 源码渲染的脚注与配色细节</summary>
+
+上图脚注示例：`数据来源：内部商务条款对比表（2026-11 版本）｜统计时间：2026-11-01 至 2026-12-15。指标定义：基础资金为首年最低保证金额、金额含税；两方案口径不同，只逐条读数、不做加减｜备注：收益比例按净销售额计`
+
+</details>
+
+### 单图产出
+
+| 产物 | 看什么 |
+|---|---|
+| [用例 A · 方案对照](out/case-A.html) | 两方案对比 + 顶部双方名称胶囊 + 口径脚注 |
+| [用例 G · 流程时序](out/case-G.html) | 顺序流程类结构 + 长脚注换行 |
+| [多图编排示例](out/compose-promo-review/index.html) | 一段汇报稿 → 1 主图 + 2 辅图 + [讲稿对应表](out/compose-promo-review/correspondence.md) |
+| [模板检索页](out/catalog.html) | 276 个模板全量列表，中文关键词 / 家族 / 数值 / 方向筛选 |
+
+### 模板库：7 个家族 / 276 个模板
+
+| 家族 | 数量 | 内置结构（数量） | 适合表达 |
+|---|---|---|---|
+| [层级 / 树](out/catalog.html?family=hierarchy) | 112 | 树图 ×100、思维导图 ×10、组织结构 ×2 | 分类、从属、拆解、知识结构 |
+| [顺序 / 流程](out/catalog.html?family=sequence) | 83 | 交互 ×36、路线图 ×7、之字 ×6、时间线 ×5、蛇形 ×5、步骤 ×3 等 19 种 | 时间线、阶段、漏斗、步骤、路线图 |
+| [并列要点](out/catalog.html?family=list) | 29 | 网格 ×9、行 ×5、金字塔 ×3、分栏 ×3、扇区 ×3、瀑布 ×2 | 并列特征、清单、优劣势、要素罗列 |
+| [对比](out/catalog.html?family=compare) | 20 | 双项对比 ×12、层级对比 ×3、四象限 ×3 | 两方案对照、SWOT、优劣并列 |
+| [关系 / 网络](out/catalog.html?family=relation) | 18 | DAG 流程 ×14、环形 ×2、网络 ×2 | 依赖、流向、网络关系 |
+| [统计图](out/catalog.html?family=chart) | 11 | 饼图 ×6、词云 ×2、柱 / 条 / 折线各 ×1 | 占比、词频、简单趋势 |
+| [四象限](out/catalog.html?family=quadrant) | 3 | 象限图 ×3 | 优先级、定位、二维分类 |
+
+> 模板 id 形如 `sequence-funnel-...` / `hierarchy-tree-...`；选型由 `lib/select.mjs` 按意图与数据形态自动完成，无需手记 id。完整清单与中文关键词见 [模板检索页](out/catalog.html)。
+
+### 配色库：13 套（含对比度读数）
+
+| 配色 | 主色 / 底色 | 色数 | 适合 |
+|---|---|---|---|
+| [报告 · 深蓝砖红（默认）](out/palettes.html) | `#1F3A5F` / `#FFFFFF` | 4 | 商务汇报默认，稳重 |
+| [报告 · 墨青琥珀](out/palettes.html) | `#16242C` / `#FFFFFF` | 5 | 现代、数据色分明 |
+| [报告 · 莫兰迪灰调](out/palettes.html) | `#5C6B73` / `#FFFFFF` | 5 | 对内、审美向 |
+| [Okabe–Ito 色盲友好](out/palettes.html) | `#0072B2` / `#FFFFFF` | 8 | 学术 / 无障碍默认 |
+| [IBM 色盲安全](out/palettes.html) | `#785EF0` / `#FFFFFF` | 5 | 类别少、投影可辨 |
+| [Tableau 10](out/palettes.html) | `#4E79A7` / `#FFFFFF` | 10 | 通用耐看 |
+| [AntV 品牌色](out/palettes.html) | `#1783FF` / `#FFFFFF` | 11 | 引擎默认；主色偏浅（3.67:1），正文请换深色 |
+| [2022 长春花蓝](out/palettes.html) | `#6667AB` / `#FFFFFF` | 5 | 趋势 / 结构类 |
+| [2023 非凡洋红](out/palettes.html) | `#BB2649` / `#FFFFFF` | 5 | 结论页 / 重点页 |
+| [2024 柔和桃](out/palettes.html) | `#B4532F` / `#FFFFFF` | 5 | 温暖、亲和 |
+| [2025 摩卡慕斯](out/palettes.html) | `#6B4A3A` / `#FFFFFF` | 5 | 品牌 / 对外提案 |
+| [2026 云上舞白](out/palettes.html) | `#2B2A26` / `#F0EEE9` | 5 | 近白底 + 墨黑字 |
+| [2026 变革青](out/palettes.html) | `#2F6364` / `#FFFFFF` | 5 | 青绿主调，替代深蓝 |
+
+> 每套配色在 [palettes.html](out/palettes.html) 都有真实样张 + 主色/脚注/数据色的对比度读数；12/13 达标，AntV 品牌色主色偏浅已标红。切换：`node scripts/palette.mjs use <id>`；自定义色用 `node scripts/palette.mjs custom`。
+
+### 验收报告
+
+- [30 条回归报告](out/cases.html) · [黄金评测集跑分](out/score.txt)（Top1 30/30、Top3 30/30、渲染 30/30、脚注 30/30）
+- [布局体检报告](out/layout-check/report.txt)（7 用例 + 长标题负向）
 
 ## 安装
 
