@@ -92,49 +92,6 @@
       "files": {
         "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.svg",
         "html": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.html"
-      },
-      "pptx": {
-        "slide": {
-          "width": 7.329,
-          "height": 7.5,
-          "unit": "in"
-        },
-        "textCount": 19,
-        "lines": 19,
-        "warnings": []
-      },
-      "exported": {
-        "svgText": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.text.svg",
-        "png": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.png",
-        "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.pdf",
-        "pptx": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.pptx"
-      },
-      "pdfTextFix": {
-        "changed": true,
-        "maps": 4,
-        "fixes": [
-          {
-            "from": "2F34",
-            "to": "5E7F"
-          },
-          {
-            "from": "2F0A",
-            "to": "5165"
-          },
-          {
-            "from": "2F6C",
-            "to": "76EE"
-          },
-          {
-            "from": "2F83",
-            "to": "81EA"
-          },
-          {
-            "from": "2F84",
-            "to": "81F3"
-          }
-        ],
-        "skipped": []
       }
     },
     {
@@ -227,65 +184,6 @@
       "files": {
         "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.svg",
         "html": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.html"
-      },
-      "pptx": {
-        "slide": {
-          "width": 5.914,
-          "height": 7.5,
-          "unit": "in"
-        },
-        "textCount": 24,
-        "lines": 24,
-        "warnings": []
-      },
-      "exported": {
-        "svgText": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.text.svg",
-        "png": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.png",
-        "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.pdf",
-        "pptx": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.pptx"
-      },
-      "pdfTextFix": {
-        "changed": true,
-        "maps": 10,
-        "fixes": [
-          {
-            "from": "2F45",
-            "to": "65B9"
-          },
-          {
-            "from": "2F1D",
-            "to": "53E3"
-          },
-          {
-            "from": "2F50",
-            "to": "6BD4"
-          },
-          {
-            "from": "2FA6",
-            "to": "91D1"
-          },
-          {
-            "from": "2F00",
-            "to": "4E00"
-          },
-          {
-            "from": "2F0A",
-            "to": "5165"
-          },
-          {
-            "from": "2F6C",
-            "to": "76EE"
-          },
-          {
-            "from": "2F83",
-            "to": "81EA"
-          },
-          {
-            "from": "2F84",
-            "to": "81F3"
-          }
-        ],
-        "skipped": []
       }
     }
   ],
@@ -389,12 +287,7 @@
         "templateId": "sequence-stairs-front-compact-card",
         "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.svg",
         "html": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.html",
-        "exported": {
-          "svgText": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.text.svg",
-          "png": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.png",
-          "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.pdf",
-          "pptx": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-funnel.pptx"
-        }
+        "exported": null
       },
       {
         "chartId": "license",
@@ -403,12 +296,7 @@
         "templateId": "compare-binary-horizontal-badge-card-arrow",
         "svg": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.svg",
         "html": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.html",
-        "exported": {
-          "svgText": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.text.svg",
-          "png": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.png",
-          "pdf": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.pdf",
-          "pptx": "E:\\信息图库\\workbuddy制作\\infographic-library\\out\\compose-promo-review\\case-license.pptx"
-        }
+        "exported": null
       }
     ]
   }

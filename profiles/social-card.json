@@ -1,0 +1,12 @@
+{
+  "name": "公众号与社媒配图",
+  "description": "墨青琥珀配色 + 自适应画布尺寸，适合长图与文章插图",
+  "paletteId": "report-ink-teal",
+  "requireFootnote": false,
+  "export": {
+    "scale": 2
+  },
+  "pptx": {
+    "layout": "auto"
+  }
+}

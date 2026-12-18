@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { unzipSync, strFromU8 } from 'fflate';
 import { makeCase } from '../scripts/make.mjs';
 import { loadStyle } from '../lib/render.mjs';
-import { exportPptx, parseTransform, pptxColor, slideSizeFor } from '../lib/pptx.mjs';
+import { exportPptx, collectSvgTexts, parseTransform, pptxColor, slideSizeFor } from '../lib/pptx.mjs';
 import { validateOutput } from '../lib/validate.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -40,6 +40,9 @@ const ssWide = slideSizeFor('0 0 1200 600');
 ok(Math.abs(ssWide.width - 13.333) < 1e-6 && Math.abs(ssWide.height - 6.6665) < 1e-3, '横版 2:1 → 13.333 × 6.667 in', JSON.stringify(ssWide));
 const ssTall = slideSizeFor('-20 -20 526 667.03');
 ok(Math.abs(ssTall.height - 7.5) < 1e-6 && ssTall.width < 7.5, '竖版 → 高 7.5 in、宽按比例', JSON.stringify(ssTall));
+// #11: <text> 自身 transform 也必须累加
+const selfTf = collectSvgTexts('<svg viewBox="0 0 200 200"><g transform="translate(10, 20)"><text x="5" y="10" transform="translate(30, 80)">自变换</text></g></svg>');
+ok(selfTf.items.length === 1 && Math.abs(selfTf.items[0].x - 45) < 1e-6 && Math.abs(selfTf.items[0].y - 110) < 1e-6, '<text> 自身 transform 叠加祖先矩阵（x=45, y=110）', JSON.stringify(selfTf.items[0]));
 
 // 负向：NaN SVG 被校验拦住
 const nanIssue = validateOutput({
@@ -113,6 +116,25 @@ for (const id of ['A', 'E', 'J', 'O']) {
   // 文本位置合理性：都在页面内（允许少量溢出，中心必须在页内）
   const outside = pr.boxes.filter((b) => !(b.x + b.w / 2 > 0 && b.x + b.w / 2 < pr.slide.width && b.y + b.h / 2 > 0 && b.y + b.h / 2 < pr.slide.height));
   ok(outside.length === 0, '所有文本框中心都落在幻灯片内', outside.map((b) => b.text[0]).join(','));
+
+  // 独立于实现的 OOXML 坐标检查：直接读 slide1.xml 的 <p:sp> 内 <a:off x/y>（EMU），防全员堆顶回归（#1）
+  const spCoords = [...slideXml.matchAll(/<p:sp>[\s\S]*?<a:off x="(-?\d+)" y="(-?\d+)"\/>[\s\S]*?<p:txBody>([\s\S]*?)<\/p:txBody>[\s\S]*?<\/p:sp>/g)].map((m) => ({
+    xIn: Number(m[1]) / 914400,
+    yIn: Number(m[2]) / 914400,
+    text: [...m[3].matchAll(/<a:t>([\s\S]*?)<\/a:t>/g)].map((t) => t[1]).join(''),
+  }));
+  const bodyCoords = spCoords.filter((s) => !/数据来源|统计时间|指标定义|备注/.test(s.text));
+  const minY = Math.min(...spCoords.map((s) => s.yIn));
+  const maxY = Math.max(...spCoords.map((s) => s.yIn));
+  ok(maxY - minY > 0.6 * pr.slide.height, `OOXML 文本框纵向跨度 ${(maxY - minY).toFixed(2)}in > 60% 页高（${(0.6 * pr.slide.height).toFixed(2)}in）`);
+  const bodyYs = bodyCoords.map((s) => s.yIn);
+  const bodySpan = Math.max(...bodyYs) - Math.min(...bodyYs);
+  ok(bodySpan > 0.3 * pr.slide.height, `OOXML 正文框纵向跨度 ${bodySpan.toFixed(2)}in > 30% 页高（非全员堆顶）`);
+  if (id === 'A') {
+    const leftLabels = ['基础资金', '收益比例', '合作期', '渠道独占'].map((kw) => spCoords.find((s) => s.text === kw && s.xIn < pr.slide.width / 2));
+    const ordered = leftLabels.every(Boolean) && leftLabels.every((s, idx) => idx === 0 || s.yIn > leftLabels[idx - 1].yIn + 0.3);
+    ok(ordered, '用例 A 左侧 4 行条目在 OOXML 中纵向严格递增且间距 > 0.3in', leftLabels.map((s) => (s ? `${s.text}@${s.yIn.toFixed(2)}in` : 'miss')).join(' → '));
+  }
 }
 
 rmSync(tmpDir, { recursive: true, force: true });

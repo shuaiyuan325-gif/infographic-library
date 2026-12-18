@@ -117,6 +117,25 @@ const capBrief = {
 const capPlan = planBrief(capBrief, { maxCharts: 2 });
 ok(capPlan.charts.length === 2 && capPlan.dropped.length === 1 && /maxCharts=2/.test(capPlan.dropped[0].reason) && capPlan.warnings.some((w) => w.code === 'charts-capped'), '超过 maxCharts 的图进 dropped 并告警 charts-capped', `dropped=${capPlan.dropped.map((d) => d.chartId).join(',')}`);
 
+// ───────── 6) #8 + #16 回归：含数字口径句 / 缺 ds.id 不泄漏 / Q3 不误配 "3" ─────────
+const cavNumPlan = planBrief({
+  id: 'cav-num',
+  text: '整体表现稳健。方案 A 基础资金 1200 万。口径提示：方案 A 基础资金按 2026 年含税口径统计，不含返点。',
+  footnote: { source: '内部表', period: '2026' },
+  datasets: [
+    { title: '方案对照', keywords: ['方案 A', '基础资金'], kind: 'list', items: [{ label: '基础资金', value: '1200万' }] },
+    { title: '线索转化', keywords: ['线索'], kind: 'sequence', items: [{ label: '签约', value: '3' }] },
+  ],
+});
+ok(cavNumPlan.caveats.length === 1 && cavNumPlan.caveats[0].mergedInto.join(',') === 'd1', '#8：含年份数字的口径句仍判 caveat，且缺 ds.id 时按 chartId 归属不泄漏到 d2', JSON.stringify(cavNumPlan.caveats));
+const q3Plan = planBrief({
+  id: 'q3-test',
+  text: '整体看 Q3 表现平稳。',
+  footnote: { source: '内部表', period: '2026Q3' },
+  datasets: [{ id: 's', title: '线索', kind: 'sequence', items: [{ label: '签约', value: '3' }] }],
+});
+ok(q3Plan.warnings.some((w) => w.code === 'evidence-unmapped'), '#16：Q3 不再误匹配短数字 "3"', JSON.stringify(q3Plan.warnings));
+
 rmSync(tmpBase, { recursive: true, force: true });
 console.log(fails ? `\n${fails} 项未通过` : '\n编排层验收全部通过');
 if (fails) process.exitCode = 1;

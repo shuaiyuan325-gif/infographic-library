@@ -7,6 +7,7 @@ import { exportFromSvgFile, isDirectory } from '../lib/export.mjs';
 import { exportPptx } from '../lib/pptx.mjs';
 import { loadStyle } from '../lib/render.mjs';
 import { fontFaceCss } from '../lib/fonts.mjs';
+import { loadProfile } from '../lib/profiles.mjs';
 
 const args = process.argv.slice(2);
 const flag = (name, def) => {
@@ -17,7 +18,7 @@ const flag = (name, def) => {
 };
 const has = (name) => args.includes(`--${name}`);
 
-const valuedFlags = new Set(['--out', '--scale', '--bg', '--style', '--font-family', '--title', '--notes']);
+const valuedFlags = new Set(['--out', '--scale', '--bg', '--style', '--font-family', '--title', '--notes', '--slide-layout', '--profile']);
 const input = args.find((a, i) => !a.startsWith('--') && !valuedFlags.has(args[i - 1] || ''));
 if (!input || !existsSync(input)) {
   console.error('用法：node scripts/export.mjs <svg 文件> [--out <目录或基名>] [--scale 2] [--bg #FFFFFF] [--no-pdf] [--no-png] [--no-svg] [--no-pptx] [--no-font] [--no-pdf-fix] [--title <标题>] [--notes <备注>]');
@@ -69,8 +70,11 @@ try {
   const r = exportFromSvgFile(svgPath, { outBase, scale, bg, formats, fontFace, fixPdfText: !has('no-pdf-fix') });
   const out = { input: svgPath, outBase, formats, font: fontInfo, files: r.files, stats: r.stats, viewBox: r.viewBox, ...(r.pdfTextFix ? { pdfTextFix: r.pdfTextFix } : {}) };
 
-  // PPTX（P2-3）：文字 → 原生文本框；图形 → 高倍底图（见 lib/pptx.mjs）
+  // PPTX（P2-3）：文字 → 原生文本框；图形 → 高倍底图（支持 auto 与 16:9 标准安全版心）
   if (!has('no-pptx')) {
+    const profName = flag('profile', null);
+    const prof = profName && profName !== true ? loadProfile(profName) : null;
+    const slideLayout = flag('slide-layout', null) || prof?.pptx?.layout || 'auto';
     const raw = readFileSync(svgPath, 'utf8');
     const vb = (raw.match(/viewBox="([^"]+)"/) || [])[1] || `${r.viewBox.minx} ${r.viewBox.miny} ${r.viewBox.w} ${r.viewBox.h}`;
     const pptxFile = `${outBase}.pptx`;
@@ -84,6 +88,8 @@ try {
       scale: Math.max(2, scale + 1),
       title: flag('title', null) || basename(svgPath).replace(/\.svg$/i, ''),
       notes: flag('notes', null) || '',
+      layout: slideLayout,
+      safeArea: prof?.pptx?.safeArea || null,
     });
     out.files.pptx = pptxFile;
     out.pptx = { slide: pr.slide, textCount: pr.textCount, lines: pr.lines, image: pr.image, warnings: pr.warnings };

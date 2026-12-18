@@ -1,0 +1,18 @@
+{
+  "name": "对外商业提案",
+  "description": "摩卡慕斯配色 + 标准 16:9 PPTX 安全版心 + 强制校验来源与时间脚注",
+  "paletteId": "pantone-2025-mocha-mousse",
+  "requireFootnote": true,
+  "export": {
+    "scale": 2
+  },
+  "pptx": {
+    "layout": "16:9",
+    "safeArea": {
+      "top": 1.1,
+      "right": 0.6,
+      "bottom": 0.4,
+      "left": 0.6
+    }
+  }
+}

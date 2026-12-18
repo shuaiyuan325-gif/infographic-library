@@ -68,6 +68,11 @@ mkdirSync(TMP, { recursive: true });
   const r3 = normalizeCmapText(cmap3);
   ok(r3.changed && /<10> <4E00>/.test(r3.text) && /<11> <4E28>/.test(r3.text) && /<12> <4E36>/.test(r3.text), 'bfrange：连续区展开后逐项 NFKC 归一（2F00/01/02 → 一/丨/丶 4E00/4E28/4E36）', r3.text);
 
+  // #7：多行 bfrange 逐行展开并归一
+  const cmap3m = `2 beginbfrange\n<0001> <0002> <2F00>\n<0003> <0004> <2FA6>\nendbfrange\nendcmap\n`;
+  const r3m = normalizeCmapText(cmap3m);
+  ok(r3m.changed && r3m.mapCount === 4 && /<0001> <4E00>/.test(r3m.text) && /<0003> <91D1>/.test(r3m.text), '多行 bfrange：逐行展开并修复全部兼容区（4 条映射）', r3m.text);
+
   // 复杂 bfrange（数组目标）：保留原块，不乱动
   const arrRange = `<20> <21> [<4E2D> <2FA6>]`;
   const cmap4 = `1 beginbfrange\n${arrRange}\nendbfrange\nendcmap\n`;

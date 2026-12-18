@@ -1088,14 +1088,14 @@
     "name": "2026 年合作资金收入构成",
     "intent": "composition",
     "family": "chart",
-    "chosen": "chart-column-simple",
+    "chosen": "chart-pie-donut-compact-card",
     "expect": {
       "family": "chart",
-      "chosen": "chart-column-simple"
+      "chosen": "chart-pie-donut-compact-card"
     },
     "alternatives": [
-      "chart-bar-plain-text",
-      "chart-pie-donut-compact-card"
+      "chart-pie-compact-card",
+      "chart-pie-donut-plain-text"
     ],
     "vetoedCount": 3,
     "weights": null,

@@ -11,6 +11,10 @@ import { exportPptx } from '../lib/pptx.mjs';
 import { addFootnote, footnoteAudit } from '../lib/footnote.mjs';
 import { styleFromFile, styleFromColors, contrastAudit } from '../lib/palettes.mjs';
 import { registerStyleFont, fontFaceCss, previewFontFaceCss } from '../lib/fonts.mjs';
+import { checkDensity } from '../lib/density.mjs';
+import { renderTop3Preview } from '../lib/preview.mjs';
+import { loadCasesFromFile, normalizeCase } from '../lib/input.mjs';
+import { loadProfile, resolveProfileStyle } from '../lib/profiles.mjs';
 import { join, resolve } from 'node:path';
 
 const args = process.argv.slice(2);
@@ -22,12 +26,16 @@ const flag = (name, def) => {
 };
 const has = (name) => args.includes(`--${name}`);
 
-export async function makeCase(c, { outDir, style, catalog, templateOverride, paletteId, paletteFrom, paletteColors, footnote, noFootnote, stylePath, requireFootnote = false } = {}) {
+export async function makeCase(c, { outDir, style, catalog, templateOverride, paletteId, paletteFrom, paletteColors, footnote, noFootnote, stylePath, requireFootnote = false, profile = null } = {}) {
+  c = normalizeCase(c);
   const cat = catalog || JSON.parse(readFileSync(join(SKILL_ROOT, 'lib/catalog.json'), 'utf8'));
+  const prof = typeof profile === 'string' ? loadProfile(profile) : profile;
+  const strictFootnote = requireFootnote || !!prof?.requireFootnote;
   let st = style;
   if (!st) {
     if (paletteFrom) st = styleFromFile(paletteFrom);
     else if (paletteColors) st = styleFromColors(paletteColors);
+    else if (prof && !paletteId && !c.palette) st = resolveProfileStyle(prof, { stylePath: stylePath || undefined });
     else st = loadStyle({ paletteId: paletteId || c.palette || null, stylePath: stylePath || undefined });
     // 当次只覆盖配色时，字体仍沿用 style.json 里注册好的（palette 覆盖不该把文档字体弄丢）
     if (paletteFrom || paletteColors) {
@@ -43,6 +51,7 @@ export async function makeCase(c, { outDir, style, catalog, templateOverride, pa
   const tplId = templateOverride || sel.chosen?.id;
   if (!tplId) throw new Error(`用例 ${c.id} 没选出模板`);
   const template = cat.templates.find((t) => t.id === tplId);
+  const density = checkDensity({ family: sel.family, intent: c.intent, dataBlock: c.data, shape: c.shape || {} });
   const dsl = buildDsl(tplId, c.data, st);
   const { svg: rawSvg, viewBox: rawViewBox, icons } = await renderDsl(dsl);
 
@@ -52,38 +61,40 @@ export async function makeCase(c, { outDir, style, catalog, templateOverride, pa
   let viewBox = rawViewBox;
   let foot = null;
   if (footSpec) {
-    const r = addFootnote(rawSvg, footSpec, { style: st.footnote || {}, bg: st.colorBg });
+    const r = addFootnote(rawSvg, footSpec, { style: st.footnote || {}, bg: st.colorBg, fontFamily: st.fontFamily || '' });
     svg = r.svg;
     viewBox = r.viewBox;
     foot = r.stats;
   }
 
-  // 脚注体检（P2-2）：不写脚注 / 缺 source 或 period → 明确告警；--require-footnote 时直接判不通过
-  const warnings = [];
-  const footAudit = footnoteAudit(footSpec, st.footnote || {});
+  // 脚注体检（P2-2）：不写脚注 / 缺 source 或 period → 明确告警；--require-footnote 时严格校验并判不通过
+  const footWarnings = [];
+  const contrastWarnings = [];
+  const footAudit = footnoteAudit(footSpec, st.footnote || {}, { strict: strictFootnote });
   if (!footAudit.hasFootnote) {
-    warnings.push({
+    footWarnings.push({
       code: 'footnote-gap',
       msg: '缺口径脚注：对外交付前请补「数据来源 source + 统计时间 period」（case.footnote 或 --footnote），这是标准步骤不是可选项',
     });
   } else if (!footAudit.okForDelivery) {
-    warnings.push({
+    footWarnings.push({
       code: 'footnote-partial',
       msg: `口径脚注不完整：缺 ${footAudit.missing.join('、')}（对外交付至少 source + period；现有字段：${footAudit.fields.join('、')}）`,
     });
   }
   const expectText = [...(c.expectText || []), ...(c.shape?.values || [])];
-  // 对比度校验（P2-6）：主色/正文 vs 底 ≥ 4.5、脚注灰 vs 底 ≥ 3；不达标只告警（渲染照常，用户自行决定是否换色）
+  // 对比度校验（P2-6）：主色/正文 vs 底 ≥ 4.5、脚注灰 vs 底 ≥ 4.5；不达标只告警（渲染照常，用户自行决定是否换色）
   const contrast = contrastAudit({ palette: st.palette, primary: st.colorPrimary, bg: st.colorBg || '#FFFFFF' });
   if (!contrast.ok) {
     const bits = [];
-    if (!contrast.primary.pass) bits.push(`主色 ${contrast.primary.color}/底 ${contrast.bg} = ${contrast.primary.ratio}:1（< 4.5）`);
-    if (!contrast.footnote.pass) bits.push(`脚注 ${contrast.footnote.color}/底 ${contrast.bg} = ${contrast.footnote.ratio}:1（< 3）`);
-    warnings.push({
+    if (!contrast.primary.pass) bits.push(`主色 ${contrast.primary.color}/底 ${contrast.bg} = ${contrast.primary.ratio}:1（< ${contrast.primary.required}）`);
+    if (!contrast.footnote.pass) bits.push(`脚注 ${contrast.footnote.color}/底 ${contrast.bg} = ${contrast.footnote.ratio}:1（< ${contrast.footnote.required}）`);
+    contrastWarnings.push({
       code: 'contrast-low',
       msg: `配色「${st.name}」对比度不达标：${bits.join('；')}——正文/小字会偏淡，建议换主色/底色（node scripts/palette.mjs list 看各套读数）`,
     });
   }
+  const warnings = [...footWarnings, ...contrastWarnings, ...(density.warnings || [])];
   const validation = validateOutput({
     template,
     dataBlock: c.data,
@@ -108,8 +119,8 @@ export async function makeCase(c, { outDir, style, catalog, templateOverride, pa
     validation.issues.push(...expectIssues);
     validation.ok = false;
   }
-  if (requireFootnote && warnings.length) {
-    validation.issues.push(...warnings.map((w) => ({ ...w, code: 'footnote-required', msg: '【--require-footnote】' + w.msg })));
+  if (strictFootnote && footWarnings.length) {
+    validation.issues.push(...footWarnings.map((w) => ({ ...w, code: 'footnote-required', msg: '【--require-footnote】' + w.msg })));
     validation.ok = false;
   }
   let files = null;
@@ -117,24 +128,27 @@ export async function makeCase(c, { outDir, style, catalog, templateOverride, pa
     if (!existsSync(outDir)) mkdirSync(outDir, { recursive: true });
     files = writeOutputs(outDir, `case-${c.id}`, svg, { title: c.name, fontFace: previewFontFaceCss(st) });
   }
-  return { case: c, sel, template, style: st, font, dsl, svg, viewBox, footnote: foot, footAudit, contrast, warnings, icons, validation, files };
+  return { case: c, sel, template, style: st, font, density, dsl, svg, viewBox, footnote: foot, footAudit, contrast, warnings, icons, validation, files };
 }
 
 // CLI
 if (process.argv[1] && (import.meta.url === `file:///${process.argv[1].replace(/\\/g, '/')}` || process.argv[1].endsWith('make.mjs'))) {
-  const valued = new Set(['--out', '--only', '--template', '--palette', '--palette-from', '--palette-colors', '--footnote', '--footnote-json', '--style']);
+  const valued = new Set(['--out', '--only', '--template', '--palette', '--palette-from', '--palette-colors', '--footnote', '--footnote-json', '--style', '--profile', '--slide-layout', '--intent']);
   const input = args.find((a, i) => !a.startsWith('--') && !valued.has(args[i - 1]));
   if (!input) {
-    console.error('用法：node scripts/make.mjs <case.json 或 cases.json> [--only <id>] [--out <dir>] [--template <id>] [--palette <id>|--palette-from <file>|--palette-colors "#aa,#bb"] [--footnote "文本"|--footnote-json <json>|--no-footnote] [--require-footnote] [--style <style.json>] [--export]');
+    console.error('用法：node scripts/make.mjs <case.json|table.csv|table.md> [--only <id>] [--out <dir>] [--template <id>] [--profile <name>] [--palette <id>|--palette-from <file>|--palette-colors "#aa,#bb"] [--footnote "文本"|--footnote-json <json>|--no-footnote] [--require-footnote] [--preview-top3] [--export] [--slide-layout auto|16:9]');
     process.exit(1);
   }
-  const raw = JSON.parse(readFileSync(resolve(input), 'utf8'));
-  const cases = Array.isArray(raw) ? raw : raw.cases ? raw.cases : [raw];
+  const cases = loadCasesFromFile(resolve(input), { intent: flag('intent', '') || '' });
   const only = flag('only', null);
   const outDir = resolve(flag('out', join(SKILL_ROOT, 'out')));
   const paletteId = flag('palette', null);
   const paletteFrom = flag('palette-from', null);
   const paletteColors = flag('palette-colors', null);
+  const profileName = flag('profile', null);
+  const profileObj = profileName && profileName !== true ? loadProfile(profileName) : null;
+  const slideLayout = flag('slide-layout', null) || profileObj?.pptx?.layout || 'auto';
+  const safeArea = profileObj?.pptx?.safeArea || null;
   const footFlag = flag('footnote', null);
   const footJson = flag('footnote-json', null);
   let cliFootnote = null;
@@ -143,10 +157,28 @@ if (process.argv[1] && (import.meta.url === `file:///${process.argv[1].replace(/
     const t = String(footFlag);
     cliFootnote = /^[\[{]/.test(t.trim()) ? JSON.parse(t) : t;
   }
+  const catalog = JSON.parse(readFileSync(join(SKILL_ROOT, 'lib/catalog.json'), 'utf8'));
   for (const c of cases) {
     if (only && c.id !== only) continue;
+    if (has('preview-top3')) {
+      let st;
+      if (paletteFrom && paletteFrom !== true) st = styleFromFile(paletteFrom);
+      else if (paletteColors && paletteColors !== true) st = styleFromColors(paletteColors);
+      else if (profileObj && !(paletteId && paletteId !== true) && !c.palette) st = resolveProfileStyle(profileObj, { stylePath: flag('style', null) || undefined });
+      else st = loadStyle({ paletteId: (paletteId && paletteId !== true ? paletteId : null) || c.palette || null, stylePath: flag('style', null) || undefined });
+      registerStyleFont(st);
+      const pv = await renderTop3Preview(c, { catalog, style: st, outDir, footnote: cliFootnote, noFootnote: has('no-footnote') });
+      console.log(JSON.stringify({
+        id: c.id,
+        name: c.name,
+        previewFile: pv.file,
+        candidates: pv.candidates.map((x) => ({ rank: x.rank, id: x.id, score: x.score, ok: x.ok })),
+      }, null, 2));
+      continue;
+    }
     const r = await makeCase(c, {
       outDir,
+      catalog,
       templateOverride: flag('template', null),
       paletteId: paletteId && paletteId !== true ? paletteId : null,
       paletteFrom: paletteFrom && paletteFrom !== true ? paletteFrom : null,
@@ -155,6 +187,7 @@ if (process.argv[1] && (import.meta.url === `file:///${process.argv[1].replace(/
       noFootnote: has('no-footnote'),
       stylePath: flag('style', null) || undefined,
       requireFootnote: has('require-footnote'),
+      profile: profileObj,
     });
     for (const w of r.warnings || []) console.error(`⚠ [${c.id}] ${w.msg}`);
     let exported = null;
@@ -166,6 +199,7 @@ if (process.argv[1] && (import.meta.url === `file:///${process.argv[1].replace(/
         viewBox: r.viewBox,
         outBase: join(outDir, `case-${c.id}`),
         bg,
+        scale: profileObj?.export?.scale || 2,
         fontFace: face,
       });
       if (!has('no-pptx')) {
@@ -178,6 +212,8 @@ if (process.argv[1] && (import.meta.url === `file:///${process.argv[1].replace(/
           fontFamily: r.style.fontFamily || '',
           scale: 3,
           title: c.name || c.id,
+          layout: slideLayout,
+          safeArea,
         });
         exported.files.pptx = pr.file;
         exported.pptx = { slide: pr.slide, textCount: pr.textCount, lines: pr.lines, image: pr.image, warnings: pr.warnings };
@@ -191,9 +227,11 @@ if (process.argv[1] && (import.meta.url === `file:///${process.argv[1].replace(/
       alternatives: r.sel.alternatives.map((a) => a.id),
       vetoedCount: r.sel.vetoedCount,
       weights: r.sel.weights || null,
+      density: r.density?.stats || null,
       palette: {
         source: r.style.source,
         id: r.style.paletteId || 'custom',
+        profile: r.style.profileId || null,
         name: r.style.name,
         primary: r.style.colorPrimary,
         bg: r.style.colorBg,

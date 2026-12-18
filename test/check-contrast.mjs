@@ -49,12 +49,14 @@ ok(contrast('#FFFFFF', '#FFFFFF') === 1, '同色对比度 = 1:1');
 ok(contrast('#1F3A5F', '#FFFFFF') === contrast('#FFFFFF', '#1F3A5F'), '对比度顺序无关');
 ok(contrast('#fff', '#000') === 21 && contrast('#FFF', '#fff') === 1, '3 位 / 大写 hex 同样解析');
 ok(near(relativeLuminance('#FFFFFF'), 1, 1e-9) && relativeLuminance('#000000') === 0, '相对亮度：白 1 / 黑 0');
-ok(near(contrast('#1783FF', '#FFFFFF'), 3.67) && near(contrast('#6B7683', '#FFFFFF'), 4.62), '已知读数：#1783FF→3.67、#6B7683→4.62');
+ok(near(contrast('#1783FF', '#FFFFFF'), 3.67) && near(contrast('#59636E', '#FFFFFF'), 6.11), '已知读数：#1783FF→3.67、#59636E→6.11');
 ok(contrast('#767676', '#FFFFFF') >= 4.5 && contrast('#777777', '#FFFFFF') < 4.5, 'WCAG 边界：#767676 过 4.5、#777777 不过（4.54 / 4.48）', `${contrast('#767676', '#FFFFFF')} / ${contrast('#777777', '#FFFFFF')}`);
 ok(throws(() => contrast('#12', '#FFFFFF')) && throws(() => contrast('red', '#FFFFFF')) && throws(() => relativeLuminance('')), '非法色值直接报错（不静默返回 1）');
-ok(CONTRAST_THRESHOLDS.primary === 4.5 && CONTRAST_THRESHOLDS.footnote === 3 && CONTRAST_THRESHOLDS.graphic === 3, '阈值：主色 4.5 / 脚注 3 / 图形 3');
+ok(CONTRAST_THRESHOLDS.primary === 4.5 && CONTRAST_THRESHOLDS.footnote === 4.5 && CONTRAST_THRESHOLDS.graphic === 3, '阈值：主色 4.5 / 脚注 4.5（AA 正文）/ 图形 3');
 ok(FOOTNOTE_COLORS.light === FOOTNOTE_DEFAULTS.color && FOOTNOTE_COLORS.dark === FOOTNOTE_DEFAULTS.darkColor, '脚注灰常量与 FOOTNOTE_DEFAULTS 同源', `${FOOTNOTE_COLORS.light} / ${FOOTNOTE_COLORS.dark}`);
 ok(isDarkBg('#16242C') && !isDarkBg('#FFFFFF') && !isDarkBg('#F0EEE9') && footnoteColorFor('#16242C') === FOOTNOTE_COLORS.dark && footnoteColorFor('#FFFFFF') === FOOTNOTE_COLORS.light, '深底判定 → 脚注自动换浅灰');
+// #6 回归：中灰背景动态回退，确保对比度 ≥ 4.5:1（不再跌到 1.6:1）
+ok(['#9E9E9E', '#B0B0B0', '#767676'].every((bg) => contrast(footnoteColorFor(bg), bg) >= 4.5), '中灰底色动态回退高对比度脚注色（均 ≥ 4.5:1）', ['#9E9E9E', '#B0B0B0', '#767676'].map((bg) => `${bg}→${footnoteColorFor(bg)}(${contrast(footnoteColorFor(bg), bg)})`).join(' '));
 
 /* ------------------------------ 2) 13 套配色逐套读数 ------------------------------ */
 const { list } = loadPalettes();
@@ -66,7 +68,7 @@ ok(
 );
 const badOnes = audits.filter(({ ca }) => !ca.ok).map(({ p, ca }) => `${p.id}:${ca.failures.join('+')}`);
 ok(badOnes.length === 1 && badOnes[0] === 'antv:primary', '仅 antv 主色不达标（3.67:1 < 4.5），其余 12 套主色+脚注达标', badOnes.join(',') || '0');
-ok(audits.every(({ ca }) => ca.footnote.pass && ca.footnote.ratio >= 3.9), '全部脚注对比度 ≥ 3（实际最低 ≥ 3.9）', String(Math.min(...audits.map(({ ca }) => ca.footnote.ratio))));
+ok(audits.every(({ ca }) => ca.footnote.pass && ca.footnote.ratio >= 4.5), '全部脚注对比度 ≥ 4.5（WCAG AA）', String(Math.min(...audits.map(({ ca }) => ca.footnote.ratio))));
 const antv = audits.find(({ p }) => p.id === 'antv');
 ok(antv && !antv.ca.primary.pass && near(antv.ca.primary.ratio, 3.67) && antv.ca.lowGraphics.length === 8, 'antv：主色 3.67 不达标 + 8 个数据色 < 3 告警', antv ? `${antv.ca.primary.ratio} / low=${antv.ca.lowGraphics.length}` : '');
 const navy = audits.find(({ p }) => p.id === 'report-navy-brick');
@@ -97,6 +99,9 @@ const badStyle = styleFromColors('#FFBE98,#F3D8CA', { primary: '#FFBE98', bg: '#
 const badRes = await makeCase(c0, { style: badStyle });
 const w = (badRes.warnings || []).find((x) => x.code === 'contrast-low');
 ok(badRes.validation.ok && !!w && /主色 #FFBE98\/底 #FFFFFF = \d+(\.\d+)?:1/.test(w.msg), '浅色自定义配色：渲染/校验仍通过，但出 contrast-low 告警', w?.msg?.slice(0, 60));
+// #3 回归：--require-footnote 不得误杀 contrast-low（脚注齐全时 validation.ok 必须为 true）
+const antvReq = await makeCase(c0, { paletteId: 'antv', requireFootnote: true });
+ok(antvReq.validation.ok && antvReq.footAudit.okForDelivery && (antvReq.warnings || []).some((x) => x.code === 'contrast-low'), '--require-footnote + antv 低对比度：脚注齐全时不误报 footnote-required', JSON.stringify(antvReq.validation.issues));
 
 /* ------------------------------ 5) out/palettes.html 产物 ------------------------------ */
 ok(existsSync(htmlFile), 'out/palettes.html 已生成（node scripts/build-palettes-page.mjs）');

@@ -860,7 +860,7 @@
     "intent": "composition",
     "expect": {
       "family": "chart",
-      "chosen": "chart-column-simple"
+      "chosen": "chart-pie-donut-compact-card"
     },
     "prefer": "landscape",
     "shape": {

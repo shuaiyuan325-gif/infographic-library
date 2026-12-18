@@ -58,7 +58,7 @@ try {
   try { parseSince('abc', now); } catch (e) { sinceErr = e.message; }
   ok(/无法解析/.test(sinceErr), '非法 --since 明确报错', sinceErr);
 
-  appendVeto({ case: 'A', chosen: ARROW, reason: '太长', picked: VS, note: '字太多', user: 'yuans', ts: at(15), intent: 'compare' }, { logPath });
+  appendVeto({ case: 'A', chosen: ARROW, reason: '太长', picked: VS, note: '字太多', user: 'tester', ts: at(15), intent: 'compare' }, { logPath });
   appendVeto({ case: 'AA', chosen: ARROW, reason: '太花', picked: VS, ts: at(10), intent: 'compare' }, { logPath });
   appendVeto({ case: 'A', chosen: ARROW, reason: 'too-long', ts: at(5), intent: 'compare' }, { logPath });
   appendVeto({ case: 'J', chosen: WATERFALL, reason: '结构不对', picked: 'list-waterfall-compact-card', ts: at(3), intent: 'list' }, { logPath });
@@ -102,23 +102,28 @@ try {
 
   // ---------- 4. 权重生成 / 写入 / 幂等 / dry-run / 损坏 ----------
   console.log('\n[4] buildWeights / applyWeights / loadWeights');
+  const ARROW_K = `compare::${ARROW}`;
+  const VS_K = `compare::${VS}`;
   const built = buildWeights({ logPath, now });
-  ok(built.penalties[ARROW] === 20 && built.boosts[VS] === 16 && built._meta.entries === 5 && built._meta.window === 'all', 'buildWeights 输出 penalties/boosts/_meta', JSON.stringify({ ...built.penalties, ...built.boosts }));
+  ok(built.penalties[ARROW_K] === 20 && built.boosts[VS_K] === 16 && built._meta.entries === 5 && built._meta.window === 'all', 'buildWeights 输出按意图隔离的 penalties/boosts/_meta', JSON.stringify({ ...built.penalties, ...built.boosts }));
 
   const ap = applyWeights({ logPath, weightsPath, now });
   ok(ap.written && existsSync(weightsPath), 'apply 写入 weights.json');
-  ok(ap.diff.penalties.added[ARROW] === 20 && ap.diff.boosts.added[VS] === 16, '首次 diff：+penalty arrow 20 / +boost vs 16', JSON.stringify(ap.diff));
+  ok(ap.diff.penalties.added[ARROW_K] === 20 && ap.diff.boosts.added[VS_K] === 16, '首次 diff：+penalty compare::arrow 20 / +boost compare::vs 16', JSON.stringify(ap.diff));
   const ap2 = applyWeights({ logPath, weightsPath, now });
   const noDiff = ['penalties', 'boosts'].every((k) => ['added', 'changed', 'removed'].every((d) => Object.keys(ap2.diff[k][d]).length === 0));
   ok(noDiff, '同一份日志重复 apply 幂等（diff 为空）');
 
   const dryFile = join(tmp, 'dry-weights.json');
   const dry = applyWeights({ logPath, weightsPath: dryFile, now, dryRun: true });
-  ok(dry.dryRun && !dry.written && !existsSync(dryFile) && dry.weights.penalties[ARROW] === 20, 'dry-run 返回权重但不写文件');
+  ok(dry.dryRun && !dry.written && !existsSync(dryFile) && dry.weights.penalties[ARROW_K] === 20, 'dry-run 返回权重但不写文件');
 
   const loaded = loadWeights(weightsPath);
-  ok(loaded.penalties[ARROW] === 20 && loaded.boosts[VS] === 16 && loaded._meta?.entries === 5, 'loadWeights 读回扣分/加分');
-  ok(weightFor(ARROW, loaded) === -20 && weightFor(VS, loaded) === 16 && weightFor('other-tpl', loaded) === 0, 'weightFor：加分 − 扣分');
+  ok(loaded.penalties[ARROW_K] === 20 && loaded.boosts[VS_K] === 16 && loaded._meta?.entries === 5, 'loadWeights 读回扣分/加分');
+  ok(weightFor(ARROW, loaded, 'compare') === -20 && weightFor(VS, loaded, 'compare') === 16 && weightFor(ARROW, loaded, 'ranking') === 0 && weightFor('other-tpl', loaded, 'compare') === 0, 'weightFor：按意图隔离（compare 生效、跨意图 ranking 为 0）');
+  // 兼容旧版纯 templateId 键兜底
+  const legacyW = { penalties: { [ARROW]: 15 }, boosts: {} };
+  ok(weightFor(ARROW, legacyW, 'compare') === -15 && weightFor(ARROW, legacyW) === -15, 'weightFor：兼容旧版纯 templateId 权重兜底');
   const badW = join(tmp, 'bad-weights.json');
   writeFileSync(badW, 'not json', 'utf8');
   let wErr = '';
@@ -188,12 +193,12 @@ try {
 
   const sugRun = cli(['suggest', '--log', cliLog, '--min', '1', '--json']);
   const sug = (() => { try { return JSON.parse(sugRun.stdout); } catch { return null; } })();
-  ok(sugRun.status === 0 && sug?.penalties[ARROW] === 10 && sug?.boosts[VS] === 8, 'CLI suggest 打印建议权重 JSON', (sugRun.stderr || '').slice(0, 80));
+  ok(sugRun.status === 0 && sug?.penalties[ARROW_K] === 10 && sug?.boosts[VS_K] === 8, 'CLI suggest 打印建议权重 JSON', (sugRun.stderr || '').slice(0, 80));
 
   const dryRun = cli(['apply', '--log', cliLog, '--min', '1', '--weights', cliWeights, '--dry-run', '--json']);
   ok(dryRun.status === 0 && !existsSync(cliWeights), 'CLI apply --dry-run 不落盘');
   const applyRun = cli(['apply', '--log', cliLog, '--min', '1', '--weights', cliWeights, '--json']);
-  ok(applyRun.status === 0 && existsSync(cliWeights) && loadWeights(cliWeights).penalties[ARROW] === 10, 'CLI apply 写权重（arrow −10 / vs +8）');
+  ok(applyRun.status === 0 && existsSync(cliWeights) && loadWeights(cliWeights).penalties[ARROW_K] === 10, 'CLI apply 写权重（compare::arrow −10 / compare::vs +8）');
   const resetRun = cli(['reset', '--weights', cliWeights, '--json']);
   ok(resetRun.status === 0 && Object.keys(loadWeights(cliWeights).penalties).length === 0, 'CLI reset 清空权重');
 

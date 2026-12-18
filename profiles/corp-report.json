@@ -1,0 +1,18 @@
+{
+  "name": "公司正式汇报",
+  "description": "深蓝砖红配色 + 标准 16:9 PPTX 安全版心，适合直接粘贴进公司汇报母版",
+  "paletteId": "report-navy-brick",
+  "requireFootnote": false,
+  "export": {
+    "scale": 2
+  },
+  "pptx": {
+    "layout": "16:9",
+    "safeArea": {
+      "top": 1.1,
+      "right": 0.6,
+      "bottom": 0.4,
+      "left": 0.6
+    }
+  }
+}
